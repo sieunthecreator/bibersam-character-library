@@ -1,0 +1,22 @@
+{
+  "updatedAt": "2026-12-16",
+  "items": [
+    {
+      "id": "world-u4-tower",
+      "page": "world",
+      "group": "전체 조감도",
+      "title": "비바토피아 전체 조감도 · 중앙탑 U4 확정",
+      "note": "중앙탑 = T08 떠 있는 엠블럼 업그레이드 U4 「하늘→남색 그라데이션」(12/16 확정). 구역 세부는 구역별 시안 3개씩 뽑아 다시 정해요.",
+      "prompt": "",
+      "seed": "",
+      "tool": "힉스필드 나노바나나 3 (2K)",
+      "user": "sieun",
+      "userName": "최시은",
+      "date": "2026-12-16",
+      "type": "image",
+      "file": "archive/files/world/world-u4-tower.jpg",
+      "thumb": "archive/files/world/world-u4-tower.thumb.webp",
+      "link": ""
+    }
+  ]
+}
