@@ -1,6 +1,6 @@
 window.TIO_CATALOG = {
   "version": "2.0",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "status": "approved",
   "characterName": "비버샘",
   "workingSeed": 1983576601,
@@ -1964,7 +1964,7 @@ window.TIO_CATALOG = {
         "ratio": "16:9",
         "platform": "장소 시안"
       },
-      "description": "샘포트 세트의 출발점. 호숫가 V 지붕 항구 라운지에서 크루즈를 타고 휴양지로 떠나요. 햇살 언니 확정본.",
+      "description": "배치도 H 자리(크루즈 출발 항구)가 바로 샘포트 항구. 여기서 크루즈를 타고 휴양지(K)로 가요. 햇살 언니 확정본.",
       "promptKey": "place-k-samport-harbor",
       "transparent": false,
       "metadata": {
@@ -2099,7 +2099,7 @@ window.TIO_CATALOG = {
         "ratio": "1600x1365",
         "platform": "장소 시안"
       },
-      "description": "구역별 서비스 위치와 확정 상태를 한눈에 보는 배치 안내도.",
+      "description": "구역별 서비스 위치와 확정 상태. 샘포트 = 항구(H) → 배 → 휴양지(K) 한 세트.",
       "promptKey": "place-map-latest",
       "transparent": false,
       "metadata": {
@@ -2110,10 +2110,10 @@ window.TIO_CATALOG = {
         "createdAt": "2026-12-17",
         "status": "approved",
         "referenceId": "비바토피아 전체 조감도",
-        "jobId": "20261216_밤_비바토피아_구역배치도_v9_담당표시2.png",
+        "jobId": "20261216_밤_비바토피아_구역배치도_v10_샘포트세트_문제은행확정.png",
         "internalId": "PLACE-PLACE-MAP-LATEST",
         "promptRef": "",
-        "fileHash": "cf9839e8"
+        "fileHash": "96551651"
       },
       "downloads": [
         {
