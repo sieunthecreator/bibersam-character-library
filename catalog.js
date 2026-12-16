@@ -6,7 +6,7 @@ window.TIO_CATALOG = {
   "workingSeed": 1983576601,
   "workingSeedLabel": "작업용 고정 시드",
   "workingSeedNote": "확정 시트 파일 SHA-256에서 정한 작업용 값입니다(앞 8자리 f63afa18 → 2147483647로 나눈 나머지). 원본 생성 시드를 복원한 값이 아니며, 시드 입력을 지원하는 모델의 설정에서 사용하세요. 동일 모델·버전·참조 이미지·프롬프트를 유지해야 비교할 수 있습니다.",
-  "masterAssetId": "biber-master-v1",
+  "masterAssetId": "face3-master",
   "brand": {
     "logoSrc": "assets/bibersam_front_transparent.preview.webp"
   },
@@ -59,98 +59,6 @@ window.TIO_CATALOG = {
           "label": "업스케일 JPG (5440px)",
           "href": "assets/v3/face3-master.x4.jpg",
           "filename": "bibersam_face3-master.jpg"
-        }
-      ]
-    },
-    {
-      "id": "biber-master-v1",
-      "title": "비버샘 · 고정 원형",
-      "characterName": "비버샘",
-      "category": "original",
-      "subcategory": "확정 원형 (얼굴 기준)",
-      "tags": [
-        "확정 원형 (얼굴 기준)",
-        "확정"
-      ],
-      "src": "assets/bibersam_front.png",
-      "thumbnail": "assets/bibersam_front.preview.webp",
-      "type": "image",
-      "width": 2048,
-      "height": 2048,
-      "format": {
-        "width": 2048,
-        "height": 2048,
-        "ratio": "1:1",
-        "platform": "고정 원형"
-      },
-      "description": "확정 캐릭터 시트(3D보송 비버샘, 2026-12-14)의 정면 전신을 4배 업스케일본에서 잘라낸 최우선 캐릭터 기준. 원본 생성 시드는 Google Flow가 공개하지 않아 제공되지 않습니다.",
-      "promptKey": "reference-only",
-      "transparent": false,
-      "metadata": {
-        "seed": null,
-        "provider": "Google Flow · 사용자 제공",
-        "model": "Nano Banana 3 → 4× 업스케일(털 질감 복원)",
-        "createdAt": "2026-12-14",
-        "referenceId": "d9af5212-3f9b-4fa8-8b05-f0d813c99afb",
-        "status": "approved",
-        "internalId": "BIBER-MASTER-20261214-001",
-        "jobId": "d9af5212-3f9b-4fa8-8b05-f0d813c99afb",
-        "mediaId": "d9af5212-3f9b-4fa8-8b05-f0d813c99afb",
-        "referenceElementId": "13449753-e255-4dcf-b6af-4e97faeb1808",
-        "workingSeed": 1983576601,
-        "workingSeedKind": "SHA256-derived project seed, not the original generation seed"
-      },
-      "downloads": [
-        {
-          "label": "PNG",
-          "href": "assets/bibersam_front.png",
-          "filename": "bibersam_front.png"
-        }
-      ]
-    },
-    {
-      "id": "biber-master-transparent",
-      "title": "비버샘 · 고정 원형 투명 PNG",
-      "characterName": "비버샘",
-      "category": "original",
-      "subcategory": "확정 원형 (얼굴 기준)",
-      "tags": [
-        "확정 원형 (얼굴 기준)",
-        "확정"
-      ],
-      "src": "assets/bibersam_front_transparent.png",
-      "thumbnail": "assets/bibersam_front_transparent.preview.webp",
-      "type": "image",
-      "width": 2048,
-      "height": 2048,
-      "format": {
-        "width": 2048,
-        "height": 2048,
-        "ratio": "1:1",
-        "platform": "고정 원형"
-      },
-      "description": "고정 원형의 배경과 바닥 그림자만 제거한 투명 PNG. 캐릭터 모양과 색은 그대로입니다.",
-      "promptKey": "reference-only",
-      "transparent": true,
-      "metadata": {
-        "seed": null,
-        "provider": "Google Flow · 사용자 제공",
-        "model": "Nano Banana 3 → 4× 업스케일(털 질감 복원)",
-        "createdAt": "2026-12-14",
-        "referenceId": "d9af5212-3f9b-4fa8-8b05-f0d813c99afb",
-        "status": "approved",
-        "internalId": "BIBER-MASTER-20261214-001",
-        "jobId": "d9af5212-3f9b-4fa8-8b05-f0d813c99afb",
-        "mediaId": "d9af5212-3f9b-4fa8-8b05-f0d813c99afb",
-        "referenceElementId": "13449753-e255-4dcf-b6af-4e97faeb1808",
-        "workingSeed": 1983576601,
-        "workingSeedKind": "SHA256-derived project seed, not the original generation seed"
-      },
-      "downloads": [
-        {
-          "label": "투명 PNG · 2K",
-          "href": "assets/bibersam_front_transparent.png",
-          "filename": "bibersam_front_transparent.png"
         }
       ]
     },
@@ -853,16 +761,16 @@ window.TIO_CATALOG = {
       "tags": [
         "판타지",
         "확정",
-        "2K"
+        "업스케일"
       ],
-      "src": "assets/v3/t-f09-winter.2k.jpg",
+      "src": "assets/v3/t-f09-winter.x4.jpg",
       "thumbnail": "assets/v3/t-f09-winter.preview.webp",
       "type": "image",
-      "width": 2720,
-      "height": 1530,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 2720,
-        "height": 1530,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -873,7 +781,7 @@ window.TIO_CATALOG = {
         "seed": null,
         "workingSeed": 1244389729,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
         "createdAt": "2026-12-16",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
@@ -884,8 +792,8 @@ window.TIO_CATALOG = {
       },
       "downloads": [
         {
-          "label": "2K 원본 JPG (업스케일 진행 중)",
-          "href": "assets/v3/t-f09-winter.2k.jpg",
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/t-f09-winter.x4.jpg",
           "filename": "bibersam_t-f09-winter.jpg"
         }
       ]
@@ -899,16 +807,16 @@ window.TIO_CATALOG = {
       "tags": [
         "판타지",
         "확정",
-        "2K"
+        "업스케일"
       ],
-      "src": "assets/v3/t-f10-captain.2k.jpg",
+      "src": "assets/v3/t-f10-captain.x4.jpg",
       "thumbnail": "assets/v3/t-f10-captain.preview.webp",
       "type": "image",
-      "width": 2720,
-      "height": 1530,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 2720,
-        "height": 1530,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -919,7 +827,7 @@ window.TIO_CATALOG = {
         "seed": null,
         "workingSeed": 1378368679,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
         "createdAt": "2026-12-16",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
@@ -930,8 +838,8 @@ window.TIO_CATALOG = {
       },
       "downloads": [
         {
-          "label": "2K 원본 JPG (업스케일 진행 중)",
-          "href": "assets/v3/t-f10-captain.2k.jpg",
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/t-f10-captain.x4.jpg",
           "filename": "bibersam_t-f10-captain.jpg"
         }
       ]
@@ -945,16 +853,16 @@ window.TIO_CATALOG = {
       "tags": [
         "코랄 학생",
         "확정",
-        "2K"
+        "업스케일"
       ],
-      "src": "assets/v3/s-f1a-coral.2k.jpg",
+      "src": "assets/v3/s-f1a-coral.x4.jpg",
       "thumbnail": "assets/v3/s-f1a-coral.preview.webp",
       "type": "image",
-      "width": 2720,
-      "height": 1530,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 2720,
-        "height": 1530,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -965,7 +873,7 @@ window.TIO_CATALOG = {
         "seed": null,
         "workingSeed": 621952448,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
         "createdAt": "2026-12-16",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
@@ -976,8 +884,8 @@ window.TIO_CATALOG = {
       },
       "downloads": [
         {
-          "label": "2K 원본 JPG (업스케일 진행 중)",
-          "href": "assets/v3/s-f1a-coral.2k.jpg",
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/s-f1a-coral.x4.jpg",
           "filename": "bibersam_s-f1a-coral.jpg"
         }
       ]
