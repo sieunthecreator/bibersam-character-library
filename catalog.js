@@ -1671,6 +1671,412 @@ window.TIO_CATALOG = {
           "filename": "bibersam_exp-s-8a.jpg"
         }
       ]
+    },
+    {
+      "id": "place-a-vmaintower",
+      "title": "1편 비바샘 종합 소개 (V메인탑)",
+      "characterName": "비바토피아",
+      "category": "placefinal",
+      "subcategory": "A 구역",
+      "tags": [
+        "A 구역",
+        "확정"
+      ],
+      "src": "assets/places/place-a-vmaintower.jpg",
+      "thumbnail": "assets/places/place-a-vmaintower.preview.webp",
+      "type": "image",
+      "width": 2400,
+      "height": 3520,
+      "format": {
+        "width": 2400,
+        "height": 3520,
+        "ratio": "2400x3520",
+        "platform": "장소 시안"
+      },
+      "description": "중앙 V메인탑과 떠 있는 V 엠블럼. 탑·엠블럼의 디테일과 비율은 절대 고정.",
+      "promptKey": "place-a-vmaintower",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-16",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "20261216_A_V메인탑_확정_x4.png",
+        "internalId": "PLACE-PLACE-A-VMAINTOWER",
+        "promptRef": "",
+        "fileHash": "87c7e4c0"
+      },
+      "downloads": [
+        {
+          "label": "JPG (2400px)",
+          "href": "assets/places/place-a-vmaintower.jpg",
+          "filename": "vivatopia_place-a-vmaintower.jpg"
+        }
+      ]
+    },
+    {
+      "id": "place-a-vemblem",
+      "title": "V 엠블럼 (배경 제거, 빛 포함)",
+      "characterName": "비바토피아",
+      "category": "placefinal",
+      "subcategory": "A 구역",
+      "tags": [
+        "A 구역",
+        "확정",
+        "PNG 투명"
+      ],
+      "src": "assets/places/place-a-vemblem.png",
+      "thumbnail": "assets/places/place-a-vemblem.preview.webp",
+      "type": "image",
+      "width": 926,
+      "height": 793,
+      "format": {
+        "width": 926,
+        "height": 793,
+        "ratio": "926x793",
+        "platform": "장소 시안"
+      },
+      "description": "V메인탑 위 V 엠블럼만 잘라 배경을 빼고 빛 번짐까지 남긴 투명 PNG.",
+      "promptKey": "place-a-vemblem",
+      "transparent": true,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "20261217_A_V메인탑_V엠블럼_배경제거_빛포함.png",
+        "internalId": "PLACE-PLACE-A-VEMBLEM",
+        "promptRef": "",
+        "fileHash": "0dc6718d"
+      },
+      "downloads": [
+        {
+          "label": "투명 PNG (926px)",
+          "href": "assets/places/place-a-vemblem.png",
+          "filename": "vivatopia_place-a-vemblem.png"
+        }
+      ]
+    },
+    {
+      "id": "place-c-skylighthouse",
+      "title": "9편 비바클래스 (하늘 등대)",
+      "characterName": "비바토피아",
+      "category": "placefinal",
+      "subcategory": "C 구역",
+      "tags": [
+        "C 구역",
+        "확정"
+      ],
+      "src": "assets/places/place-c-skylighthouse.jpg",
+      "thumbnail": "assets/places/place-c-skylighthouse.preview.webp",
+      "type": "image",
+      "width": 4096,
+      "height": 2304,
+      "format": {
+        "width": 4096,
+        "height": 2304,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "하늘 위 진주빛 등대 마을. 꼭대기 수정 구슬 안에 V.",
+      "promptKey": "place-c-skylighthouse",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-16",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "20261216_C_하늘등대_확정본_V엠블럼.jpg",
+        "internalId": "PLACE-PLACE-C-SKYLIGHTHOUSE",
+        "promptRef": "",
+        "fileHash": "f780af7c"
+      },
+      "downloads": [
+        {
+          "label": "JPG (4096px)",
+          "href": "assets/places/place-c-skylighthouse.jpg",
+          "filename": "vivatopia_place-c-skylighthouse.jpg"
+        }
+      ]
+    },
+    {
+      "id": "place-d-questionbank",
+      "title": "6편 문제은행 (교육 금고)",
+      "characterName": "비바토피아",
+      "category": "placefinal",
+      "subcategory": "D 구역",
+      "tags": [
+        "D 구역",
+        "확정"
+      ],
+      "src": "assets/places/place-d-questionbank.jpg",
+      "thumbnail": "assets/places/place-d-questionbank.preview.webp",
+      "type": "image",
+      "width": 4096,
+      "height": 2304,
+      "format": {
+        "width": 4096,
+        "height": 2304,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "교육용 문제를 보관하는 호숫가 금고. 햇살 언니 확정본.",
+      "promptKey": "place-d-questionbank",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "20261217_D_문제은행_확정본.png",
+        "internalId": "PLACE-PLACE-D-QUESTIONBANK",
+        "promptRef": "",
+        "fileHash": "53b9200d"
+      },
+      "downloads": [
+        {
+          "label": "JPG (4096px)",
+          "href": "assets/places/place-d-questionbank.jpg",
+          "filename": "vivatopia_place-d-questionbank.jpg"
+        }
+      ]
+    },
+    {
+      "id": "place-i-sciencedome",
+      "title": "7편 실감형 과학관 (사이언스 돔)",
+      "characterName": "비바토피아",
+      "category": "placefinal",
+      "subcategory": "I 구역",
+      "tags": [
+        "I 구역",
+        "확정"
+      ],
+      "src": "assets/places/place-i-sciencedome.jpg",
+      "thumbnail": "assets/places/place-i-sciencedome.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3049,
+      "format": {
+        "width": 5440,
+        "height": 3049,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "호수 섬 위 유리 돔들, 큰 돔 정면의 V 유리창. 햇살 언니 확정본.",
+      "promptKey": "place-i-sciencedome",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-16",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "20261216_I_실감형과학관_확정시안.png",
+        "internalId": "PLACE-PLACE-I-SCIENCEDOME",
+        "promptRef": "",
+        "fileHash": "2a5146c6"
+      },
+      "downloads": [
+        {
+          "label": "JPG (5440px)",
+          "href": "assets/places/place-i-sciencedome.jpg",
+          "filename": "vivatopia_place-i-sciencedome.jpg"
+        }
+      ]
+    },
+    {
+      "id": "place-j-timetravelgate",
+      "title": "8편 VR 역사 답사 (타임트래블 게이트)",
+      "characterName": "비바토피아",
+      "category": "placefinal",
+      "subcategory": "J 구역",
+      "tags": [
+        "J 구역",
+        "확정"
+      ],
+      "src": "assets/places/place-j-timetravelgate.jpg",
+      "thumbnail": "assets/places/place-j-timetravelgate.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3049,
+      "format": {
+        "width": 5440,
+        "height": 3049,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "호수 위 원형 섬, 유리 링 지붕, 가운데 유리 V와 시대별 관문. 햇살 언니 확정본.",
+      "promptKey": "place-j-timetravelgate",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-16",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "20261216_J_타임게이트역사관_확정시안.png",
+        "internalId": "PLACE-PLACE-J-TIMETRAVELGATE",
+        "promptRef": "",
+        "fileHash": "ec1b2b92"
+      },
+      "downloads": [
+        {
+          "label": "JPG (5440px)",
+          "href": "assets/places/place-j-timetravelgate.jpg",
+          "filename": "vivatopia_place-j-timetravelgate.jpg"
+        }
+      ]
+    },
+    {
+      "id": "place-k-samport",
+      "title": "4편 샘포트",
+      "characterName": "비바토피아",
+      "category": "placefinal",
+      "subcategory": "K 구역",
+      "tags": [
+        "K 구역",
+        "확정"
+      ],
+      "src": "assets/places/place-k-samport.jpg",
+      "thumbnail": "assets/places/place-k-samport.preview.webp",
+      "type": "image",
+      "width": 4096,
+      "height": 2304,
+      "format": {
+        "width": 4096,
+        "height": 2304,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "호숫가 V 지붕 라운지와 크루즈. 햇살 언니 확정본.",
+      "promptKey": "place-k-samport",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "20261217_K_샘포트_확정본.png",
+        "internalId": "PLACE-PLACE-K-SAMPORT",
+        "promptRef": "",
+        "fileHash": "de42e7db"
+      },
+      "downloads": [
+        {
+          "label": "JPG (4096px)",
+          "href": "assets/places/place-k-samport.jpg",
+          "filename": "vivatopia_place-k-samport.jpg"
+        }
+      ]
+    },
+    {
+      "id": "place-k-samport-front",
+      "title": "4편 샘포트 (정면)",
+      "characterName": "비바토피아",
+      "category": "placefinal",
+      "subcategory": "K 구역",
+      "tags": [
+        "K 구역",
+        "확정"
+      ],
+      "src": "assets/places/place-k-samport-front.jpg",
+      "thumbnail": "assets/places/place-k-samport-front.preview.webp",
+      "type": "image",
+      "width": 4096,
+      "height": 2304,
+      "format": {
+        "width": 4096,
+        "height": 2304,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "샘포트 정면. 햇살 언니 확정본.",
+      "promptKey": "place-k-samport-front",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "20261217_K_샘포트_정면_확정본.png",
+        "internalId": "PLACE-PLACE-K-SAMPORT-FRONT",
+        "promptRef": "",
+        "fileHash": "4e5f4ada"
+      },
+      "downloads": [
+        {
+          "label": "JPG (4096px)",
+          "href": "assets/places/place-k-samport-front.jpg",
+          "filename": "vivatopia_place-k-samport-front.jpg"
+        }
+      ]
+    },
+    {
+      "id": "place-map-latest",
+      "title": "비바토피아 구역 배치도 (최신)",
+      "characterName": "비바토피아",
+      "category": "placefinal",
+      "subcategory": "배치도",
+      "tags": [
+        "배치도",
+        "확정"
+      ],
+      "src": "assets/places/place-map-latest.jpg",
+      "thumbnail": "assets/places/place-map-latest.preview.webp",
+      "type": "image",
+      "width": 1600,
+      "height": 1365,
+      "format": {
+        "width": 1600,
+        "height": 1365,
+        "ratio": "1600x1365",
+        "platform": "장소 시안"
+      },
+      "description": "구역별 서비스 위치와 확정 상태를 한눈에 보는 배치 안내도.",
+      "promptKey": "place-map-latest",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "20261216_밤_비바토피아_구역배치도_v9_담당표시2.png",
+        "internalId": "PLACE-PLACE-MAP-LATEST",
+        "promptRef": "",
+        "fileHash": "cf9839e8"
+      },
+      "downloads": [
+        {
+          "label": "JPG (1600px)",
+          "href": "assets/places/place-map-latest.jpg",
+          "filename": "vivatopia_place-map-latest.jpg"
+        }
+      ]
     }
   ],
   "tools": [

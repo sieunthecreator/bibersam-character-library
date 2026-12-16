@@ -34,6 +34,7 @@
     { id: 'original', label: '기준 시트 (맨몸)', icon: 'grid' },
     { id: 'teacher', label: '선생 의상', icon: 'pose' },
     { id: 'student', label: '학생 의상', icon: 'face' },
+    { id: 'placefinal', label: '장소 확정 시안', icon: 'folder' },
     { id: 'archive', label: '이전 버전', icon: 'folder' },
     { id: 'prompts', label: '프롬프트', icon: 'prompt', utility: true },
     { id: 'tools', label: 'AI 도구', icon: 'spark', utility: true },
