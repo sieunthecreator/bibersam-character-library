@@ -853,16 +853,16 @@ window.TIO_CATALOG = {
       "tags": [
         "모자",
         "확정",
-        "2K"
+        "업스케일"
       ],
-      "src": "assets/v3/t-h1-wizard.2k.jpg",
+      "src": "assets/v3/t-h1-wizard.x4.jpg",
       "thumbnail": "assets/v3/t-h1-wizard.preview.webp",
       "type": "image",
-      "width": 2720,
-      "height": 1530,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 2720,
-        "height": 1530,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -873,7 +873,7 @@ window.TIO_CATALOG = {
         "seed": null,
         "workingSeed": 610227802,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
         "createdAt": "2026-12-16",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
@@ -884,8 +884,8 @@ window.TIO_CATALOG = {
       },
       "downloads": [
         {
-          "label": "2K 원본 JPG (업스케일 진행 중)",
-          "href": "assets/v3/t-h1-wizard.2k.jpg",
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/t-h1-wizard.x4.jpg",
           "filename": "bibersam_t-h1-wizard.jpg"
         }
       ]
@@ -899,16 +899,16 @@ window.TIO_CATALOG = {
       "tags": [
         "모자",
         "확정",
-        "2K"
+        "업스케일"
       ],
-      "src": "assets/v3/t-h2-beanie.2k.jpg",
+      "src": "assets/v3/t-h2-beanie.x4.jpg",
       "thumbnail": "assets/v3/t-h2-beanie.preview.webp",
       "type": "image",
-      "width": 2720,
-      "height": 1530,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 2720,
-        "height": 1530,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -919,7 +919,7 @@ window.TIO_CATALOG = {
         "seed": null,
         "workingSeed": 1591264514,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
         "createdAt": "2026-12-16",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
@@ -930,8 +930,8 @@ window.TIO_CATALOG = {
       },
       "downloads": [
         {
-          "label": "2K 원본 JPG (업스케일 진행 중)",
-          "href": "assets/v3/t-h2-beanie.2k.jpg",
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/t-h2-beanie.x4.jpg",
           "filename": "bibersam_t-h2-beanie.jpg"
         }
       ]
@@ -945,16 +945,16 @@ window.TIO_CATALOG = {
       "tags": [
         "모자",
         "확정",
-        "2K"
+        "업스케일"
       ],
-      "src": "assets/v3/t-h3-scholar.2k.jpg",
+      "src": "assets/v3/t-h3-scholar.x4.jpg",
       "thumbnail": "assets/v3/t-h3-scholar.preview.webp",
       "type": "image",
-      "width": 2720,
-      "height": 1530,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 2720,
-        "height": 1530,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -965,7 +965,7 @@ window.TIO_CATALOG = {
         "seed": null,
         "workingSeed": 31865744,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
         "createdAt": "2026-12-16",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
@@ -976,8 +976,8 @@ window.TIO_CATALOG = {
       },
       "downloads": [
         {
-          "label": "2K 원본 JPG (업스케일 진행 중)",
-          "href": "assets/v3/t-h3-scholar.2k.jpg",
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/t-h3-scholar.x4.jpg",
           "filename": "bibersam_t-h3-scholar.jpg"
         }
       ]
@@ -991,16 +991,16 @@ window.TIO_CATALOG = {
       "tags": [
         "모자",
         "확정",
-        "2K"
+        "업스케일"
       ],
-      "src": "assets/v3/t-h4-academic.2k.jpg",
+      "src": "assets/v3/t-h4-academic.x4.jpg",
       "thumbnail": "assets/v3/t-h4-academic.preview.webp",
       "type": "image",
-      "width": 2720,
-      "height": 1530,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 2720,
-        "height": 1530,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -1011,7 +1011,7 @@ window.TIO_CATALOG = {
         "seed": null,
         "workingSeed": 1799297454,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
         "createdAt": "2026-12-16",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
@@ -1022,8 +1022,8 @@ window.TIO_CATALOG = {
       },
       "downloads": [
         {
-          "label": "2K 원본 JPG (업스케일 진행 중)",
-          "href": "assets/v3/t-h4-academic.2k.jpg",
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/t-h4-academic.x4.jpg",
           "filename": "bibersam_t-h4-academic.jpg"
         }
       ]
@@ -1221,16 +1221,16 @@ window.TIO_CATALOG = {
       "tags": [
         "머스타드 학생",
         "확정",
-        "2K"
+        "업스케일"
       ],
-      "src": "assets/v3/s-f3a-mustard.2k.jpg",
+      "src": "assets/v3/s-f3a-mustard.x4.jpg",
       "thumbnail": "assets/v3/s-f3a-mustard.preview.webp",
       "type": "image",
-      "width": 2720,
-      "height": 1530,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 2720,
-        "height": 1530,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -1241,7 +1241,7 @@ window.TIO_CATALOG = {
         "seed": null,
         "workingSeed": 2112159139,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
         "createdAt": "2026-12-16",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
@@ -1252,8 +1252,8 @@ window.TIO_CATALOG = {
       },
       "downloads": [
         {
-          "label": "2K 원본 JPG (업스케일 진행 중)",
-          "href": "assets/v3/s-f3a-mustard.2k.jpg",
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/s-f3a-mustard.x4.jpg",
           "filename": "bibersam_s-f3a-mustard.jpg"
         }
       ]
@@ -1267,16 +1267,16 @@ window.TIO_CATALOG = {
       "tags": [
         "머스타드 학생",
         "확정",
-        "2K"
+        "업스케일"
       ],
-      "src": "assets/v3/s-f3b-mustard.2k.jpg",
+      "src": "assets/v3/s-f3b-mustard.x4.jpg",
       "thumbnail": "assets/v3/s-f3b-mustard.preview.webp",
       "type": "image",
-      "width": 2720,
-      "height": 1530,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 2720,
-        "height": 1530,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -1287,7 +1287,7 @@ window.TIO_CATALOG = {
         "seed": null,
         "workingSeed": 1654861494,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
         "createdAt": "2026-12-16",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
@@ -1298,8 +1298,8 @@ window.TIO_CATALOG = {
       },
       "downloads": [
         {
-          "label": "2K 원본 JPG (업스케일 진행 중)",
-          "href": "assets/v3/s-f3b-mustard.2k.jpg",
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/s-f3b-mustard.x4.jpg",
           "filename": "bibersam_s-f3b-mustard.jpg"
         }
       ]
@@ -1313,16 +1313,16 @@ window.TIO_CATALOG = {
       "tags": [
         "하늘 헤드폰 학생",
         "확정",
-        "2K"
+        "업스케일"
       ],
-      "src": "assets/v3/s-f4a-sky.2k.jpg",
+      "src": "assets/v3/s-f4a-sky.x4.jpg",
       "thumbnail": "assets/v3/s-f4a-sky.preview.webp",
       "type": "image",
-      "width": 2720,
-      "height": 1530,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 2720,
-        "height": 1530,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -1333,7 +1333,7 @@ window.TIO_CATALOG = {
         "seed": null,
         "workingSeed": 182043151,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
         "createdAt": "2026-12-16",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
@@ -1344,8 +1344,8 @@ window.TIO_CATALOG = {
       },
       "downloads": [
         {
-          "label": "2K 원본 JPG (업스케일 진행 중)",
-          "href": "assets/v3/s-f4a-sky.2k.jpg",
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/s-f4a-sky.x4.jpg",
           "filename": "bibersam_s-f4a-sky.jpg"
         }
       ]
@@ -1359,16 +1359,16 @@ window.TIO_CATALOG = {
       "tags": [
         "하늘 헤드폰 학생",
         "확정",
-        "2K"
+        "업스케일"
       ],
-      "src": "assets/v3/s-f4b-sky.2k.jpg",
+      "src": "assets/v3/s-f4b-sky.x4.jpg",
       "thumbnail": "assets/v3/s-f4b-sky.preview.webp",
       "type": "image",
-      "width": 2720,
-      "height": 1530,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 2720,
-        "height": 1530,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -1379,7 +1379,7 @@ window.TIO_CATALOG = {
         "seed": null,
         "workingSeed": 1847014163,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
         "createdAt": "2026-12-16",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
@@ -1390,8 +1390,8 @@ window.TIO_CATALOG = {
       },
       "downloads": [
         {
-          "label": "2K 원본 JPG (업스케일 진행 중)",
-          "href": "assets/v3/s-f4b-sky.2k.jpg",
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/s-f4b-sky.x4.jpg",
           "filename": "bibersam_s-f4b-sky.jpg"
         }
       ]
@@ -1405,16 +1405,16 @@ window.TIO_CATALOG = {
       "tags": [
         "라벤더 학생",
         "확정",
-        "2K"
+        "업스케일"
       ],
-      "src": "assets/v3/s-f5a-lav.2k.jpg",
+      "src": "assets/v3/s-f5a-lav.x4.jpg",
       "thumbnail": "assets/v3/s-f5a-lav.preview.webp",
       "type": "image",
-      "width": 2720,
-      "height": 1530,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 2720,
-        "height": 1530,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -1425,7 +1425,7 @@ window.TIO_CATALOG = {
         "seed": null,
         "workingSeed": 1257087503,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
         "createdAt": "2026-12-16",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
@@ -1436,8 +1436,8 @@ window.TIO_CATALOG = {
       },
       "downloads": [
         {
-          "label": "2K 원본 JPG (업스케일 진행 중)",
-          "href": "assets/v3/s-f5a-lav.2k.jpg",
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/s-f5a-lav.x4.jpg",
           "filename": "bibersam_s-f5a-lav.jpg"
         }
       ]
@@ -1451,16 +1451,16 @@ window.TIO_CATALOG = {
       "tags": [
         "라벤더 학생",
         "확정",
-        "2K"
+        "업스케일"
       ],
-      "src": "assets/v3/s-f5b-lav.2k.jpg",
+      "src": "assets/v3/s-f5b-lav.x4.jpg",
       "thumbnail": "assets/v3/s-f5b-lav.preview.webp",
       "type": "image",
-      "width": 2720,
-      "height": 1530,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 2720,
-        "height": 1530,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -1471,7 +1471,7 @@ window.TIO_CATALOG = {
         "seed": null,
         "workingSeed": 546714486,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
         "createdAt": "2026-12-16",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
@@ -1482,8 +1482,8 @@ window.TIO_CATALOG = {
       },
       "downloads": [
         {
-          "label": "2K 원본 JPG (업스케일 진행 중)",
-          "href": "assets/v3/s-f5b-lav.2k.jpg",
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/s-f5b-lav.x4.jpg",
           "filename": "bibersam_s-f5b-lav.jpg"
         }
       ]
@@ -1497,16 +1497,16 @@ window.TIO_CATALOG = {
       "tags": [
         "코랄 학생",
         "확정",
-        "2K"
+        "업스케일"
       ],
-      "src": "assets/v3/s-h1a-coral.2k.jpg",
+      "src": "assets/v3/s-h1a-coral.x4.jpg",
       "thumbnail": "assets/v3/s-h1a-coral.preview.webp",
       "type": "image",
-      "width": 2720,
-      "height": 1530,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 2720,
-        "height": 1530,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -1517,7 +1517,7 @@ window.TIO_CATALOG = {
         "seed": null,
         "workingSeed": 1785891394,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
         "createdAt": "2026-12-16",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
@@ -1528,8 +1528,8 @@ window.TIO_CATALOG = {
       },
       "downloads": [
         {
-          "label": "2K 원본 JPG (업스케일 진행 중)",
-          "href": "assets/v3/s-h1a-coral.2k.jpg",
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/s-h1a-coral.x4.jpg",
           "filename": "bibersam_s-h1a-coral.jpg"
         }
       ]
@@ -1543,16 +1543,16 @@ window.TIO_CATALOG = {
       "tags": [
         "코랄 학생",
         "확정",
-        "2K"
+        "업스케일"
       ],
-      "src": "assets/v3/s-h1b-coral.2k.jpg",
+      "src": "assets/v3/s-h1b-coral.x4.jpg",
       "thumbnail": "assets/v3/s-h1b-coral.preview.webp",
       "type": "image",
-      "width": 2720,
-      "height": 1530,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 2720,
-        "height": 1530,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -1563,7 +1563,7 @@ window.TIO_CATALOG = {
         "seed": null,
         "workingSeed": 747166481,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
         "createdAt": "2026-12-16",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
@@ -1574,8 +1574,8 @@ window.TIO_CATALOG = {
       },
       "downloads": [
         {
-          "label": "2K 원본 JPG (업스케일 진행 중)",
-          "href": "assets/v3/s-h1b-coral.2k.jpg",
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/s-h1b-coral.x4.jpg",
           "filename": "bibersam_s-h1b-coral.jpg"
         }
       ]
@@ -1589,16 +1589,16 @@ window.TIO_CATALOG = {
       "tags": [
         "선생 표정",
         "확정",
-        "2K"
+        "업스케일"
       ],
-      "src": "assets/v3/exp-t-8a.2k.jpg",
+      "src": "assets/v3/exp-t-8a.x4.jpg",
       "thumbnail": "assets/v3/exp-t-8a.preview.webp",
       "type": "image",
-      "width": 2720,
-      "height": 1530,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 2720,
-        "height": 1530,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -1609,7 +1609,7 @@ window.TIO_CATALOG = {
         "seed": null,
         "workingSeed": 1275134753,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
         "createdAt": "2026-12-16",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
@@ -1620,8 +1620,8 @@ window.TIO_CATALOG = {
       },
       "downloads": [
         {
-          "label": "2K 원본 JPG (업스케일 진행 중)",
-          "href": "assets/v3/exp-t-8a.2k.jpg",
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/exp-t-8a.x4.jpg",
           "filename": "bibersam_exp-t-8a.jpg"
         }
       ]
@@ -1635,16 +1635,16 @@ window.TIO_CATALOG = {
       "tags": [
         "학생 표정",
         "확정",
-        "2K"
+        "업스케일"
       ],
-      "src": "assets/v3/exp-s-8a.2k.jpg",
+      "src": "assets/v3/exp-s-8a.x4.jpg",
       "thumbnail": "assets/v3/exp-s-8a.preview.webp",
       "type": "image",
-      "width": 2720,
-      "height": 1530,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 2720,
-        "height": 1530,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -1655,7 +1655,7 @@ window.TIO_CATALOG = {
         "seed": null,
         "workingSeed": 412249362,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
         "createdAt": "2026-12-16",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
@@ -1666,9 +1666,561 @@ window.TIO_CATALOG = {
       },
       "downloads": [
         {
-          "label": "2K 원본 JPG (업스케일 진행 중)",
-          "href": "assets/v3/exp-s-8a.2k.jpg",
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/exp-s-8a.x4.jpg",
           "filename": "bibersam_exp-s-8a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "t-h5-gardener",
+      "title": "선생 · 정원사 모자 + 리넨 앞치마",
+      "characterName": "비버샘",
+      "category": "teacher",
+      "subcategory": "모자",
+      "tags": [
+        "모자",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/t-h5-gardener.x4.jpg",
+      "thumbnail": "assets/v3/t-h5-gardener.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "갈색 캔버스 정원사 모자(말린 꽃 띠·파란 깃털), 세이지 리넨 반앞치마, 러스트 카디건, 오트밀 셔츠.",
+      "promptKey": "t-h5-gardener",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1437961063,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "선생_H_T5_정원사모자_리넨앞치마_1.png",
+        "internalId": "BIBER-T-H5-GARDENER-20261217",
+        "promptRef": "H_T5_v2",
+        "fileHash": "55b58b67"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/t-h5-gardener.x4.jpg",
+          "filename": "bibersam_t-h5-gardener.jpg"
+        }
+      ]
+    },
+    {
+      "id": "t-h6-tricorn",
+      "title": "선생 · 삼각모 + 트위드 여행 코트",
+      "characterName": "비버샘",
+      "category": "teacher",
+      "subcategory": "모자",
+      "tags": [
+        "모자",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/t-h6-tricorn.x4.jpg",
+      "thumbnail": "assets/v3/t-h6-tricorn.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "딥블루 펠트 삼각모(놋쇠 테두리), 회갈 헤링본 트위드 코트(팔꿈치 가죽 패치), 크림 목도리, 놋쇠 나침반.",
+      "promptKey": "t-h6-tricorn",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 464433118,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "선생_H_T6_삼각모_트위드여행코트_1.png",
+        "internalId": "BIBER-T-H6-TRICORN-20261217",
+        "promptRef": "H_T6_v2",
+        "fileHash": "9baeafdd"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/t-h6-tricorn.x4.jpg",
+          "filename": "bibersam_t-h6-tricorn.jpg"
+        }
+      ]
+    },
+    {
+      "id": "t-h7-station",
+      "title": "선생 · 역장 모자 + 더블 재킷",
+      "characterName": "비버샘",
+      "category": "teacher",
+      "subcategory": "모자",
+      "tags": [
+        "모자",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/t-h7-station.x4.jpg",
+      "thumbnail": "assets/v3/t-h7-station.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "둥근 역장 모자(은색 띠), 딥블루 더블 재킷(은 단추·하늘색 파이핑), 버건디 나비넥타이, 회중시계 줄.",
+      "promptKey": "t-h7-station",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 525496954,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "선생_H_T7_역장모자_더블재킷_1.png",
+        "internalId": "BIBER-T-H7-STATION-20261217",
+        "promptRef": "H_T7_v2",
+        "fileHash": "9f527279"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/t-h7-station.x4.jpg",
+          "filename": "bibersam_t-h7-station.jpg"
+        }
+      ]
+    },
+    {
+      "id": "t-h8-tophat",
+      "title": "선생 · 플럼 실크햇 + 가죽 앞치마",
+      "characterName": "비버샘",
+      "category": "teacher",
+      "subcategory": "모자",
+      "tags": [
+        "모자",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/t-h8-tophat.x4.jpg",
+      "thumbnail": "assets/v3/t-h8-tophat.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "낮은 플럼 펠트 실크햇(놋쇠 버클 띠), 러스트 가죽 반앞치마(파란 물약병 3개), 차콜 핀스트라이프 조끼.",
+      "promptKey": "t-h8-tophat",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 313769592,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "선생_H_T8_플럼실크햇_가죽앞치마_1.png",
+        "internalId": "BIBER-T-H8-TOPHAT-20261217",
+        "promptRef": "H_T8_v2",
+        "fileHash": "92b3be77"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/t-h8-tophat.x4.jpg",
+          "filename": "bibersam_t-h8-tophat.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s-h2a-teal",
+      "title": "청록 학생 · 남색 뾰족모자 (꼬마 마법사)",
+      "characterName": "비버샘",
+      "category": "student",
+      "subcategory": "청록 학생",
+      "tags": [
+        "청록 학생",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/s-h2a-teal.x4.jpg",
+      "thumbnail": "assets/v3/s-h2a-teal.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "남색 펠트 뾰족모자(귀 사이), 청록 울 재킷(둥근 물결 칼라·놋쇠 단추), 크림 레깅스, 부츠.",
+      "promptKey": "s-h2a-teal",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1399348272,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "학생_H_S2a_남색뾰족모자_청록재킷_1.png",
+        "internalId": "BIBER-S-H2A-TEAL-20261217",
+        "promptRef": "H_S2a_v2",
+        "fileHash": "53685c30"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/s-h2a-teal.x4.jpg",
+          "filename": "bibersam_s-h2a-teal.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s-h2b-teal",
+      "title": "청록 학생 · 뉴스보이캡 (꼬마 탐험가)",
+      "characterName": "비버샘",
+      "category": "student",
+      "subcategory": "청록 학생",
+      "tags": [
+        "청록 학생",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/s-h2b-teal.x4.jpg",
+      "thumbnail": "assets/v3/s-h2b-teal.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "트위드 뉴스보이캡(두 귀 사이), 청록 울 재킷, 남색 바지, 가죽 나침반.",
+      "promptKey": "s-h2b-teal",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 214099617,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "학생_H_S2b_뉴스보이캡_청록재킷_2.png",
+        "internalId": "BIBER-S-H2B-TEAL-20261217",
+        "promptRef": "H_S2b_r2",
+        "fileHash": "8cc2e6a0"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/s-h2b-teal.x4.jpg",
+          "filename": "bibersam_s-h2b-teal.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s-h3a-mustard",
+      "title": "머스타드 학생 · 가죽 비행모자 (꼬마 정비사)",
+      "characterName": "비버샘",
+      "category": "student",
+      "subcategory": "머스타드 학생",
+      "tags": [
+        "머스타드 학생",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/s-h3a-mustard.x4.jpg",
+      "thumbnail": "assets/v3/s-h3a-mustard.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "갈색 가죽 비행모자(귀 구멍), 머스타드 정비 재킷(지퍼), 갈색 바지·공구 주머니. 고글 없음.",
+      "promptKey": "s-h3a-mustard",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 564589714,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "학생_H_S3a_가죽비행모자_정비재킷_1.png",
+        "internalId": "BIBER-S-H3A-MUSTARD-20261217",
+        "promptRef": "H_S3a_v2",
+        "fileHash": "21a6f492"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/s-h3a-mustard.x4.jpg",
+          "filename": "bibersam_s-h3a-mustard.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s-h3b-mustard",
+      "title": "머스타드 학생 · 철도 모자 (꼬마 차장)",
+      "characterName": "비버샘",
+      "category": "student",
+      "subcategory": "머스타드 학생",
+      "tags": [
+        "머스타드 학생",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/s-h3b-mustard.x4.jpg",
+      "thumbnail": "assets/v3/s-h3b-mustard.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "남색 철도 모자(하늘색 띠), 머스타드 단추 튜닉, 하늘색 스카프, 남색 바지.",
+      "promptKey": "s-h3b-mustard",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1018289530,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "학생_H_S3b_철도모자_머스타드튜닉_1.png",
+        "internalId": "BIBER-S-H3B-MUSTARD-20261217",
+        "promptRef": "H_S3b_v2",
+        "fileHash": "3cb1dd7a"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/s-h3b-mustard.x4.jpg",
+          "filename": "bibersam_s-h3b-mustard.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s-h4a-sky",
+      "title": "하늘 헤드폰 학생 · 귀구멍 비니",
+      "characterName": "비버샘",
+      "category": "student",
+      "subcategory": "하늘 헤드폰 학생",
+      "tags": [
+        "하늘 헤드폰 학생",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/s-h4a-sky.x4.jpg",
+      "thumbnail": "assets/v3/s-h4a-sky.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "회색 골지 비니(귀 구멍, 높게), 목에 건 하늘색 헤드폰, 딥블루 니트, 크림 바지.",
+      "promptKey": "s-h4a-sky",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 287731770,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "학생_H_S4a_귀구멍비니_헤드폰_2.png",
+        "internalId": "BIBER-S-H4A-SKY-20261217",
+        "promptRef": "H_S4a_r2",
+        "fileHash": "1126703a"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/s-h4a-sky.x4.jpg",
+          "filename": "bibersam_s-h4a-sky.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s-h4b-sky",
+      "title": "하늘 헤드폰 학생 · 초록 베레 + 오트밀 망토",
+      "characterName": "비버샘",
+      "category": "student",
+      "subcategory": "하늘 헤드폰 학생",
+      "tags": [
+        "하늘 헤드폰 학생",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/s-h4b-sky.x4.jpg",
+      "thumbnail": "assets/v3/s-h4b-sky.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "초록 니트 베레, 오트밀 울 망토(털 칼라·나무 토글), 크림 니트, 목에 건 하늘색 헤드폰.",
+      "promptKey": "s-h4b-sky",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1331022809,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "학생_H_S4b_초록베레_오트밀망토_2.png",
+        "internalId": "BIBER-S-H4B-SKY-20261217",
+        "promptRef": "H_S4b_r2",
+        "fileHash": "4f55cbd9"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/s-h4b-sky.x4.jpg",
+          "filename": "bibersam_s-h4b-sky.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s-h5a-lav",
+      "title": "라벤더 학생 · 후드업 + 공예 앞치마",
+      "characterName": "비버샘",
+      "category": "student",
+      "subcategory": "라벤더 학생",
+      "tags": [
+        "라벤더 학생",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/s-h5a-lav.x4.jpg",
+      "thumbnail": "assets/v3/s-h5a-lav.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "라벤더 후드(귀 구멍)를 쓴 모습, 크림 공예 앞치마, 남색 바지.",
+      "promptKey": "s-h5a-lav",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1083942827,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "학생_H_S5a_후드업_공예앞치마_1.png",
+        "internalId": "BIBER-S-H5A-LAV-20261217",
+        "promptRef": "H_S5a_v2",
+        "fileHash": "409ba7ab"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/s-h5a-lav.x4.jpg",
+          "filename": "bibersam_s-h5a-lav.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s-h5b-lav",
+      "title": "라벤더 학생 · 은빛 티아라 + 벨벳 케이플릿",
+      "characterName": "비버샘",
+      "category": "student",
+      "subcategory": "라벤더 학생",
+      "tags": [
+        "라벤더 학생",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/s-h5b-lav.x4.jpg",
+      "thumbnail": "assets/v3/s-h5b-lav.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "작은 은빛 티아라(두 귀 사이), 남색 벨벳 케이플릿, 라벤더 후드티, 크림 주름 스커트·남색 레깅스.",
+      "promptKey": "s-h5b-lav",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 707133480,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "학생_H_S5b_은빛티아라_벨벳케이플릿_1.png",
+        "internalId": "BIBER-S-H5B-LAV-20261217",
+        "promptRef": "H_S5b_v2",
+        "fileHash": "aa260027"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/s-h5b-lav.x4.jpg",
+          "filename": "bibersam_s-h5b-lav.jpg"
         }
       ]
     },
