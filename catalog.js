@@ -1397,6 +1397,52 @@ window.TIO_CATALOG = {
       ]
     },
     {
+      "id": "exp-t-8a",
+      "title": "선생 비버 · 표정 8종 (웃음·크게웃음·놀람·생각·수줍음·엄지척·걱정·윙크)",
+      "characterName": "비버샘",
+      "category": "expression",
+      "subcategory": "선생 표정",
+      "tags": [
+        "선생 표정",
+        "확정",
+        "2K"
+      ],
+      "src": "assets/v3/exp-t-8a.2k.jpg",
+      "thumbnail": "assets/v3/exp-t-8a.preview.webp",
+      "type": "image",
+      "width": 2720,
+      "height": 1530,
+      "format": {
+        "width": 2720,
+        "height": 1530,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "3D보송 확정 얼굴 그대로, 표정은 눈·입·볼·손짓으로만. 8개 모두 앞니·볼 V 유지, 흰자·눈썹·눈꺼풀 선·안경알·안경다리 없음. 5번 수줍음 볼의 빗금만 1번 얼굴의 V 볼로 국소 교체.",
+      "promptKey": "exp-t-8a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1275134753,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K",
+        "createdAt": "2026-12-16",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "선생_표정시트_EXP_T4_5번볼수정.png",
+        "internalId": "BIBER-EXP-T-8A-20261216",
+        "promptRef": "EXP_T4",
+        "fileHash": "4c010321"
+      },
+      "downloads": [
+        {
+          "label": "2K 원본 JPG (업스케일 진행 중)",
+          "href": "assets/v3/exp-t-8a.2k.jpg",
+          "filename": "bibersam_exp-t-8a.jpg"
+        }
+      ]
+    },
+    {
       "id": "exp-s-8a",
       "title": "학생 비버 · 표정 8종 (웃음·환호·놀람·생각·수줍음·응원·걱정·윙크)",
       "characterName": "비버샘",
