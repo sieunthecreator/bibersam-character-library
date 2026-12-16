@@ -1677,9 +1677,9 @@ window.TIO_CATALOG = {
       "title": "1편 비바샘 종합 소개 (V메인탑)",
       "characterName": "비바토피아",
       "category": "placefinal",
-      "subcategory": "A 구역",
+      "subcategory": "A 구역 (1편 비바샘 종합 소개)",
       "tags": [
-        "A 구역",
+        "A 구역 (1편 비바샘 종합 소개)",
         "확정"
       ],
       "src": "assets/places/place-a-vmaintower.jpg",
@@ -1722,9 +1722,9 @@ window.TIO_CATALOG = {
       "title": "V 엠블럼 (배경 제거, 빛 포함)",
       "characterName": "비바토피아",
       "category": "placefinal",
-      "subcategory": "A 구역",
+      "subcategory": "A 구역 (1편 비바샘 종합 소개)",
       "tags": [
-        "A 구역",
+        "A 구역 (1편 비바샘 종합 소개)",
         "확정",
         "PNG 투명"
       ],
@@ -1768,9 +1768,9 @@ window.TIO_CATALOG = {
       "title": "9편 비바클래스 (하늘 등대)",
       "characterName": "비바토피아",
       "category": "placefinal",
-      "subcategory": "C 구역",
+      "subcategory": "C 구역 (9편 비바클래스)",
       "tags": [
-        "C 구역",
+        "C 구역 (9편 비바클래스)",
         "확정"
       ],
       "src": "assets/places/place-c-skylighthouse.jpg",
@@ -1813,9 +1813,9 @@ window.TIO_CATALOG = {
       "title": "6편 문제은행 (교육 금고)",
       "characterName": "비바토피아",
       "category": "placefinal",
-      "subcategory": "D 구역",
+      "subcategory": "D 구역 (6편 문제은행)",
       "tags": [
-        "D 구역",
+        "D 구역 (6편 문제은행)",
         "확정"
       ],
       "src": "assets/places/place-d-questionbank.jpg",
@@ -1858,9 +1858,9 @@ window.TIO_CATALOG = {
       "title": "7편 실감형 과학관 (사이언스 돔)",
       "characterName": "비바토피아",
       "category": "placefinal",
-      "subcategory": "I 구역",
+      "subcategory": "I 구역 (7편 실감형 과학관)",
       "tags": [
-        "I 구역",
+        "I 구역 (7편 실감형 과학관)",
         "확정"
       ],
       "src": "assets/places/place-i-sciencedome.jpg",
@@ -1903,9 +1903,9 @@ window.TIO_CATALOG = {
       "title": "8편 VR 역사 답사 (타임트래블 게이트)",
       "characterName": "비바토피아",
       "category": "placefinal",
-      "subcategory": "J 구역",
+      "subcategory": "J 구역 (8편 VR 역사 답사)",
       "tags": [
-        "J 구역",
+        "J 구역 (8편 VR 역사 답사)",
         "확정"
       ],
       "src": "assets/places/place-j-timetravelgate.jpg",
@@ -1948,9 +1948,9 @@ window.TIO_CATALOG = {
       "title": "4편 샘포트",
       "characterName": "비바토피아",
       "category": "placefinal",
-      "subcategory": "K 구역",
+      "subcategory": "K 구역 (4편 샘포트)",
       "tags": [
-        "K 구역",
+        "K 구역 (4편 샘포트)",
         "확정"
       ],
       "src": "assets/places/place-k-samport.jpg",
@@ -1993,9 +1993,9 @@ window.TIO_CATALOG = {
       "title": "4편 샘포트 (정면)",
       "characterName": "비바토피아",
       "category": "placefinal",
-      "subcategory": "K 구역",
+      "subcategory": "K 구역 (4편 샘포트)",
       "tags": [
-        "K 구역",
+        "K 구역 (4편 샘포트)",
         "확정"
       ],
       "src": "assets/places/place-k-samport-front.jpg",
