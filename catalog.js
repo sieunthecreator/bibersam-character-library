@@ -1944,8 +1944,8 @@ window.TIO_CATALOG = {
       ]
     },
     {
-      "id": "place-k-samport",
-      "title": "4편 샘포트",
+      "id": "place-k-samport-harbor",
+      "title": "4편 샘포트 (항구)",
       "characterName": "비바토피아",
       "category": "placefinal",
       "subcategory": "K 구역 (4편 샘포트)",
@@ -1953,8 +1953,8 @@ window.TIO_CATALOG = {
         "K 구역 (4편 샘포트)",
         "확정"
       ],
-      "src": "assets/places/place-k-samport.jpg",
-      "thumbnail": "assets/places/place-k-samport.preview.webp",
+      "src": "assets/places/place-k-samport-harbor.jpg",
+      "thumbnail": "assets/places/place-k-samport-harbor.preview.webp",
       "type": "image",
       "width": 4096,
       "height": 2304,
@@ -1964,8 +1964,8 @@ window.TIO_CATALOG = {
         "ratio": "16:9",
         "platform": "장소 시안"
       },
-      "description": "호숫가 V 지붕 라운지와 크루즈. 햇살 언니 확정본.",
-      "promptKey": "place-k-samport",
+      "description": "샘포트 세트의 출발점. 호숫가 V 지붕 항구 라운지에서 크루즈를 타고 휴양지로 떠나요. 햇살 언니 확정본.",
+      "promptKey": "place-k-samport-harbor",
       "transparent": false,
       "metadata": {
         "seed": null,
@@ -1975,22 +1975,22 @@ window.TIO_CATALOG = {
         "createdAt": "2026-12-17",
         "status": "approved",
         "referenceId": "비바토피아 전체 조감도",
-        "jobId": "20261217_K_샘포트_확정본.png",
-        "internalId": "PLACE-PLACE-K-SAMPORT",
+        "jobId": "20261217_K_샘포트_확정본(항구).png",
+        "internalId": "PLACE-PLACE-K-SAMPORT-HARBOR",
         "promptRef": "",
         "fileHash": "de42e7db"
       },
       "downloads": [
         {
           "label": "JPG (4096px)",
-          "href": "assets/places/place-k-samport.jpg",
-          "filename": "vivatopia_place-k-samport.jpg"
+          "href": "assets/places/place-k-samport-harbor.jpg",
+          "filename": "vivatopia_place-k-samport-harbor.jpg"
         }
       ]
     },
     {
-      "id": "place-k-samport-front",
-      "title": "4편 샘포트 (정면)",
+      "id": "place-k-samport-harbor-front",
+      "title": "4편 샘포트 (항구 · 정면)",
       "characterName": "비바토피아",
       "category": "placefinal",
       "subcategory": "K 구역 (4편 샘포트)",
@@ -1998,8 +1998,8 @@ window.TIO_CATALOG = {
         "K 구역 (4편 샘포트)",
         "확정"
       ],
-      "src": "assets/places/place-k-samport-front.jpg",
-      "thumbnail": "assets/places/place-k-samport-front.preview.webp",
+      "src": "assets/places/place-k-samport-harbor-front.jpg",
+      "thumbnail": "assets/places/place-k-samport-harbor-front.preview.webp",
       "type": "image",
       "width": 4096,
       "height": 2304,
@@ -2009,8 +2009,8 @@ window.TIO_CATALOG = {
         "ratio": "16:9",
         "platform": "장소 시안"
       },
-      "description": "샘포트 정면. 햇살 언니 확정본.",
-      "promptKey": "place-k-samport-front",
+      "description": "샘포트 항구를 정면에서 본 모습. 햇살 언니 확정본.",
+      "promptKey": "place-k-samport-harbor-front",
       "transparent": false,
       "metadata": {
         "seed": null,
@@ -2020,16 +2020,61 @@ window.TIO_CATALOG = {
         "createdAt": "2026-12-17",
         "status": "approved",
         "referenceId": "비바토피아 전체 조감도",
-        "jobId": "20261217_K_샘포트_정면_확정본.png",
-        "internalId": "PLACE-PLACE-K-SAMPORT-FRONT",
+        "jobId": "20261217_K_샘포트_정면_확정본(항구).png",
+        "internalId": "PLACE-PLACE-K-SAMPORT-HARBOR-FRONT",
         "promptRef": "",
         "fileHash": "4e5f4ada"
       },
       "downloads": [
         {
           "label": "JPG (4096px)",
-          "href": "assets/places/place-k-samport-front.jpg",
-          "filename": "vivatopia_place-k-samport-front.jpg"
+          "href": "assets/places/place-k-samport-harbor-front.jpg",
+          "filename": "vivatopia_place-k-samport-harbor-front.jpg"
+        }
+      ]
+    },
+    {
+      "id": "place-k-samport-resort",
+      "title": "4편 샘포트 (휴양지)",
+      "characterName": "비바토피아",
+      "category": "placefinal",
+      "subcategory": "K 구역 (4편 샘포트)",
+      "tags": [
+        "K 구역 (4편 샘포트)",
+        "확정"
+      ],
+      "src": "assets/places/place-k-samport-resort.jpg",
+      "thumbnail": "assets/places/place-k-samport-resort.preview.webp",
+      "type": "image",
+      "width": 4096,
+      "height": 2304,
+      "format": {
+        "width": 4096,
+        "height": 2304,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "항구에서 배를 타고 도착하는 수상 휴양지. 가운데 V 지붕 라운지와 곡선 수상 빌라들. 햇살 언니 확정본.",
+      "promptKey": "place-k-samport-resort",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "20261217_K_샘포트_확정본(휴양지).png",
+        "internalId": "PLACE-PLACE-K-SAMPORT-RESORT",
+        "promptRef": "",
+        "fileHash": "f2e0e2c7"
+      },
+      "downloads": [
+        {
+          "label": "JPG (4096px)",
+          "href": "assets/places/place-k-samport-resort.jpg",
+          "filename": "vivatopia_place-k-samport-resort.jpg"
         }
       ]
     },
