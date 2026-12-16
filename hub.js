@@ -30,7 +30,6 @@
     { id: 'teacher', label: '선생 의상', icon: 'person' },
     { id: 'student', label: '학생 의상', icon: 'face' },
     { id: 'expression', label: '표정', icon: 'smile' },
-    { id: 'archive', label: '이전 버전', icon: 'folder' },
   ];
   const PAGES = [
     { id: 'library', label: '캐릭터 라이브러리' },
