@@ -49,7 +49,7 @@ window.TIO_CATALOG = {
         "createdAt": "2026-12-14",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "20261214_3D보송비버샘_얼굴3_확정.png",
+        "jobId": "20261214_3D보송비버샘_얼굴3_얼굴기준.png",
         "internalId": "BIBER-FACE3-MASTER-20261214",
         "promptRef": "",
         "fileHash": "e0f00b5b"
