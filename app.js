@@ -31,10 +31,10 @@
     folder: '<path d="M3 7V5h7l2 3h9v12H3V7Z"/>',
   };
   const categories = [
-    { id: 'original', label: '원형 & 시트', icon: 'grid' },
-    { id: 'expressions', label: '표정', icon: 'face' },
-    { id: 'poses', label: '포즈', icon: 'pose' },
-    { id: 'samples', label: '활용 샘플', icon: 'layers' },
+    { id: 'original', label: '기준 시트 (맨몸)', icon: 'grid' },
+    { id: 'teacher', label: '선생 의상', icon: 'pose' },
+    { id: 'student', label: '학생 의상', icon: 'face' },
+    { id: 'archive', label: '이전 버전', icon: 'folder' },
     { id: 'prompts', label: '프롬프트', icon: 'prompt', utility: true },
     { id: 'tools', label: 'AI 도구', icon: 'spark', utility: true },
   ];
@@ -175,7 +175,7 @@
   }
 
   function renderNavigation() {
-    $('#categoryNav').innerHTML = categories.filter(c => !['original','expressions','poses','samples'].includes(c.id) || assets.some(x => x.category === c.id)).map((category, index) => `${category.id === 'prompts' ? '<span class="nav-divider" aria-hidden="true"></span>' : ''}<button type="button" class="nav-button" data-category="${category.id}" ${state.category === category.id ? 'aria-current="page"' : ''}>${icon(category.icon)}<span>${category.label}</span>${!category.utility ? `<span class="nav-count">${assets.filter(asset => asset.category === category.id).length}</span>` : ''}</button>`).join('');
+    $('#categoryNav').innerHTML = categories.filter(c => !['original','teacher','student','archive'].includes(c.id) || assets.some(x => x.category === c.id)).map((category, index) => `${category.id === 'prompts' ? '<span class="nav-divider" aria-hidden="true"></span>' : ''}<button type="button" class="nav-button" data-category="${category.id}" ${state.category === category.id ? 'aria-current="page"' : ''}>${icon(category.icon)}<span>${category.label}</span>${!category.utility ? `<span class="nav-count">${assets.filter(asset => asset.category === category.id).length}</span>` : ''}</button>`).join('');
   }
 
   function filteredAssets() {
@@ -307,12 +307,21 @@
     return downloads.map((file, index) => `<a class="button button-quiet button-small" href="${escapeHTML(safeURL(file.href))}" download="${escapeHTML(file.filename || '')}" data-download="${escapeHTML(asset.id)}" data-download-index="${index}">${icon('download')}${escapeHTML(file.label || formatLabel(asset))}</a>`).join('');
   }
 
+  function renderPromptCard(asset) {
+    const app = promptString(getApplication(asset));
+    if (!app) return '';
+    const seed = asset.metadata?.workingSeed;
+    return `<section class="fixed-prompt-card"><div class="fixed-prompt-head"><strong>고정 프롬프트 · EN</strong>${exists(seed) ? `<span>SEED ${escapeHTML(seed)}</span>` : ''}</div><pre>${escapeHTML(app)}</pre><button type="button" class="button button-quiet button-small" data-copy-prompt="application" data-id="${escapeHTML(asset.id)}">${icon('copy')}이 프롬프트 복사</button></section>`;
+  }
+
   function renderMetadata(asset) {
     const meta = asset.metadata;
     const rows = [
       ['내부 ID', meta.internalId || asset.id],
       ['생성 ID', meta.jobId ?? meta.generationId ?? asset.jobId],
-      ['시드', meta.seed ?? asset.seed],
+      ['작업용 고정 시드', meta.workingSeed],
+      ['원본 생성 시드', exists(meta.seed ?? asset.seed) ? (meta.seed ?? asset.seed) : '힉스필드 NB3는 공개하지 않음'],
+      ['프롬프트 키', meta.promptRef],
       ['생성 모델', meta.model || asset.model],
       ['생성 서비스', meta.provider || asset.provider],
       ['참조 ID', meta.referenceId || asset.referenceId],
@@ -326,7 +335,7 @@
 
   function renderDetailBody(asset, modal = false) {
     const parts = getPromptParts(asset);
-    return `<div class="detail-title-row"><div><h3 ${modal ? 'id="modalAssetTitle"' : ''}>${escapeHTML(asset.title)}</h3><p class="detail-category">${escapeHTML(categoryLabel(asset.category))}${asset.subcategory ? ` / ${escapeHTML(asset.subcategory)}` : ''}</p></div></div>${asset.description ? `<p class="detail-description">${escapeHTML(asset.description)}</p>` : ''}${asset.tags.length ? `<div class="detail-tags">${asset.tags.slice(0, 4).map(tag => `<span>${escapeHTML(tag)}</span>`).join('')}</div>` : ''}<div class="format-chips">${formatChips(asset, false)}</div><div class="download-row">${renderDownloadButtons(asset)}</div><div class="detail-prompt-buttons"><button type="button" class="button button-dark" data-copy-prompt="combined" data-id="${escapeHTML(asset.id)}" ${!getPrompt(asset) ? 'disabled' : ''}>${icon('copy')}통합 프롬프트 복사</button><button type="button" class="button button-quiet" data-copy-prompt="master" data-id="${escapeHTML(asset.id)}" ${!parts.master ? 'disabled' : ''}>마스터만 복사</button><button type="button" class="button button-quiet" data-copy-prompt="application" data-id="${escapeHTML(asset.id)}" ${!parts.application ? 'disabled' : ''}>응용만 복사</button></div>${renderMetadata(asset)}<p class="detail-id">${escapeHTML(asset.metadata.internalId || asset.id)}</p>`;
+    return `<div class="detail-title-row"><div><h3 ${modal ? 'id="modalAssetTitle"' : ''}>${escapeHTML(asset.title)}</h3><p class="detail-category">${escapeHTML(categoryLabel(asset.category))}${asset.subcategory ? ` / ${escapeHTML(asset.subcategory)}` : ''}</p></div></div>${asset.description ? `<p class="detail-description">${escapeHTML(asset.description)}</p>` : ''}${asset.tags.length ? `<div class="detail-tags">${asset.tags.slice(0, 4).map(tag => `<span>${escapeHTML(tag)}</span>`).join('')}</div>` : ''}<div class="format-chips">${formatChips(asset, false)}</div><div class="download-row">${renderDownloadButtons(asset)}</div><div class="detail-prompt-buttons"><button type="button" class="button button-dark" data-copy-prompt="combined" data-id="${escapeHTML(asset.id)}" ${!getPrompt(asset) ? 'disabled' : ''}>${icon('copy')}통합 프롬프트 복사</button><button type="button" class="button button-quiet" data-copy-prompt="master" data-id="${escapeHTML(asset.id)}" ${!parts.master ? 'disabled' : ''}>마스터만 복사</button><button type="button" class="button button-quiet" data-copy-prompt="application" data-id="${escapeHTML(asset.id)}" ${!parts.application ? 'disabled' : ''}>응용만 복사</button></div>${renderPromptCard(asset)}${renderMetadata(asset)}<p class="detail-id">${escapeHTML(asset.metadata.internalId || asset.id)}</p>`;
   }
 
   function renderDetail() {
