@@ -209,16 +209,16 @@ window.TIO_CATALOG = {
       "tags": [
         "주토피아식",
         "확정",
-        "2K"
+        "업스케일"
       ],
-      "src": "assets/v3/t-zoo-fieldcoat.2k.jpg",
+      "src": "assets/v3/t-zoo-fieldcoat.x4.jpg",
       "thumbnail": "assets/v3/t-zoo-fieldcoat.preview.webp",
       "type": "image",
-      "width": 2720,
-      "height": 1530,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 2720,
-        "height": 1530,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -229,7 +229,7 @@ window.TIO_CATALOG = {
         "seed": null,
         "workingSeed": 1247822319,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
         "createdAt": "2026-12-16",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
@@ -240,8 +240,8 @@ window.TIO_CATALOG = {
       },
       "downloads": [
         {
-          "label": "2K 원본 JPG (업스케일 진행 중)",
-          "href": "assets/v3/t-zoo-fieldcoat.2k.jpg",
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/t-zoo-fieldcoat.x4.jpg",
           "filename": "bibersam_t-zoo-fieldcoat.jpg"
         }
       ]
@@ -1071,6 +1071,98 @@ window.TIO_CATALOG = {
           "label": "2K 원본 JPG (업스케일 진행 중)",
           "href": "assets/v3/s-f3b-mustard.2k.jpg",
           "filename": "bibersam_s-f3b-mustard.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s-f4a-sky",
+      "title": "하늘 헤드폰 학생 · 은빛 후드",
+      "characterName": "비버샘",
+      "category": "student",
+      "subcategory": "하늘 헤드폰 학생",
+      "tags": [
+        "하늘 헤드폰 학생",
+        "확정",
+        "2K"
+      ],
+      "src": "assets/v3/s-f4a-sky.2k.jpg",
+      "thumbnail": "assets/v3/s-f4a-sky.preview.webp",
+      "type": "image",
+      "width": 2720,
+      "height": 1530,
+      "format": {
+        "width": 2720,
+        "height": 1530,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "은빛 후드 재킷(하늘색 빛 솔기), 목에 건 헤드폰, 조거 바지.",
+      "promptKey": "s-f4a-sky",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 182043151,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K",
+        "createdAt": "2026-12-16",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "학생_F_S4a_하늘헤드폰_은빛후드_1.png",
+        "internalId": "BIBER-S-F4A-SKY-20261216",
+        "promptRef": "F_S4a",
+        "fileHash": "8ad9c20e"
+      },
+      "downloads": [
+        {
+          "label": "2K 원본 JPG (업스케일 진행 중)",
+          "href": "assets/v3/s-f4a-sky.2k.jpg",
+          "filename": "bibersam_s-f4a-sky.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s-f4b-sky",
+      "title": "하늘 헤드폰 학생 · 별무늬 니트",
+      "characterName": "비버샘",
+      "category": "student",
+      "subcategory": "하늘 헤드폰 학생",
+      "tags": [
+        "하늘 헤드폰 학생",
+        "확정",
+        "2K"
+      ],
+      "src": "assets/v3/s-f4b-sky.2k.jpg",
+      "thumbnail": "assets/v3/s-f4b-sky.preview.webp",
+      "type": "image",
+      "width": 2720,
+      "height": 1530,
+      "format": {
+        "width": 2720,
+        "height": 1530,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "별무늬 니트와 흰 깃, 머리에 쓴 헤드폰, 작은 배낭.",
+      "promptKey": "s-f4b-sky",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1847014163,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K",
+        "createdAt": "2026-12-16",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "학생_F_S4b_하늘헤드폰_니트스웨터_1.png",
+        "internalId": "BIBER-S-F4B-SKY-20261216",
+        "promptRef": "F_S4b",
+        "fileHash": "ee173312"
+      },
+      "downloads": [
+        {
+          "label": "2K 원본 JPG (업스케일 진행 중)",
+          "href": "assets/v3/s-f4b-sky.2k.jpg",
+          "filename": "bibersam_s-f4b-sky.jpg"
         }
       ]
     },
