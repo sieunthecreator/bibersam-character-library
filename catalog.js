@@ -255,16 +255,16 @@ window.TIO_CATALOG = {
       "tags": [
         "주토피아식",
         "확정",
-        "2K"
+        "업스케일"
       ],
-      "src": "assets/v3/t-zoo-cardigan.2k.jpg",
+      "src": "assets/v3/t-zoo-cardigan.x4.jpg",
       "thumbnail": "assets/v3/t-zoo-cardigan.preview.webp",
       "type": "image",
-      "width": 2720,
-      "height": 1530,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 2720,
-        "height": 1530,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -275,7 +275,7 @@ window.TIO_CATALOG = {
         "seed": null,
         "workingSeed": 199284175,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
         "createdAt": "2026-12-16",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
@@ -286,8 +286,8 @@ window.TIO_CATALOG = {
       },
       "downloads": [
         {
-          "label": "2K 원본 JPG (업스케일 진행 중)",
-          "href": "assets/v3/t-zoo-cardigan.2k.jpg",
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/t-zoo-cardigan.x4.jpg",
           "filename": "bibersam_t-zoo-cardigan.jpg"
         }
       ]
@@ -1255,6 +1255,98 @@ window.TIO_CATALOG = {
           "label": "2K 원본 JPG (업스케일 진행 중)",
           "href": "assets/v3/s-f5b-lav.2k.jpg",
           "filename": "bibersam_s-f5b-lav.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s-h1a-coral",
+      "title": "코랄 학생 · 니트 베레 (도서관 견습생)",
+      "characterName": "비버샘",
+      "category": "student",
+      "subcategory": "코랄 학생",
+      "tags": [
+        "코랄 학생",
+        "확정",
+        "2K"
+      ],
+      "src": "assets/v3/s-h1a-coral.2k.jpg",
+      "thumbnail": "assets/v3/s-h1a-coral.preview.webp",
+      "type": "image",
+      "width": 2720,
+      "height": 1530,
+      "format": {
+        "width": 2720,
+        "height": 1530,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "코랄 니트 베레(귀 사이), 크림 케이블 니트, 갈색 반바지·남색 니삭스, 책 가방. 고전 판타지풍.",
+      "promptKey": "s-h1a-coral",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1785891394,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K",
+        "createdAt": "2026-12-16",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "학생_H_S1a_코랄_니트베레_1.png",
+        "internalId": "BIBER-S-H1A-CORAL-20261216",
+        "promptRef": "H_S1a",
+        "fileHash": "ea728a41"
+      },
+      "downloads": [
+        {
+          "label": "2K 원본 JPG (업스케일 진행 중)",
+          "href": "assets/v3/s-h1a-coral.2k.jpg",
+          "filename": "bibersam_s-h1a-coral.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s-h1b-coral",
+      "title": "코랄 학생 · 방울 귀덮개 모자 (겨울 숲)",
+      "characterName": "비버샘",
+      "category": "student",
+      "subcategory": "코랄 학생",
+      "tags": [
+        "코랄 학생",
+        "확정",
+        "2K"
+      ],
+      "src": "assets/v3/s-h1b-coral.2k.jpg",
+      "thumbnail": "assets/v3/s-h1b-coral.preview.webp",
+      "type": "image",
+      "width": 2720,
+      "height": 1530,
+      "format": {
+        "width": 2720,
+        "height": 1530,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "코랄 방울 귀덮개 니트 모자(귀가 위로 나옴), 회갈 더플 코트, 크림 장갑.",
+      "promptKey": "s-h1b-coral",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 747166481,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K",
+        "createdAt": "2026-12-16",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "학생_H_S1b_코랄_방울귀덮개_1.png",
+        "internalId": "BIBER-S-H1B-CORAL-20261216",
+        "promptRef": "H_S1b",
+        "fileHash": "2c88db11"
+      },
+      "downloads": [
+        {
+          "label": "2K 원본 JPG (업스케일 진행 중)",
+          "href": "assets/v3/s-h1b-coral.2k.jpg",
+          "filename": "bibersam_s-h1b-coral.jpg"
         }
       ]
     },
