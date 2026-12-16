@@ -1719,7 +1719,7 @@ window.TIO_CATALOG = {
     },
     {
       "id": "place-a-vemblem",
-      "title": "V 엠블럼 (배경 제거, 빛 포함)",
+      "title": "V 엠블럼 (배경 제거, 빛 포함 · 업스케일)",
       "characterName": "비바토피아",
       "category": "placefinal",
       "subcategory": "A 구역 (1편 비바샘 종합 소개)",
@@ -1731,12 +1731,12 @@ window.TIO_CATALOG = {
       "src": "assets/places/place-a-vemblem.png",
       "thumbnail": "assets/places/place-a-vemblem.preview.webp",
       "type": "image",
-      "width": 926,
-      "height": 793,
+      "width": 3355,
+      "height": 2903,
       "format": {
-        "width": 926,
-        "height": 793,
-        "ratio": "926x793",
+        "width": 3355,
+        "height": 2903,
+        "ratio": "3355x2903",
         "platform": "장소 시안"
       },
       "description": "V메인탑 위 V 엠블럼만 잘라 배경을 빼고 빛 번짐까지 남긴 투명 PNG.",
@@ -1750,14 +1750,14 @@ window.TIO_CATALOG = {
         "createdAt": "2026-12-17",
         "status": "approved",
         "referenceId": "비바토피아 전체 조감도",
-        "jobId": "20261217_A_V메인탑_V엠블럼_배경제거_빛포함.png",
+        "jobId": "20261217_A_V메인탑_V엠블럼_배경제거_빛포함_x4.png",
         "internalId": "PLACE-PLACE-A-VEMBLEM",
         "promptRef": "",
-        "fileHash": "0dc6718d"
+        "fileHash": "86ce1be6"
       },
       "downloads": [
         {
-          "label": "투명 PNG (926px)",
+          "label": "투명 PNG (3355px)",
           "href": "assets/places/place-a-vemblem.png",
           "filename": "vivatopia_place-a-vemblem.png"
         }
