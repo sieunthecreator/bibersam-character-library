@@ -937,6 +937,98 @@ window.TIO_CATALOG = {
       ]
     },
     {
+      "id": "t-h3-scholar",
+      "title": "선생 · 학자 모자 + 월넛 가운",
+      "characterName": "비버샘",
+      "category": "teacher",
+      "subcategory": "모자",
+      "tags": [
+        "모자",
+        "확정",
+        "2K"
+      ],
+      "src": "assets/v3/t-h3-scholar.2k.jpg",
+      "thumbnail": "assets/v3/t-h3-scholar.preview.webp",
+      "type": "image",
+      "width": 2720,
+      "height": 1530,
+      "format": {
+        "width": 2720,
+        "height": 1530,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "머스터드 펠트 학자 모자(한쪽으로 늘어짐), 월넛 브라운 울 가운, 남색 조끼, 책.",
+      "promptKey": "t-h3-scholar",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 31865744,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K",
+        "createdAt": "2026-12-16",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "선생_H_T3_학자모자_가운_1.png",
+        "internalId": "BIBER-T-H3-SCHOLAR-20261216",
+        "promptRef": "H_T3",
+        "fileHash": "81e63b8f"
+      },
+      "downloads": [
+        {
+          "label": "2K 원본 JPG (업스케일 진행 중)",
+          "href": "assets/v3/t-h3-scholar.2k.jpg",
+          "filename": "bibersam_t-h3-scholar.jpg"
+        }
+      ]
+    },
+    {
+      "id": "t-h4-academic",
+      "title": "선생 · 벨벳 학사모 + 별자리 로브",
+      "characterName": "비버샘",
+      "category": "teacher",
+      "subcategory": "모자",
+      "tags": [
+        "모자",
+        "확정",
+        "2K"
+      ],
+      "src": "assets/v3/t-h4-academic.2k.jpg",
+      "thumbnail": "assets/v3/t-h4-academic.preview.webp",
+      "type": "image",
+      "width": 2720,
+      "height": 1530,
+      "format": {
+        "width": 2720,
+        "height": 1530,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "남색 벨벳 학사 베레(은색 술), 엉덩이 길이 남색 벨벳 로브, 은사 별자리 자수, 망원경.",
+      "promptKey": "t-h4-academic",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1799297454,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K",
+        "createdAt": "2026-12-16",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "선생_H_T4_벨벳학사모_로브_1.png",
+        "internalId": "BIBER-T-H4-ACADEMIC-20261216",
+        "promptRef": "H_T4",
+        "fileHash": "eb3f19ad"
+      },
+      "downloads": [
+        {
+          "label": "2K 원본 JPG (업스케일 진행 중)",
+          "href": "assets/v3/t-h4-academic.2k.jpg",
+          "filename": "bibersam_t-h4-academic.jpg"
+        }
+      ]
+    },
+    {
       "id": "s-f1a-coral",
       "title": "코랄 학생 · 탐험 망토",
       "characterName": "비버샘",
