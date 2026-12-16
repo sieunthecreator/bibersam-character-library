@@ -9,9 +9,17 @@
  *   TEAM_CODES    : {"입장코드":"이름",...} JSON
  *   REPO          : "sieunthecreator/bibersam-character-library"
  *   ALLOWED_ORIGIN: "https://sieunthecreator.github.io"
+ *   RATE_LIMITER  : (선택) Rate Limiting 바인딩. 있으면 IP·주소별 분당 횟수를 제한
  */
 const PAGES = ['world', 'places', 'placechars', 'storyboard', 'service', 'audio'];
 const MAX = 25 * 1024 * 1024;
+// 받는 파일: 이미지·영상·음성·PDF. 스크립트가 실행될 수 있는 html·svg 등은 받지 않음
+const TYPES = {
+  image: ['png', 'jpg', 'jpeg', 'webp', 'gif', 'avif', 'heic', 'bmp'],
+  video: ['mp4', 'mov', 'webm', 'm4v'],
+  audio: ['mp3', 'wav', 'm4a', 'aac', 'ogg', 'flac'],
+  file: ['pdf'],
+};
 const SLUG = { '김햇살': 'haessal', '김홍완': 'hongwan', '최시은': 'sieun' };
 
 export default {
@@ -25,10 +33,15 @@ export default {
     if (req.method === 'OPTIONS') return new Response(null, { headers: cors });
     if (req.method !== 'POST') return json({ error: 'POST만 받아요' }, 405);
     const path = new URL(req.url).pathname.replace(/\/$/, '');
+    if (env.RATE_LIMITER) { // 입장코드 확인보다 먼저: 코드 대입 시도도 막음
+      const { success } = await env.RATE_LIMITER.limit({ key: `${path}:${req.headers.get('CF-Connecting-IP') || ''}` });
+      if (!success) return json({ error: '잠시 뒤에 다시 시도해 주세요 (1분에 10번까지)' }, 429);
+    }
     let body;
-    try { body = await req.json(); } catch { return json({ error: '요청 형식이 잘못됐어요' }, 400); }
+    try { body = Object(await req.json()); } catch { return json({ error: '요청 형식이 잘못됐어요' }, 400); }
     const codes = JSON.parse(env.TEAM_CODES || '{}');
-    const name = codes[String(body.code || '').trim().toLowerCase()];
+    const code = String(body.code || '').trim().toLowerCase();
+    const name = Object.hasOwn(codes, code) ? codes[code] : ''; // 'constructor' 같은 기본 속성 이름이 통과하지 않게
     if (!name) return json({ error: '입장코드를 다시 확인해 주세요' }, 401);
     if (path.endsWith('/auth')) return json({ name });
     if (!path.endsWith('/upload')) return json({ error: '없는 주소예요' }, 404);
@@ -49,11 +62,12 @@ export default {
     const id = `${body.page}-${now.toISOString().replace(/\D/g, '').slice(0, 14)}-${Math.random().toString(36).slice(2, 6)}`;
     let filePath = '', type = 'link';
     if (body.fileData) {
+      if (typeof body.fileData !== 'string') return json({ error: '요청 형식이 잘못됐어요' }, 400);
       const size = Math.floor(body.fileData.length * 3 / 4);
       if (size > MAX) return json({ error: '25MB가 넘어요. 링크로 올려 주세요' }, 413);
       const ext = (String(body.fileName || '').match(/\.([a-z0-9]{2,5})$/i) || [, 'bin'])[1].toLowerCase();
-      const ft = String(body.fileType || '');
-      type = ft.startsWith('image/') ? 'image' : ft.startsWith('video/') ? 'video' : ft.startsWith('audio/') ? 'audio' : 'file';
+      type = Object.keys(TYPES).find(t => TYPES[t].includes(ext));
+      if (!type) return json({ error: '이미지·영상·음성·PDF만 올릴 수 있어요' }, 415);
       filePath = `archive/files/${body.page}/${id}.${ext}`;
     }
     const item = {

@@ -196,7 +196,7 @@
   /* ── 로고·심벌 ── */
   function renderLogo() {
     $('#stage').classList.add('no-detail');
-    $('#side').innerHTML = `<p class="side-label">BRAND</p><button type="button" class="side-item" aria-current="true">${icon('grid')}<span>로고·심벌</span></button><div class="side-foot"><strong>비바샘 브랜드 라이브러리</strong>초등 비바샘 브랜드 라이브러리의 로고·심벌 화면을 그대로 불러와요. 색 바꾸기·V 심벌·PNG/SVG 저장을 여기서 바로 할 수 있어요.<br><a href="${esc(CFG.logoEmbedUrl)}" target="_blank" rel="noopener" style="color:var(--accent);font-weight:700">새 창으로 열기 ↗</a></div>`;
+    $('#side').innerHTML = `<p class="side-label">BRAND</p><button type="button" class="side-item" aria-current="true">${icon('grid')}<span>로고·심벌</span></button><div class="side-foot"><strong>비바샘 브랜드 라이브러리</strong>초등 비바샘 브랜드 라이브러리의 로고·심벌 화면을 그대로 불러와요. 색 바꾸기·V 심벌·PNG/SVG 저장을 여기서 바로 할 수 있어요.<br><a href="https://vivasheet.dumokquoka.com/#logo" target="_blank" rel="noopener" style="color:var(--accent);font-weight:700">새 창으로 열기 ↗</a></div>`;
     $('#center').innerHTML = `<div class="center-head"><div><h1>로고·심벌</h1><p>로고 색 바꾸기 · V 심벌 단독 · 원본 세트 · 브랜드 색상</p></div></div><div class="embed"><iframe src="${esc(CFG.logoEmbedUrl)}" title="비바샘 로고·심벌" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`;
   }
 
@@ -221,7 +221,7 @@
         <label class="field full">메모<textarea id="upNote" rows="2" maxlength="400" placeholder="무엇인지, 어디에 쓰는지 짧게"></textarea></label>
         <label class="field">영어 고정 프롬프트 (있으면)<textarea id="upPrompt" rows="3" maxlength="6000"></textarea></label>
         <div class="form-grid" style="grid-template-columns:1fr;gap:14px"><label class="field">시드 (있으면)<input id="upSeed" maxlength="40"></label><label class="field">만든 도구<input id="upTool" maxlength="60" placeholder="예: 힉스필드 나노바나나 3"></label></div>
-        <div class="field full"><span>파일 또는 링크</span><div class="drop" id="drop">여기에 파일을 끌어다 놓거나 <button type="button" class="btn btn-line" style="min-height:30px" data-pick="1">파일 고르기</button><input id="upFile" type="file" hidden accept="image/*,video/*,audio/*,application/pdf"><div id="fileName" style="margin-top:8px;font-weight:700;color:var(--ink)"></div></div><input id="upLink" type="url" placeholder="또는 링크 (구글 드라이브 등)" style="margin-top:8px;border:1px solid var(--line);border-radius:8px;padding:10px 12px"></div>
+        <div class="field full"><span>파일 또는 링크</span><div class="drop" id="drop">여기에 파일을 끌어다 놓거나 <button type="button" class="btn btn-line" style="min-height:30px" data-pick="1">파일 고르기</button><input id="upFile" type="file" hidden accept=".png,.jpg,.jpeg,.webp,.gif,.avif,.heic,.bmp,.mp4,.mov,.webm,.m4v,.mp3,.wav,.m4a,.aac,.ogg,.flac,.pdf"><div id="fileName" style="margin-top:8px;font-weight:700;color:var(--ink)"></div></div><input id="upLink" type="url" placeholder="또는 링크 (구글 드라이브 등)" style="margin-top:8px;border:1px solid var(--line);border-radius:8px;padding:10px 12px"></div>
         <p class="err full" id="upErr"></p>
         <div class="full row"><button class="btn btn-accent" id="upSend" ${CFG.uploadEndpoint ? '' : 'disabled'}>${icon('upload')}올리기</button></div>
       </form>`;

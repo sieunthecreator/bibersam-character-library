@@ -2,5 +2,5 @@
 window.HUB_CONFIG = {
   uploadEndpoint: '',
   repo: 'sieunthecreator/bibersam-character-library',
-  logoEmbedUrl: 'https://vivasheet.dumokquoka.com/#logo'
+  logoEmbedUrl: 'https://vivasheet.dumokquoka.com/embed/logo'
 };
