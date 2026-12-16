@@ -711,16 +711,16 @@ window.TIO_CATALOG = {
       "tags": [
         "판타지",
         "확정",
-        "2K"
+        "업스케일"
       ],
-      "src": "assets/v3/t-f06-star.2k.jpg",
+      "src": "assets/v3/t-f06-star.x4.jpg",
       "thumbnail": "assets/v3/t-f06-star.preview.webp",
       "type": "image",
-      "width": 2720,
-      "height": 1530,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 2720,
-        "height": 1530,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -731,7 +731,7 @@ window.TIO_CATALOG = {
         "seed": null,
         "workingSeed": 1116823391,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
         "createdAt": "2026-12-16",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
@@ -742,8 +742,8 @@ window.TIO_CATALOG = {
       },
       "downloads": [
         {
-          "label": "2K 원본 JPG (업스케일 진행 중)",
-          "href": "assets/v3/t-f06-star.2k.jpg",
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/t-f06-star.x4.jpg",
           "filename": "bibersam_t-f06-star.jpg"
         }
       ]
@@ -757,16 +757,16 @@ window.TIO_CATALOG = {
       "tags": [
         "판타지",
         "확정",
-        "2K"
+        "업스케일"
       ],
-      "src": "assets/v3/t-f07-gardener.2k.jpg",
+      "src": "assets/v3/t-f07-gardener.x4.jpg",
       "thumbnail": "assets/v3/t-f07-gardener.preview.webp",
       "type": "image",
-      "width": 2720,
-      "height": 1530,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 2720,
-        "height": 1530,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -777,7 +777,7 @@ window.TIO_CATALOG = {
         "seed": null,
         "workingSeed": 1672482035,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
         "createdAt": "2026-12-16",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
@@ -788,8 +788,8 @@ window.TIO_CATALOG = {
       },
       "downloads": [
         {
-          "label": "2K 원본 JPG (업스케일 진행 중)",
-          "href": "assets/v3/t-f07-gardener.2k.jpg",
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/t-f07-gardener.x4.jpg",
           "filename": "bibersam_t-f07-gardener.jpg"
         }
       ]
@@ -1481,6 +1481,52 @@ window.TIO_CATALOG = {
           "label": "2K 원본 JPG (업스케일 진행 중)",
           "href": "assets/v3/s-h1b-coral.2k.jpg",
           "filename": "bibersam_s-h1b-coral.jpg"
+        }
+      ]
+    },
+    {
+      "id": "exp-s-8a",
+      "title": "학생 비버 · 표정 8종 (웃음·환호·놀람·생각·수줍음·응원·걱정·윙크)",
+      "characterName": "비버샘",
+      "category": "expression",
+      "subcategory": "학생 표정",
+      "tags": [
+        "학생 표정",
+        "확정",
+        "2K"
+      ],
+      "src": "assets/v3/exp-s-8a.2k.jpg",
+      "thumbnail": "assets/v3/exp-s-8a.preview.webp",
+      "type": "image",
+      "width": 2720,
+      "height": 1530,
+      "format": {
+        "width": 2720,
+        "height": 1530,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "3D보송 확정 얼굴 그대로, 표정은 눈·입·볼·손짓으로만. 8개 모두 앞니·볼 V 유지, 흰자·눈썹·안경알 없음. 4번 생각 얼굴의 아주 얇은 눈꺼풀 선 1곳만 국소 보정.",
+      "promptKey": "exp-s-8a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 412249362,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K",
+        "createdAt": "2026-12-16",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "학생_표정시트_4_EXP_S4_눈꺼풀선수정.png",
+        "internalId": "BIBER-EXP-S-8A-20261216",
+        "promptRef": "EXP_S4",
+        "fileHash": "98926d11"
+      },
+      "downloads": [
+        {
+          "label": "2K 원본 JPG (업스케일 진행 중)",
+          "href": "assets/v3/exp-s-8a.2k.jpg",
+          "filename": "bibersam_exp-s-8a.jpg"
         }
       ]
     }
