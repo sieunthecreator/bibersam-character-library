@@ -845,6 +845,98 @@ window.TIO_CATALOG = {
       ]
     },
     {
+      "id": "t-h1-wizard",
+      "title": "선생 · 마법사 모자 + 벨벳 케이프",
+      "characterName": "비버샘",
+      "category": "teacher",
+      "subcategory": "모자",
+      "tags": [
+        "모자",
+        "확정",
+        "2K"
+      ],
+      "src": "assets/v3/t-h1-wizard.2k.jpg",
+      "thumbnail": "assets/v3/t-h1-wizard.preview.webp",
+      "type": "image",
+      "width": 2720,
+      "height": 1530,
+      "format": {
+        "width": 2720,
+        "height": 1530,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "청회색 펠트 마법사 모자, 남색 벨벳 하프 케이프, 크림 케이블니트 조끼, 놋쇠 걸쇠.",
+      "promptKey": "t-h1-wizard",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 610227802,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K",
+        "createdAt": "2026-12-16",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "선생_H_T1_마법사모자_케이프_1.png",
+        "internalId": "BIBER-T-H1-WIZARD-20261216",
+        "promptRef": "H_T1",
+        "fileHash": "245f565a"
+      },
+      "downloads": [
+        {
+          "label": "2K 원본 JPG (업스케일 진행 중)",
+          "href": "assets/v3/t-h1-wizard.2k.jpg",
+          "filename": "bibersam_t-h1-wizard.jpg"
+        }
+      ]
+    },
+    {
+      "id": "t-h2-beanie",
+      "title": "선생 · 방울 비니 + 더플코트",
+      "characterName": "비버샘",
+      "category": "teacher",
+      "subcategory": "모자",
+      "tags": [
+        "모자",
+        "확정",
+        "2K"
+      ],
+      "src": "assets/v3/t-h2-beanie.2k.jpg",
+      "thumbnail": "assets/v3/t-h2-beanie.preview.webp",
+      "type": "image",
+      "width": 2720,
+      "height": 1530,
+      "format": {
+        "width": 2720,
+        "height": 1530,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "카멜 니트 방울 비니, 카멜 더플코트(나무 토글), 초록 니트 목도리·장갑, 작은 랜턴.",
+      "promptKey": "t-h2-beanie",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1591264514,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K",
+        "createdAt": "2026-12-16",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "선생_H_T2_방울비니_더플코트_1.png",
+        "internalId": "BIBER-T-H2-BEANIE-20261216",
+        "promptRef": "H_T2",
+        "fileHash": "5ed8c502"
+      },
+      "downloads": [
+        {
+          "label": "2K 원본 JPG (업스케일 진행 중)",
+          "href": "assets/v3/t-h2-beanie.2k.jpg",
+          "filename": "bibersam_t-h2-beanie.jpg"
+        }
+      ]
+    },
+    {
       "id": "s-f1a-coral",
       "title": "코랄 학생 · 탐험 망토",
       "characterName": "비버샘",
