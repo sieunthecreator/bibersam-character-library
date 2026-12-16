@@ -17,44 +17,48 @@ window.TIO_CATALOG = {
   "heroPoster": "assets/bibersam_hero_poster.jpg",
   "assets": [
     {
-      "id": "biber-sheet",
-      "title": "3D보송 확정 시트 · 몸 4면 + 얼굴 3",
+      "id": "face3-master",
+      "title": "3D보송 확정 얼굴 3종 (기본·웃음·놀람)",
       "characterName": "비버샘",
       "category": "original",
       "subcategory": "확정 원형 (얼굴 기준)",
       "tags": [
         "확정 원형 (얼굴 기준)",
-        "확정"
+        "확정",
+        "업스케일"
       ],
-      "src": "assets/bibersam_character_sheet_4K.png",
-      "thumbnail": "assets/bibersam_character_sheet_4K.preview.webp",
+      "src": "assets/v3/face3-master.x4.jpg",
+      "thumbnail": "assets/v3/face3-master.preview.webp",
       "type": "image",
-      "width": 4096,
-      "height": 2304,
+      "width": 5440,
+      "height": 1502,
       "format": {
-        "width": 4096,
-        "height": 2304,
+        "width": 5440,
+        "height": 1502,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
-      "description": "정면·3/4·옆·뒤 전신과 표정 3종을 한눈에 보는 확정 캐릭터 시트(4096×2304). 원본 10880×6120 업스케일본에서 줄였습니다.",
-      "promptKey": "reference-only",
+      "description": "모든 의상·표정 시트의 얼굴 기준. 12/14 확정 시트에서 얼굴 줄만 잘라 냄(몸 4면은 옛 비율이라 쓰지 않음). 얼굴은 이후 한 번도 바꾸지 않았어요.",
+      "promptKey": "face3-master",
       "transparent": false,
       "metadata": {
         "seed": null,
-        "provider": "Google Flow · 사용자 제공",
-        "model": "Nano Banana 3 → 4× 업스케일(털 질감 복원)",
+        "workingSeed": 1626344284,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
         "createdAt": "2026-12-14",
-        "referenceId": "d9af5212-3f9b-4fa8-8b05-f0d813c99afb",
         "status": "approved",
-        "internalId": "BIBER-SHEET",
-        "jobId": "d9af5212-3f9b-4fa8-8b05-f0d813c99afb"
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "20261214_3D보송비버샘_얼굴3_확정.png",
+        "internalId": "BIBER-FACE3-MASTER-20261214",
+        "promptRef": "",
+        "fileHash": "e0f00b5b"
       },
       "downloads": [
         {
-          "label": "PNG",
-          "href": "assets/bibersam_character_sheet_4K.png",
-          "filename": "bibersam_character_sheet_4K.png"
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/face3-master.x4.jpg",
+          "filename": "bibersam_face3-master.jpg"
         }
       ]
     },
@@ -803,16 +807,16 @@ window.TIO_CATALOG = {
       "tags": [
         "판타지",
         "확정",
-        "2K"
+        "업스케일"
       ],
-      "src": "assets/v3/t-f08-festival.2k.jpg",
+      "src": "assets/v3/t-f08-festival.x4.jpg",
       "thumbnail": "assets/v3/t-f08-festival.preview.webp",
       "type": "image",
-      "width": 2720,
-      "height": 1530,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 2720,
-        "height": 1530,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -823,7 +827,7 @@ window.TIO_CATALOG = {
         "seed": null,
         "workingSeed": 873106206,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
         "createdAt": "2026-12-16",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
@@ -834,8 +838,8 @@ window.TIO_CATALOG = {
       },
       "downloads": [
         {
-          "label": "2K 원본 JPG (업스케일 진행 중)",
-          "href": "assets/v3/t-f08-festival.2k.jpg",
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/t-f08-festival.x4.jpg",
           "filename": "bibersam_t-f08-festival.jpg"
         }
       ]
