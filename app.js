@@ -35,6 +35,7 @@
     { id: 'expressions', label: '표정', icon: 'face' },
     { id: 'teacher', label: '선생 의상', icon: 'pose' },
     { id: 'student', label: '학생 의상', icon: 'face' },
+    { id: 'npc', label: 'NPC 블렌더용', icon: 'pose' },
     { id: 'placefinal', label: '장소 확정 시안', icon: 'folder' },
     { id: 'placeelement', label: '소품 (Props)', icon: 'folder' },
     { id: 'droneshow', label: '드론쇼', icon: 'folder' },

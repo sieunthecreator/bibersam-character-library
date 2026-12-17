@@ -29,6 +29,7 @@
     { id: 'original', label: '기준 시트 (맨몸)', icon: 'grid' },
     { id: 'teacher', label: '선생 의상', icon: 'person' },
     { id: 'student', label: '학생 의상', icon: 'face' },
+    { id: 'npc', label: 'NPC 블렌더용', icon: 'person' },
     { id: 'expression', label: '표정', icon: 'smile' },
     { id: 'placefinal', label: '장소 확정 시안', icon: 'grid' },
     { id: 'placeelement', label: '소품 (Props)', icon: 'grid' },
