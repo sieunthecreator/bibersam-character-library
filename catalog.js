@@ -3353,6 +3353,51 @@ window.TIO_CATALOG = {
       ]
     },
     {
+      "id": "place-e-samboard",
+      "title": "3편 샘보드 (광장)",
+      "characterName": "비바토피아",
+      "category": "placefinal",
+      "subcategory": "E 구역 (3편 샘보드)",
+      "tags": [
+        "E 구역 (3편 샘보드)",
+        "확정"
+      ],
+      "src": "assets/places/place-e-samboard.jpg",
+      "thumbnail": "assets/places/place-e-samboard.preview.webp",
+      "type": "image",
+      "width": 4096,
+      "height": 2304,
+      "format": {
+        "width": 4096,
+        "height": 2304,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "원형 계단 무대 광장, 바닥 가운데 V, 위에 빛나는 유리 게시판 고리. 트램이 광장을 감싸고 호숫가로 이어져요. 확정본.",
+      "promptKey": "place-e-samboard",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "20261217_E_샘보드광장_확정본.jpg",
+        "internalId": "PLACE-PLACE-E-SAMBOARD",
+        "promptRef": "",
+        "fileHash": "5d7f044e"
+      },
+      "downloads": [
+        {
+          "label": "JPG (4096px)",
+          "href": "assets/places/place-e-samboard.jpg",
+          "filename": "vivatopia_place-e-samboard.jpg"
+        }
+      ]
+    },
+    {
       "id": "place-l-tram",
       "title": "트램 (이동)",
       "characterName": "비바토피아",
@@ -3925,10 +3970,10 @@ window.TIO_CATALOG = {
         "createdAt": "2026-12-17",
         "status": "approved",
         "referenceId": "비바토피아 전체 조감도",
-        "jobId": "20261216_밤_비바토피아_구역배치도_v15_메인탑수정중.png",
+        "jobId": "20261216_밤_비바토피아_구역배치도_v16_샘보드확정.png",
         "internalId": "PLACE-PLACE-MAP-LATEST",
         "promptRef": "",
-        "fileHash": "e8ec810a"
+        "fileHash": "db76b219"
       },
       "downloads": [
         {
