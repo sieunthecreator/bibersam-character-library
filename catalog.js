@@ -2225,6 +2225,1179 @@ window.TIO_CATALOG = {
       ]
     },
     {
+      "id": "cut-t-body-01",
+      "title": "선생 비버샘 · 맨몸 정면",
+      "characterName": "비버샘",
+      "category": "original",
+      "subcategory": "개별 PNG · 선생",
+      "tags": [
+        "개별 PNG · 선생",
+        "확정",
+        "투명 PNG",
+        "정면"
+      ],
+      "src": "assets/v3/cut-t-body-01.png",
+      "thumbnail": "assets/v3/cut-t-body-01.preview.webp",
+      "type": "image",
+      "width": 2048,
+      "height": 2048,
+      "format": {
+        "width": 2048,
+        "height": 2048,
+        "ratio": "1:1",
+        "platform": "맨몸"
+      },
+      "description": "확정 맨몸 시트(흰 배경)에서 정면 모습만 잘라 낸 투명 PNG. 몸·얼굴은 시트 그대로예요.",
+      "promptKey": "base-teacher-white",
+      "transparent": true,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시트에서 잘라 냄",
+        "model": "x4 업스케일 흰 배경 시트 → 배경 제거(BRIA RMBG)",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "base-teacher-white",
+        "jobId": "비버샘_선생_맨몸_01_정면.png",
+        "internalId": "BIBER-CUT-T-BODY-01",
+        "promptRef": "",
+        "fileHash": "72d2dd73"
+      },
+      "downloads": [
+        {
+          "label": "투명 PNG (2048px)",
+          "href": "assets/v3/cut-t-body-01.png",
+          "filename": "bibersam_cut-t-body-01.png"
+        }
+      ]
+    },
+    {
+      "id": "cut-t-body-02",
+      "title": "선생 비버샘 · 맨몸 반측면",
+      "characterName": "비버샘",
+      "category": "original",
+      "subcategory": "개별 PNG · 선생",
+      "tags": [
+        "개별 PNG · 선생",
+        "확정",
+        "투명 PNG",
+        "반측면"
+      ],
+      "src": "assets/v3/cut-t-body-02.png",
+      "thumbnail": "assets/v3/cut-t-body-02.preview.webp",
+      "type": "image",
+      "width": 2048,
+      "height": 2048,
+      "format": {
+        "width": 2048,
+        "height": 2048,
+        "ratio": "1:1",
+        "platform": "맨몸"
+      },
+      "description": "확정 맨몸 시트(흰 배경)에서 반측면 모습만 잘라 낸 투명 PNG. 몸·얼굴은 시트 그대로예요.",
+      "promptKey": "base-teacher-white",
+      "transparent": true,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시트에서 잘라 냄",
+        "model": "x4 업스케일 흰 배경 시트 → 배경 제거(BRIA RMBG)",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "base-teacher-white",
+        "jobId": "비버샘_선생_맨몸_02_반측면.png",
+        "internalId": "BIBER-CUT-T-BODY-02",
+        "promptRef": "",
+        "fileHash": "11871dba"
+      },
+      "downloads": [
+        {
+          "label": "투명 PNG (2048px)",
+          "href": "assets/v3/cut-t-body-02.png",
+          "filename": "bibersam_cut-t-body-02.png"
+        }
+      ]
+    },
+    {
+      "id": "cut-t-body-03",
+      "title": "선생 비버샘 · 맨몸 측면",
+      "characterName": "비버샘",
+      "category": "original",
+      "subcategory": "개별 PNG · 선생",
+      "tags": [
+        "개별 PNG · 선생",
+        "확정",
+        "투명 PNG",
+        "측면"
+      ],
+      "src": "assets/v3/cut-t-body-03.png",
+      "thumbnail": "assets/v3/cut-t-body-03.preview.webp",
+      "type": "image",
+      "width": 2048,
+      "height": 2048,
+      "format": {
+        "width": 2048,
+        "height": 2048,
+        "ratio": "1:1",
+        "platform": "맨몸"
+      },
+      "description": "확정 맨몸 시트(흰 배경)에서 측면 모습만 잘라 낸 투명 PNG. 몸·얼굴은 시트 그대로예요.",
+      "promptKey": "base-teacher-white",
+      "transparent": true,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시트에서 잘라 냄",
+        "model": "x4 업스케일 흰 배경 시트 → 배경 제거(BRIA RMBG)",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "base-teacher-white",
+        "jobId": "비버샘_선생_맨몸_03_측면.png",
+        "internalId": "BIBER-CUT-T-BODY-03",
+        "promptRef": "",
+        "fileHash": "604d79e5"
+      },
+      "downloads": [
+        {
+          "label": "투명 PNG (2048px)",
+          "href": "assets/v3/cut-t-body-03.png",
+          "filename": "bibersam_cut-t-body-03.png"
+        }
+      ]
+    },
+    {
+      "id": "cut-t-body-04",
+      "title": "선생 비버샘 · 맨몸 뒷면",
+      "characterName": "비버샘",
+      "category": "original",
+      "subcategory": "개별 PNG · 선생",
+      "tags": [
+        "개별 PNG · 선생",
+        "확정",
+        "투명 PNG",
+        "뒷면"
+      ],
+      "src": "assets/v3/cut-t-body-04.png",
+      "thumbnail": "assets/v3/cut-t-body-04.preview.webp",
+      "type": "image",
+      "width": 2048,
+      "height": 2048,
+      "format": {
+        "width": 2048,
+        "height": 2048,
+        "ratio": "1:1",
+        "platform": "맨몸"
+      },
+      "description": "확정 맨몸 시트(흰 배경)에서 뒷면 모습만 잘라 낸 투명 PNG. 몸·얼굴은 시트 그대로예요.",
+      "promptKey": "base-teacher-white",
+      "transparent": true,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시트에서 잘라 냄",
+        "model": "x4 업스케일 흰 배경 시트 → 배경 제거(BRIA RMBG)",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "base-teacher-white",
+        "jobId": "비버샘_선생_맨몸_04_뒷면.png",
+        "internalId": "BIBER-CUT-T-BODY-04",
+        "promptRef": "",
+        "fileHash": "70ebb1c3"
+      },
+      "downloads": [
+        {
+          "label": "투명 PNG (2048px)",
+          "href": "assets/v3/cut-t-body-04.png",
+          "filename": "bibersam_cut-t-body-04.png"
+        }
+      ]
+    },
+    {
+      "id": "cut-t-exp-01",
+      "title": "선생 비버샘 · 웃음",
+      "characterName": "비버샘",
+      "category": "expression",
+      "subcategory": "선생 표정 · 개별 PNG",
+      "tags": [
+        "선생 표정 · 개별 PNG",
+        "확정",
+        "투명 PNG",
+        "웃음"
+      ],
+      "src": "assets/v3/cut-t-exp-01.png",
+      "thumbnail": "assets/v3/cut-t-exp-01.preview.webp",
+      "type": "image",
+      "width": 2048,
+      "height": 2048,
+      "format": {
+        "width": 2048,
+        "height": 2048,
+        "ratio": "1:1",
+        "platform": "표정"
+      },
+      "description": "확정 표정 시트(흰 배경)의 1번 '웃음' 얼굴만 잘라 낸 투명 PNG(상반신). 표정·얼굴은 시트 그대로예요.",
+      "promptKey": "exp-t-8a",
+      "transparent": true,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시트에서 잘라 냄",
+        "model": "x4 업스케일 흰 배경 시트 → 배경 제거(BRIA RMBG)",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "exp-t-8a",
+        "jobId": "비버샘_선생_표정_01_웃음.png",
+        "internalId": "BIBER-CUT-T-EXP-01",
+        "promptRef": "",
+        "fileHash": "be8c4895"
+      },
+      "downloads": [
+        {
+          "label": "투명 PNG (2048px)",
+          "href": "assets/v3/cut-t-exp-01.png",
+          "filename": "bibersam_cut-t-exp-01.png"
+        }
+      ]
+    },
+    {
+      "id": "cut-t-exp-02",
+      "title": "선생 비버샘 · 크게웃음",
+      "characterName": "비버샘",
+      "category": "expression",
+      "subcategory": "선생 표정 · 개별 PNG",
+      "tags": [
+        "선생 표정 · 개별 PNG",
+        "확정",
+        "투명 PNG",
+        "크게웃음"
+      ],
+      "src": "assets/v3/cut-t-exp-02.png",
+      "thumbnail": "assets/v3/cut-t-exp-02.preview.webp",
+      "type": "image",
+      "width": 2048,
+      "height": 2048,
+      "format": {
+        "width": 2048,
+        "height": 2048,
+        "ratio": "1:1",
+        "platform": "표정"
+      },
+      "description": "확정 표정 시트(흰 배경)의 2번 '크게웃음' 얼굴만 잘라 낸 투명 PNG(상반신). 표정·얼굴은 시트 그대로예요.",
+      "promptKey": "exp-t-8a",
+      "transparent": true,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시트에서 잘라 냄",
+        "model": "x4 업스케일 흰 배경 시트 → 배경 제거(BRIA RMBG)",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "exp-t-8a",
+        "jobId": "비버샘_선생_표정_02_크게웃음.png",
+        "internalId": "BIBER-CUT-T-EXP-02",
+        "promptRef": "",
+        "fileHash": "3b41eb29"
+      },
+      "downloads": [
+        {
+          "label": "투명 PNG (2048px)",
+          "href": "assets/v3/cut-t-exp-02.png",
+          "filename": "bibersam_cut-t-exp-02.png"
+        }
+      ]
+    },
+    {
+      "id": "cut-t-exp-03",
+      "title": "선생 비버샘 · 놀람",
+      "characterName": "비버샘",
+      "category": "expression",
+      "subcategory": "선생 표정 · 개별 PNG",
+      "tags": [
+        "선생 표정 · 개별 PNG",
+        "확정",
+        "투명 PNG",
+        "놀람"
+      ],
+      "src": "assets/v3/cut-t-exp-03.png",
+      "thumbnail": "assets/v3/cut-t-exp-03.preview.webp",
+      "type": "image",
+      "width": 2048,
+      "height": 2048,
+      "format": {
+        "width": 2048,
+        "height": 2048,
+        "ratio": "1:1",
+        "platform": "표정"
+      },
+      "description": "확정 표정 시트(흰 배경)의 3번 '놀람' 얼굴만 잘라 낸 투명 PNG(상반신). 표정·얼굴은 시트 그대로예요.",
+      "promptKey": "exp-t-8a",
+      "transparent": true,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시트에서 잘라 냄",
+        "model": "x4 업스케일 흰 배경 시트 → 배경 제거(BRIA RMBG)",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "exp-t-8a",
+        "jobId": "비버샘_선생_표정_03_놀람.png",
+        "internalId": "BIBER-CUT-T-EXP-03",
+        "promptRef": "",
+        "fileHash": "db447c2d"
+      },
+      "downloads": [
+        {
+          "label": "투명 PNG (2048px)",
+          "href": "assets/v3/cut-t-exp-03.png",
+          "filename": "bibersam_cut-t-exp-03.png"
+        }
+      ]
+    },
+    {
+      "id": "cut-t-exp-04",
+      "title": "선생 비버샘 · 생각",
+      "characterName": "비버샘",
+      "category": "expression",
+      "subcategory": "선생 표정 · 개별 PNG",
+      "tags": [
+        "선생 표정 · 개별 PNG",
+        "확정",
+        "투명 PNG",
+        "생각"
+      ],
+      "src": "assets/v3/cut-t-exp-04.png",
+      "thumbnail": "assets/v3/cut-t-exp-04.preview.webp",
+      "type": "image",
+      "width": 2048,
+      "height": 2048,
+      "format": {
+        "width": 2048,
+        "height": 2048,
+        "ratio": "1:1",
+        "platform": "표정"
+      },
+      "description": "확정 표정 시트(흰 배경)의 4번 '생각' 얼굴만 잘라 낸 투명 PNG(상반신). 표정·얼굴은 시트 그대로예요.",
+      "promptKey": "exp-t-8a",
+      "transparent": true,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시트에서 잘라 냄",
+        "model": "x4 업스케일 흰 배경 시트 → 배경 제거(BRIA RMBG)",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "exp-t-8a",
+        "jobId": "비버샘_선생_표정_04_생각.png",
+        "internalId": "BIBER-CUT-T-EXP-04",
+        "promptRef": "",
+        "fileHash": "69b7d03f"
+      },
+      "downloads": [
+        {
+          "label": "투명 PNG (2048px)",
+          "href": "assets/v3/cut-t-exp-04.png",
+          "filename": "bibersam_cut-t-exp-04.png"
+        }
+      ]
+    },
+    {
+      "id": "cut-t-exp-05",
+      "title": "선생 비버샘 · 수줍음",
+      "characterName": "비버샘",
+      "category": "expression",
+      "subcategory": "선생 표정 · 개별 PNG",
+      "tags": [
+        "선생 표정 · 개별 PNG",
+        "확정",
+        "투명 PNG",
+        "수줍음"
+      ],
+      "src": "assets/v3/cut-t-exp-05.png",
+      "thumbnail": "assets/v3/cut-t-exp-05.preview.webp",
+      "type": "image",
+      "width": 2048,
+      "height": 2048,
+      "format": {
+        "width": 2048,
+        "height": 2048,
+        "ratio": "1:1",
+        "platform": "표정"
+      },
+      "description": "확정 표정 시트(흰 배경)의 5번 '수줍음' 얼굴만 잘라 낸 투명 PNG(상반신). 표정·얼굴은 시트 그대로예요.",
+      "promptKey": "exp-t-8a",
+      "transparent": true,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시트에서 잘라 냄",
+        "model": "x4 업스케일 흰 배경 시트 → 배경 제거(BRIA RMBG)",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "exp-t-8a",
+        "jobId": "비버샘_선생_표정_05_수줍음.png",
+        "internalId": "BIBER-CUT-T-EXP-05",
+        "promptRef": "",
+        "fileHash": "bc3de2a5"
+      },
+      "downloads": [
+        {
+          "label": "투명 PNG (2048px)",
+          "href": "assets/v3/cut-t-exp-05.png",
+          "filename": "bibersam_cut-t-exp-05.png"
+        }
+      ]
+    },
+    {
+      "id": "cut-t-exp-06",
+      "title": "선생 비버샘 · 엄지척",
+      "characterName": "비버샘",
+      "category": "expression",
+      "subcategory": "선생 표정 · 개별 PNG",
+      "tags": [
+        "선생 표정 · 개별 PNG",
+        "확정",
+        "투명 PNG",
+        "엄지척"
+      ],
+      "src": "assets/v3/cut-t-exp-06.png",
+      "thumbnail": "assets/v3/cut-t-exp-06.preview.webp",
+      "type": "image",
+      "width": 2048,
+      "height": 2048,
+      "format": {
+        "width": 2048,
+        "height": 2048,
+        "ratio": "1:1",
+        "platform": "표정"
+      },
+      "description": "확정 표정 시트(흰 배경)의 6번 '엄지척' 얼굴만 잘라 낸 투명 PNG(상반신). 표정·얼굴은 시트 그대로예요.",
+      "promptKey": "exp-t-8a",
+      "transparent": true,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시트에서 잘라 냄",
+        "model": "x4 업스케일 흰 배경 시트 → 배경 제거(BRIA RMBG)",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "exp-t-8a",
+        "jobId": "비버샘_선생_표정_06_엄지척.png",
+        "internalId": "BIBER-CUT-T-EXP-06",
+        "promptRef": "",
+        "fileHash": "45b8ac42"
+      },
+      "downloads": [
+        {
+          "label": "투명 PNG (2048px)",
+          "href": "assets/v3/cut-t-exp-06.png",
+          "filename": "bibersam_cut-t-exp-06.png"
+        }
+      ]
+    },
+    {
+      "id": "cut-t-exp-07",
+      "title": "선생 비버샘 · 걱정",
+      "characterName": "비버샘",
+      "category": "expression",
+      "subcategory": "선생 표정 · 개별 PNG",
+      "tags": [
+        "선생 표정 · 개별 PNG",
+        "확정",
+        "투명 PNG",
+        "걱정"
+      ],
+      "src": "assets/v3/cut-t-exp-07.png",
+      "thumbnail": "assets/v3/cut-t-exp-07.preview.webp",
+      "type": "image",
+      "width": 2048,
+      "height": 2048,
+      "format": {
+        "width": 2048,
+        "height": 2048,
+        "ratio": "1:1",
+        "platform": "표정"
+      },
+      "description": "확정 표정 시트(흰 배경)의 7번 '걱정' 얼굴만 잘라 낸 투명 PNG(상반신). 표정·얼굴은 시트 그대로예요.",
+      "promptKey": "exp-t-8a",
+      "transparent": true,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시트에서 잘라 냄",
+        "model": "x4 업스케일 흰 배경 시트 → 배경 제거(BRIA RMBG)",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "exp-t-8a",
+        "jobId": "비버샘_선생_표정_07_걱정.png",
+        "internalId": "BIBER-CUT-T-EXP-07",
+        "promptRef": "",
+        "fileHash": "e6163ad8"
+      },
+      "downloads": [
+        {
+          "label": "투명 PNG (2048px)",
+          "href": "assets/v3/cut-t-exp-07.png",
+          "filename": "bibersam_cut-t-exp-07.png"
+        }
+      ]
+    },
+    {
+      "id": "cut-t-exp-08",
+      "title": "선생 비버샘 · 윙크",
+      "characterName": "비버샘",
+      "category": "expression",
+      "subcategory": "선생 표정 · 개별 PNG",
+      "tags": [
+        "선생 표정 · 개별 PNG",
+        "확정",
+        "투명 PNG",
+        "윙크"
+      ],
+      "src": "assets/v3/cut-t-exp-08.png",
+      "thumbnail": "assets/v3/cut-t-exp-08.preview.webp",
+      "type": "image",
+      "width": 2048,
+      "height": 2048,
+      "format": {
+        "width": 2048,
+        "height": 2048,
+        "ratio": "1:1",
+        "platform": "표정"
+      },
+      "description": "확정 표정 시트(흰 배경)의 8번 '윙크' 얼굴만 잘라 낸 투명 PNG(상반신). 표정·얼굴은 시트 그대로예요.",
+      "promptKey": "exp-t-8a",
+      "transparent": true,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시트에서 잘라 냄",
+        "model": "x4 업스케일 흰 배경 시트 → 배경 제거(BRIA RMBG)",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "exp-t-8a",
+        "jobId": "비버샘_선생_표정_08_윙크.png",
+        "internalId": "BIBER-CUT-T-EXP-08",
+        "promptRef": "",
+        "fileHash": "e2363885"
+      },
+      "downloads": [
+        {
+          "label": "투명 PNG (2048px)",
+          "href": "assets/v3/cut-t-exp-08.png",
+          "filename": "bibersam_cut-t-exp-08.png"
+        }
+      ]
+    },
+    {
+      "id": "cut-s-body-01",
+      "title": "학생 비버 · 맨몸 정면",
+      "characterName": "비버샘",
+      "category": "original",
+      "subcategory": "개별 PNG · 학생",
+      "tags": [
+        "개별 PNG · 학생",
+        "확정",
+        "투명 PNG",
+        "정면"
+      ],
+      "src": "assets/v3/cut-s-body-01.png",
+      "thumbnail": "assets/v3/cut-s-body-01.preview.webp",
+      "type": "image",
+      "width": 2048,
+      "height": 2048,
+      "format": {
+        "width": 2048,
+        "height": 2048,
+        "ratio": "1:1",
+        "platform": "맨몸"
+      },
+      "description": "확정 맨몸 시트(흰 배경)에서 정면 모습만 잘라 낸 투명 PNG. 몸·얼굴은 시트 그대로예요.",
+      "promptKey": "base-student-white",
+      "transparent": true,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시트에서 잘라 냄",
+        "model": "x4 업스케일 흰 배경 시트 → 배경 제거(BRIA RMBG)",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "base-student-white",
+        "jobId": "비버샘_학생_맨몸_01_정면.png",
+        "internalId": "BIBER-CUT-S-BODY-01",
+        "promptRef": "",
+        "fileHash": "0853606b"
+      },
+      "downloads": [
+        {
+          "label": "투명 PNG (2048px)",
+          "href": "assets/v3/cut-s-body-01.png",
+          "filename": "bibersam_cut-s-body-01.png"
+        }
+      ]
+    },
+    {
+      "id": "cut-s-body-02",
+      "title": "학생 비버 · 맨몸 반측면",
+      "characterName": "비버샘",
+      "category": "original",
+      "subcategory": "개별 PNG · 학생",
+      "tags": [
+        "개별 PNG · 학생",
+        "확정",
+        "투명 PNG",
+        "반측면"
+      ],
+      "src": "assets/v3/cut-s-body-02.png",
+      "thumbnail": "assets/v3/cut-s-body-02.preview.webp",
+      "type": "image",
+      "width": 2048,
+      "height": 2048,
+      "format": {
+        "width": 2048,
+        "height": 2048,
+        "ratio": "1:1",
+        "platform": "맨몸"
+      },
+      "description": "확정 맨몸 시트(흰 배경)에서 반측면 모습만 잘라 낸 투명 PNG. 몸·얼굴은 시트 그대로예요.",
+      "promptKey": "base-student-white",
+      "transparent": true,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시트에서 잘라 냄",
+        "model": "x4 업스케일 흰 배경 시트 → 배경 제거(BRIA RMBG)",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "base-student-white",
+        "jobId": "비버샘_학생_맨몸_02_반측면.png",
+        "internalId": "BIBER-CUT-S-BODY-02",
+        "promptRef": "",
+        "fileHash": "9ad811bf"
+      },
+      "downloads": [
+        {
+          "label": "투명 PNG (2048px)",
+          "href": "assets/v3/cut-s-body-02.png",
+          "filename": "bibersam_cut-s-body-02.png"
+        }
+      ]
+    },
+    {
+      "id": "cut-s-body-03",
+      "title": "학생 비버 · 맨몸 측면",
+      "characterName": "비버샘",
+      "category": "original",
+      "subcategory": "개별 PNG · 학생",
+      "tags": [
+        "개별 PNG · 학생",
+        "확정",
+        "투명 PNG",
+        "측면"
+      ],
+      "src": "assets/v3/cut-s-body-03.png",
+      "thumbnail": "assets/v3/cut-s-body-03.preview.webp",
+      "type": "image",
+      "width": 2048,
+      "height": 2048,
+      "format": {
+        "width": 2048,
+        "height": 2048,
+        "ratio": "1:1",
+        "platform": "맨몸"
+      },
+      "description": "확정 맨몸 시트(흰 배경)에서 측면 모습만 잘라 낸 투명 PNG. 몸·얼굴은 시트 그대로예요.",
+      "promptKey": "base-student-white",
+      "transparent": true,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시트에서 잘라 냄",
+        "model": "x4 업스케일 흰 배경 시트 → 배경 제거(BRIA RMBG)",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "base-student-white",
+        "jobId": "비버샘_학생_맨몸_03_측면.png",
+        "internalId": "BIBER-CUT-S-BODY-03",
+        "promptRef": "",
+        "fileHash": "d869518e"
+      },
+      "downloads": [
+        {
+          "label": "투명 PNG (2048px)",
+          "href": "assets/v3/cut-s-body-03.png",
+          "filename": "bibersam_cut-s-body-03.png"
+        }
+      ]
+    },
+    {
+      "id": "cut-s-body-04",
+      "title": "학생 비버 · 맨몸 뒷면",
+      "characterName": "비버샘",
+      "category": "original",
+      "subcategory": "개별 PNG · 학생",
+      "tags": [
+        "개별 PNG · 학생",
+        "확정",
+        "투명 PNG",
+        "뒷면"
+      ],
+      "src": "assets/v3/cut-s-body-04.png",
+      "thumbnail": "assets/v3/cut-s-body-04.preview.webp",
+      "type": "image",
+      "width": 2048,
+      "height": 2048,
+      "format": {
+        "width": 2048,
+        "height": 2048,
+        "ratio": "1:1",
+        "platform": "맨몸"
+      },
+      "description": "확정 맨몸 시트(흰 배경)에서 뒷면 모습만 잘라 낸 투명 PNG. 몸·얼굴은 시트 그대로예요.",
+      "promptKey": "base-student-white",
+      "transparent": true,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시트에서 잘라 냄",
+        "model": "x4 업스케일 흰 배경 시트 → 배경 제거(BRIA RMBG)",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "base-student-white",
+        "jobId": "비버샘_학생_맨몸_04_뒷면.png",
+        "internalId": "BIBER-CUT-S-BODY-04",
+        "promptRef": "",
+        "fileHash": "82c4ceb3"
+      },
+      "downloads": [
+        {
+          "label": "투명 PNG (2048px)",
+          "href": "assets/v3/cut-s-body-04.png",
+          "filename": "bibersam_cut-s-body-04.png"
+        }
+      ]
+    },
+    {
+      "id": "cut-s-exp-01",
+      "title": "학생 비버 · 웃음",
+      "characterName": "비버샘",
+      "category": "expression",
+      "subcategory": "학생 표정 · 개별 PNG",
+      "tags": [
+        "학생 표정 · 개별 PNG",
+        "확정",
+        "투명 PNG",
+        "웃음"
+      ],
+      "src": "assets/v3/cut-s-exp-01.png",
+      "thumbnail": "assets/v3/cut-s-exp-01.preview.webp",
+      "type": "image",
+      "width": 2048,
+      "height": 2048,
+      "format": {
+        "width": 2048,
+        "height": 2048,
+        "ratio": "1:1",
+        "platform": "표정"
+      },
+      "description": "확정 표정 시트(흰 배경)의 1번 '웃음' 얼굴만 잘라 낸 투명 PNG(상반신). 표정·얼굴은 시트 그대로예요.",
+      "promptKey": "exp-s-8a",
+      "transparent": true,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시트에서 잘라 냄",
+        "model": "x4 업스케일 흰 배경 시트 → 배경 제거(BRIA RMBG)",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "exp-s-8a",
+        "jobId": "비버샘_학생_표정_01_웃음.png",
+        "internalId": "BIBER-CUT-S-EXP-01",
+        "promptRef": "",
+        "fileHash": "0331465a"
+      },
+      "downloads": [
+        {
+          "label": "투명 PNG (2048px)",
+          "href": "assets/v3/cut-s-exp-01.png",
+          "filename": "bibersam_cut-s-exp-01.png"
+        }
+      ]
+    },
+    {
+      "id": "cut-s-exp-02",
+      "title": "학생 비버 · 환호",
+      "characterName": "비버샘",
+      "category": "expression",
+      "subcategory": "학생 표정 · 개별 PNG",
+      "tags": [
+        "학생 표정 · 개별 PNG",
+        "확정",
+        "투명 PNG",
+        "환호"
+      ],
+      "src": "assets/v3/cut-s-exp-02.png",
+      "thumbnail": "assets/v3/cut-s-exp-02.preview.webp",
+      "type": "image",
+      "width": 2048,
+      "height": 2048,
+      "format": {
+        "width": 2048,
+        "height": 2048,
+        "ratio": "1:1",
+        "platform": "표정"
+      },
+      "description": "확정 표정 시트(흰 배경)의 2번 '환호' 얼굴만 잘라 낸 투명 PNG(상반신). 표정·얼굴은 시트 그대로예요.",
+      "promptKey": "exp-s-8a",
+      "transparent": true,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시트에서 잘라 냄",
+        "model": "x4 업스케일 흰 배경 시트 → 배경 제거(BRIA RMBG)",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "exp-s-8a",
+        "jobId": "비버샘_학생_표정_02_환호.png",
+        "internalId": "BIBER-CUT-S-EXP-02",
+        "promptRef": "",
+        "fileHash": "2c1bf4f4"
+      },
+      "downloads": [
+        {
+          "label": "투명 PNG (2048px)",
+          "href": "assets/v3/cut-s-exp-02.png",
+          "filename": "bibersam_cut-s-exp-02.png"
+        }
+      ]
+    },
+    {
+      "id": "cut-s-exp-03",
+      "title": "학생 비버 · 놀람",
+      "characterName": "비버샘",
+      "category": "expression",
+      "subcategory": "학생 표정 · 개별 PNG",
+      "tags": [
+        "학생 표정 · 개별 PNG",
+        "확정",
+        "투명 PNG",
+        "놀람"
+      ],
+      "src": "assets/v3/cut-s-exp-03.png",
+      "thumbnail": "assets/v3/cut-s-exp-03.preview.webp",
+      "type": "image",
+      "width": 2048,
+      "height": 2048,
+      "format": {
+        "width": 2048,
+        "height": 2048,
+        "ratio": "1:1",
+        "platform": "표정"
+      },
+      "description": "확정 표정 시트(흰 배경)의 3번 '놀람' 얼굴만 잘라 낸 투명 PNG(상반신). 표정·얼굴은 시트 그대로예요.",
+      "promptKey": "exp-s-8a",
+      "transparent": true,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시트에서 잘라 냄",
+        "model": "x4 업스케일 흰 배경 시트 → 배경 제거(BRIA RMBG)",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "exp-s-8a",
+        "jobId": "비버샘_학생_표정_03_놀람.png",
+        "internalId": "BIBER-CUT-S-EXP-03",
+        "promptRef": "",
+        "fileHash": "74e11cda"
+      },
+      "downloads": [
+        {
+          "label": "투명 PNG (2048px)",
+          "href": "assets/v3/cut-s-exp-03.png",
+          "filename": "bibersam_cut-s-exp-03.png"
+        }
+      ]
+    },
+    {
+      "id": "cut-s-exp-04",
+      "title": "학생 비버 · 생각",
+      "characterName": "비버샘",
+      "category": "expression",
+      "subcategory": "학생 표정 · 개별 PNG",
+      "tags": [
+        "학생 표정 · 개별 PNG",
+        "확정",
+        "투명 PNG",
+        "생각"
+      ],
+      "src": "assets/v3/cut-s-exp-04.png",
+      "thumbnail": "assets/v3/cut-s-exp-04.preview.webp",
+      "type": "image",
+      "width": 2048,
+      "height": 2048,
+      "format": {
+        "width": 2048,
+        "height": 2048,
+        "ratio": "1:1",
+        "platform": "표정"
+      },
+      "description": "확정 표정 시트(흰 배경)의 4번 '생각' 얼굴만 잘라 낸 투명 PNG(상반신). 표정·얼굴은 시트 그대로예요.",
+      "promptKey": "exp-s-8a",
+      "transparent": true,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시트에서 잘라 냄",
+        "model": "x4 업스케일 흰 배경 시트 → 배경 제거(BRIA RMBG)",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "exp-s-8a",
+        "jobId": "비버샘_학생_표정_04_생각.png",
+        "internalId": "BIBER-CUT-S-EXP-04",
+        "promptRef": "",
+        "fileHash": "66b57050"
+      },
+      "downloads": [
+        {
+          "label": "투명 PNG (2048px)",
+          "href": "assets/v3/cut-s-exp-04.png",
+          "filename": "bibersam_cut-s-exp-04.png"
+        }
+      ]
+    },
+    {
+      "id": "cut-s-exp-05",
+      "title": "학생 비버 · 수줍음",
+      "characterName": "비버샘",
+      "category": "expression",
+      "subcategory": "학생 표정 · 개별 PNG",
+      "tags": [
+        "학생 표정 · 개별 PNG",
+        "확정",
+        "투명 PNG",
+        "수줍음"
+      ],
+      "src": "assets/v3/cut-s-exp-05.png",
+      "thumbnail": "assets/v3/cut-s-exp-05.preview.webp",
+      "type": "image",
+      "width": 2048,
+      "height": 2048,
+      "format": {
+        "width": 2048,
+        "height": 2048,
+        "ratio": "1:1",
+        "platform": "표정"
+      },
+      "description": "확정 표정 시트(흰 배경)의 5번 '수줍음' 얼굴만 잘라 낸 투명 PNG(상반신). 표정·얼굴은 시트 그대로예요.",
+      "promptKey": "exp-s-8a",
+      "transparent": true,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시트에서 잘라 냄",
+        "model": "x4 업스케일 흰 배경 시트 → 배경 제거(BRIA RMBG)",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "exp-s-8a",
+        "jobId": "비버샘_학생_표정_05_수줍음.png",
+        "internalId": "BIBER-CUT-S-EXP-05",
+        "promptRef": "",
+        "fileHash": "926d1623"
+      },
+      "downloads": [
+        {
+          "label": "투명 PNG (2048px)",
+          "href": "assets/v3/cut-s-exp-05.png",
+          "filename": "bibersam_cut-s-exp-05.png"
+        }
+      ]
+    },
+    {
+      "id": "cut-s-exp-06",
+      "title": "학생 비버 · 응원",
+      "characterName": "비버샘",
+      "category": "expression",
+      "subcategory": "학생 표정 · 개별 PNG",
+      "tags": [
+        "학생 표정 · 개별 PNG",
+        "확정",
+        "투명 PNG",
+        "응원"
+      ],
+      "src": "assets/v3/cut-s-exp-06.png",
+      "thumbnail": "assets/v3/cut-s-exp-06.preview.webp",
+      "type": "image",
+      "width": 2048,
+      "height": 2048,
+      "format": {
+        "width": 2048,
+        "height": 2048,
+        "ratio": "1:1",
+        "platform": "표정"
+      },
+      "description": "확정 표정 시트(흰 배경)의 6번 '응원' 얼굴만 잘라 낸 투명 PNG(상반신). 표정·얼굴은 시트 그대로예요.",
+      "promptKey": "exp-s-8a",
+      "transparent": true,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시트에서 잘라 냄",
+        "model": "x4 업스케일 흰 배경 시트 → 배경 제거(BRIA RMBG)",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "exp-s-8a",
+        "jobId": "비버샘_학생_표정_06_응원.png",
+        "internalId": "BIBER-CUT-S-EXP-06",
+        "promptRef": "",
+        "fileHash": "e08d13a9"
+      },
+      "downloads": [
+        {
+          "label": "투명 PNG (2048px)",
+          "href": "assets/v3/cut-s-exp-06.png",
+          "filename": "bibersam_cut-s-exp-06.png"
+        }
+      ]
+    },
+    {
+      "id": "cut-s-exp-07",
+      "title": "학생 비버 · 걱정",
+      "characterName": "비버샘",
+      "category": "expression",
+      "subcategory": "학생 표정 · 개별 PNG",
+      "tags": [
+        "학생 표정 · 개별 PNG",
+        "확정",
+        "투명 PNG",
+        "걱정"
+      ],
+      "src": "assets/v3/cut-s-exp-07.png",
+      "thumbnail": "assets/v3/cut-s-exp-07.preview.webp",
+      "type": "image",
+      "width": 2048,
+      "height": 2048,
+      "format": {
+        "width": 2048,
+        "height": 2048,
+        "ratio": "1:1",
+        "platform": "표정"
+      },
+      "description": "확정 표정 시트(흰 배경)의 7번 '걱정' 얼굴만 잘라 낸 투명 PNG(상반신). 표정·얼굴은 시트 그대로예요.",
+      "promptKey": "exp-s-8a",
+      "transparent": true,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시트에서 잘라 냄",
+        "model": "x4 업스케일 흰 배경 시트 → 배경 제거(BRIA RMBG)",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "exp-s-8a",
+        "jobId": "비버샘_학생_표정_07_걱정.png",
+        "internalId": "BIBER-CUT-S-EXP-07",
+        "promptRef": "",
+        "fileHash": "a1e1765f"
+      },
+      "downloads": [
+        {
+          "label": "투명 PNG (2048px)",
+          "href": "assets/v3/cut-s-exp-07.png",
+          "filename": "bibersam_cut-s-exp-07.png"
+        }
+      ]
+    },
+    {
+      "id": "cut-s-exp-08",
+      "title": "학생 비버 · 윙크",
+      "characterName": "비버샘",
+      "category": "expression",
+      "subcategory": "학생 표정 · 개별 PNG",
+      "tags": [
+        "학생 표정 · 개별 PNG",
+        "확정",
+        "투명 PNG",
+        "윙크"
+      ],
+      "src": "assets/v3/cut-s-exp-08.png",
+      "thumbnail": "assets/v3/cut-s-exp-08.preview.webp",
+      "type": "image",
+      "width": 2048,
+      "height": 2048,
+      "format": {
+        "width": 2048,
+        "height": 2048,
+        "ratio": "1:1",
+        "platform": "표정"
+      },
+      "description": "확정 표정 시트(흰 배경)의 8번 '윙크' 얼굴만 잘라 낸 투명 PNG(상반신). 표정·얼굴은 시트 그대로예요.",
+      "promptKey": "exp-s-8a",
+      "transparent": true,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시트에서 잘라 냄",
+        "model": "x4 업스케일 흰 배경 시트 → 배경 제거(BRIA RMBG)",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "exp-s-8a",
+        "jobId": "비버샘_학생_표정_08_윙크.png",
+        "internalId": "BIBER-CUT-S-EXP-08",
+        "promptRef": "",
+        "fileHash": "6502c3ab"
+      },
+      "downloads": [
+        {
+          "label": "투명 PNG (2048px)",
+          "href": "assets/v3/cut-s-exp-08.png",
+          "filename": "bibersam_cut-s-exp-08.png"
+        }
+      ]
+    },
+    {
+      "id": "place-l-tram",
+      "title": "트램 (이동)",
+      "characterName": "비바토피아",
+      "category": "placefinal",
+      "subcategory": "L 구역 (트램 (이동))",
+      "tags": [
+        "L 구역 (트램 (이동))",
+        "확정"
+      ],
+      "src": "assets/places/place-l-tram.jpg",
+      "thumbnail": "assets/places/place-l-tram.preview.webp",
+      "type": "image",
+      "width": 4096,
+      "height": 2304,
+      "format": {
+        "width": 4096,
+        "height": 2304,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "구역을 잇는 순환 트램. 호수 위 곡선 레일, 진주·라벤더 차체에 빛 라인, 앞창에 웃는 얼굴. 확정본.",
+      "promptKey": "place-l-tram",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "20261217_L_트램_확정본.png",
+        "internalId": "PLACE-PLACE-L-TRAM",
+        "promptRef": "",
+        "fileHash": "337f0353"
+      },
+      "downloads": [
+        {
+          "label": "JPG (4096px)",
+          "href": "assets/places/place-l-tram.jpg",
+          "filename": "vivatopia_place-l-tram.jpg"
+        }
+      ]
+    },
+    {
       "id": "place-g-samquiz",
       "title": "2편 샘퀴즈 (스타디움)",
       "characterName": "비바토피아",
@@ -2752,10 +3925,10 @@ window.TIO_CATALOG = {
         "createdAt": "2026-12-17",
         "status": "approved",
         "referenceId": "비바토피아 전체 조감도",
-        "jobId": "20261216_밤_비바토피아_구역배치도_v13_샘퀴즈확정.png",
+        "jobId": "20261216_밤_비바토피아_구역배치도_v14_트램확정.png",
         "internalId": "PLACE-PLACE-MAP-LATEST",
         "promptRef": "",
-        "fileHash": "986fdf44"
+        "fileHash": "3c5aee40"
       },
       "downloads": [
         {
