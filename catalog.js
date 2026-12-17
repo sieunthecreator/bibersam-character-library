@@ -2542,12 +2542,12 @@ window.TIO_CATALOG = {
     },
     {
       "id": "place-k-samport-harbor",
-      "title": "4편 샘포트 (항구)",
+      "title": "4편 샘포트 출발 항구",
       "characterName": "비바토피아",
       "category": "placefinal",
-      "subcategory": "K 구역 (4편 샘포트)",
+      "subcategory": "H 구역 (4편 샘포트)",
       "tags": [
-        "K 구역 (4편 샘포트)",
+        "H 구역 (4편 샘포트)",
         "확정"
       ],
       "src": "assets/places/place-k-samport-harbor.jpg",
@@ -2561,7 +2561,7 @@ window.TIO_CATALOG = {
         "ratio": "16:9",
         "platform": "장소 시안"
       },
-      "description": "배치도 H 자리(크루즈 출발 항구)가 바로 샘포트 항구. 여기서 크루즈를 타고 휴양지(K)로 가요. 햇살 언니 확정본.",
+      "description": "배치도 H 구역 = 샘포트 출발 항구. 여기서 크루즈를 타고 휴양지(K)로 가요. 햇살 언니 확정본.",
       "promptKey": "place-k-samport-harbor",
       "transparent": false,
       "metadata": {
@@ -2572,7 +2572,7 @@ window.TIO_CATALOG = {
         "createdAt": "2026-12-17",
         "status": "approved",
         "referenceId": "비바토피아 전체 조감도",
-        "jobId": "20261217_K_샘포트_확정본(항구).png",
+        "jobId": "20261217_H_샘포트출발항구_확정본.png",
         "internalId": "PLACE-PLACE-K-SAMPORT-HARBOR",
         "promptRef": "",
         "fileHash": "de42e7db"
@@ -2587,12 +2587,12 @@ window.TIO_CATALOG = {
     },
     {
       "id": "place-k-samport-harbor-front",
-      "title": "4편 샘포트 (항구 · 정면)",
+      "title": "4편 샘포트 출발 항구 (정면)",
       "characterName": "비바토피아",
       "category": "placefinal",
-      "subcategory": "K 구역 (4편 샘포트)",
+      "subcategory": "H 구역 (4편 샘포트)",
       "tags": [
-        "K 구역 (4편 샘포트)",
+        "H 구역 (4편 샘포트)",
         "확정"
       ],
       "src": "assets/places/place-k-samport-harbor-front.jpg",
@@ -2617,7 +2617,7 @@ window.TIO_CATALOG = {
         "createdAt": "2026-12-17",
         "status": "approved",
         "referenceId": "비바토피아 전체 조감도",
-        "jobId": "20261217_K_샘포트_정면_확정본(항구).png",
+        "jobId": "20261217_H_샘포트출발항구_정면_확정본.png",
         "internalId": "PLACE-PLACE-K-SAMPORT-HARBOR-FRONT",
         "promptRef": "",
         "fileHash": "4e5f4ada"
@@ -2707,10 +2707,10 @@ window.TIO_CATALOG = {
         "createdAt": "2026-12-17",
         "status": "approved",
         "referenceId": "비바토피아 전체 조감도",
-        "jobId": "20261216_밤_비바토피아_구역배치도_v11_차시창확정.png",
+        "jobId": "20261216_밤_비바토피아_구역배치도_v12_H샘포트출발항구.png",
         "internalId": "PLACE-PLACE-MAP-LATEST",
         "promptRef": "",
-        "fileHash": "cbee83f7"
+        "fileHash": "7c9be217"
       },
       "downloads": [
         {
