@@ -3534,7 +3534,7 @@ window.TIO_CATALOG = {
     },
     {
       "id": "place-a-vmaintower",
-      "title": "1편 비바샘 종합 소개 (V메인탑) · 수정 중",
+      "title": "1편 비바샘 종합 소개 (V메인탑)",
       "characterName": "비바토피아",
       "category": "placefinal",
       "subcategory": "A 구역 (1편 비바샘 종합 소개)",
@@ -3545,15 +3545,15 @@ window.TIO_CATALOG = {
       "src": "assets/places/place-a-vmaintower.jpg",
       "thumbnail": "assets/places/place-a-vmaintower.preview.webp",
       "type": "image",
-      "width": 2400,
-      "height": 3520,
+      "width": 3328,
+      "height": 4992,
       "format": {
-        "width": 2400,
-        "height": 3520,
-        "ratio": "2400x3520",
+        "width": 3328,
+        "height": 4992,
+        "ratio": "3328x4992",
         "platform": "장소 시안"
       },
-      "description": "(12/17 수정 중 — 아직 확정 아님. 관제탑 느낌으로 다시 다듬는 중) 중앙 V메인탑과 떠 있는 V 엠블럼. 탑·엠블럼의 디테일과 비율은 절대 고정.",
+      "description": "흰 대리석 층탑, 따로 선 기둥은 벽에 녹인 장식 기둥으로 정리, 꼭대기 위로 V 엠블럼이 떠 있어요(20% 작게). 햇살 언니 결정 확정본 (4K, 세로).",
       "promptKey": "place-a-vmaintower",
       "transparent": false,
       "metadata": {
@@ -3561,17 +3561,17 @@ window.TIO_CATALOG = {
         "workingSeed": null,
         "provider": "확정 시안",
         "model": "-",
-        "createdAt": "2026-12-16",
+        "createdAt": "2026-12-17",
         "status": "approved",
         "referenceId": "비바토피아 전체 조감도",
-        "jobId": "20261216_A_V메인탑_확정_x4.png",
+        "jobId": "20261217_A_V메인탑_확정본_벽에녹인기둥_4K.png",
         "internalId": "PLACE-PLACE-A-VMAINTOWER",
         "promptRef": "",
-        "fileHash": "87c7e4c0"
+        "fileHash": "bec9be2b"
       },
       "downloads": [
         {
-          "label": "JPG (2400px)",
+          "label": "JPG (3328px)",
           "href": "assets/places/place-a-vmaintower.jpg",
           "filename": "vivatopia_place-a-vmaintower.jpg"
         }
@@ -3970,10 +3970,10 @@ window.TIO_CATALOG = {
         "createdAt": "2026-12-17",
         "status": "approved",
         "referenceId": "비바토피아 전체 조감도",
-        "jobId": "20261216_밤_비바토피아_구역배치도_v16_샘보드확정.png",
+        "jobId": "20261216_밤_비바토피아_구역배치도_v17_전구역확정.png",
         "internalId": "PLACE-PLACE-MAP-LATEST",
         "promptRef": "",
-        "fileHash": "db76b219"
+        "fileHash": "c7c570b3"
       },
       "downloads": [
         {
