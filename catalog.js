@@ -3937,6 +3937,51 @@ window.TIO_CATALOG = {
           "filename": "vivatopia_place-map-latest.jpg"
         }
       ]
+    },
+    {
+      "id": "elem-b-ship",
+      "title": "차시창으로 가는 배 (하늘 범선)",
+      "characterName": "비바토피아",
+      "category": "placeelement",
+      "subcategory": "B 구역 (5편 차시 수업창)",
+      "tags": [
+        "B 구역 (5편 차시 수업창)",
+        "확정"
+      ],
+      "src": "assets/places/elem-b-ship.jpg",
+      "thumbnail": "assets/places/elem-b-ship.preview.webp",
+      "type": "image",
+      "width": 4096,
+      "height": 2304,
+      "format": {
+        "width": 4096,
+        "height": 2304,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "차시 수업창(놀이동산) 섬으로 타고 가는 하늘 범선. 진주빛 돛, 남색 선체에 빛 라인과 V. 확정본.",
+      "promptKey": "elem-b-ship",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "20261217_B_차시창으로가는배_확정본.png",
+        "internalId": "PLACE-ELEM-B-SHIP",
+        "promptRef": "",
+        "fileHash": "20e16c81"
+      },
+      "downloads": [
+        {
+          "label": "JPG (4096px)",
+          "href": "assets/places/elem-b-ship.jpg",
+          "filename": "vivatopia_elem-b-ship.jpg"
+        }
+      ]
     }
   ],
   "tools": [

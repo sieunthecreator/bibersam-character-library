@@ -31,6 +31,8 @@
     { id: 'student', label: '학생 의상', icon: 'face' },
     { id: 'expression', label: '표정', icon: 'smile' },
     { id: 'placefinal', label: '장소 확정 시안', icon: 'grid' },
+    { id: 'placeelement', label: '장소별 요소', icon: 'grid' },
+    { id: 'droneshow', label: '드론쇼', icon: 'grid' },
   ];
   const PAGES = [
     { id: 'library', label: '캐릭터 라이브러리' },
