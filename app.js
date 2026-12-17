@@ -36,7 +36,7 @@
     { id: 'teacher', label: '선생 의상', icon: 'pose' },
     { id: 'student', label: '학생 의상', icon: 'face' },
     { id: 'placefinal', label: '장소 확정 시안', icon: 'folder' },
-    { id: 'placeelement', label: '장소별 요소', icon: 'folder' },
+    { id: 'placeelement', label: '소품 (Props)', icon: 'folder' },
     { id: 'droneshow', label: '드론쇼', icon: 'folder' },
     { id: 'archive', label: '이전 버전', icon: 'folder' },
     { id: 'prompts', label: '프롬프트', icon: 'prompt', utility: true },
