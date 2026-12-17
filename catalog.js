@@ -3982,6 +3982,51 @@ window.TIO_CATALOG = {
           "filename": "vivatopia_elem-b-ship.jpg"
         }
       ]
+    },
+    {
+      "id": "elem-balloon",
+      "title": "열기구 (유리 V 열기구)",
+      "characterName": "비바토피아",
+      "category": "placeelement",
+      "subcategory": "공용 소품",
+      "tags": [
+        "공용 소품",
+        "확정"
+      ],
+      "src": "assets/places/elem-balloon.jpg",
+      "thumbnail": "assets/places/elem-balloon.preview.webp",
+      "type": "image",
+      "width": 4096,
+      "height": 2304,
+      "format": {
+        "width": 4096,
+        "height": 2304,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "무지갯빛 유리 조각으로 된 열기구, 가운데 큰 V. 아래에 빛 라인이 도는 작은 배 모양 바구니. 오로라 밤하늘·구름 위. 확정본.",
+      "promptKey": "elem-balloon",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "20261217_열기구_확정본.png",
+        "internalId": "PLACE-ELEM-BALLOON",
+        "promptRef": "",
+        "fileHash": "620fe275"
+      },
+      "downloads": [
+        {
+          "label": "JPG (4096px)",
+          "href": "assets/places/elem-balloon.jpg",
+          "filename": "vivatopia_elem-balloon.jpg"
+        }
+      ]
     }
   ],
   "tools": [
