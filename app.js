@@ -32,6 +32,7 @@
   };
   const categories = [
     { id: 'original', label: '기준 시트 (맨몸)', icon: 'grid' },
+    { id: 'expressions', label: '표정', icon: 'face' },
     { id: 'teacher', label: '선생 의상', icon: 'pose' },
     { id: 'student', label: '학생 의상', icon: 'face' },
     { id: 'placefinal', label: '장소 확정 시안', icon: 'folder' },

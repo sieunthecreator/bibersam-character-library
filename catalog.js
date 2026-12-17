@@ -2225,6 +2225,51 @@ window.TIO_CATALOG = {
       ]
     },
     {
+      "id": "place-g-samquiz",
+      "title": "2편 샘퀴즈 (스타디움)",
+      "characterName": "비바토피아",
+      "category": "placefinal",
+      "subcategory": "G 구역 (2편 샘퀴즈)",
+      "tags": [
+        "G 구역 (2편 샘퀴즈)",
+        "확정"
+      ],
+      "src": "assets/places/place-g-samquiz.jpg",
+      "thumbnail": "assets/places/place-g-samquiz.preview.webp",
+      "type": "image",
+      "width": 4096,
+      "height": 2304,
+      "format": {
+        "width": 4096,
+        "height": 2304,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "호숫가 스타디움 위로 O·?·X 빛 퀴즈판과 서치라이트, 앞에는 빛 분수. 홍완쌤 담당 확정본.",
+      "promptKey": "place-g-samquiz",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "20261217_G_샘퀴즈스타디움_확정본.jpg",
+        "internalId": "PLACE-PLACE-G-SAMQUIZ",
+        "promptRef": "",
+        "fileHash": "82301839"
+      },
+      "downloads": [
+        {
+          "label": "JPG (4096px)",
+          "href": "assets/places/place-g-samquiz.jpg",
+          "filename": "vivatopia_place-g-samquiz.jpg"
+        }
+      ]
+    },
+    {
       "id": "place-b-lessonwindow",
       "title": "5편 차시 수업창 (놀이동산)",
       "characterName": "비바토피아",
@@ -2707,10 +2752,10 @@ window.TIO_CATALOG = {
         "createdAt": "2026-12-17",
         "status": "approved",
         "referenceId": "비바토피아 전체 조감도",
-        "jobId": "20261216_밤_비바토피아_구역배치도_v12_H샘포트출발항구.png",
+        "jobId": "20261216_밤_비바토피아_구역배치도_v13_샘퀴즈확정.png",
         "internalId": "PLACE-PLACE-MAP-LATEST",
         "promptRef": "",
-        "fileHash": "7c9be217"
+        "fileHash": "986fdf44"
       },
       "downloads": [
         {
