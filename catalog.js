@@ -4027,6 +4027,636 @@ window.TIO_CATALOG = {
           "filename": "vivatopia_elem-balloon.jpg"
         }
       ]
+    },
+    {
+      "id": "drone-01",
+      "title": "01. 비바샘로고",
+      "characterName": "비바토피아",
+      "category": "droneshow",
+      "subcategory": "드론쇼 시퀄",
+      "tags": [
+        "드론쇼 시퀄",
+        "확정"
+      ],
+      "src": "assets/places/drone-01.jpg",
+      "thumbnail": "assets/places/drone-01.preview.webp",
+      "type": "image",
+      "width": 4096,
+      "height": 2304,
+      "format": {
+        "width": 4096,
+        "height": 2304,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "드론쇼 시퀀스 01번 장면 — 비바샘로고. 햇살 언니 제작.",
+      "promptKey": "drone-01",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "01_비바샘로고.png",
+        "internalId": "PLACE-DRONE-01",
+        "promptRef": "",
+        "fileHash": "70ed58a4"
+      },
+      "downloads": [
+        {
+          "label": "JPG (4096px)",
+          "href": "assets/places/drone-01.jpg",
+          "filename": "vivatopia_drone-01.jpg"
+        }
+      ]
+    },
+    {
+      "id": "drone-02",
+      "title": "02. 비버샘인사",
+      "characterName": "비바토피아",
+      "category": "droneshow",
+      "subcategory": "드론쇼 시퀄",
+      "tags": [
+        "드론쇼 시퀄",
+        "확정"
+      ],
+      "src": "assets/places/drone-02.jpg",
+      "thumbnail": "assets/places/drone-02.preview.webp",
+      "type": "image",
+      "width": 4096,
+      "height": 2304,
+      "format": {
+        "width": 4096,
+        "height": 2304,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "드론쇼 시퀀스 02번 장면 — 비버샘인사. 햇살 언니 제작.",
+      "promptKey": "drone-02",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "02_비버샘인사.png",
+        "internalId": "PLACE-DRONE-02",
+        "promptRef": "",
+        "fileHash": "136ff6eb"
+      },
+      "downloads": [
+        {
+          "label": "JPG (4096px)",
+          "href": "assets/places/drone-02.jpg",
+          "filename": "vivatopia_drone-02.jpg"
+        }
+      ]
+    },
+    {
+      "id": "drone-03",
+      "title": "03. 비바샘x쿼카 하트",
+      "characterName": "비바토피아",
+      "category": "droneshow",
+      "subcategory": "드론쇼 시퀄",
+      "tags": [
+        "드론쇼 시퀄",
+        "확정"
+      ],
+      "src": "assets/places/drone-03.jpg",
+      "thumbnail": "assets/places/drone-03.preview.webp",
+      "type": "image",
+      "width": 4096,
+      "height": 2304,
+      "format": {
+        "width": 4096,
+        "height": 2304,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "드론쇼 시퀀스 03번 장면 — 비바샘x쿼카 하트. 햇살 언니 제작.",
+      "promptKey": "drone-03",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "03_비바샘x쿼카_하트.png",
+        "internalId": "PLACE-DRONE-03",
+        "promptRef": "",
+        "fileHash": "cdd6c914"
+      },
+      "downloads": [
+        {
+          "label": "JPG (4096px)",
+          "href": "assets/places/drone-03.jpg",
+          "filename": "vivatopia_drone-03.jpg"
+        }
+      ]
+    },
+    {
+      "id": "drone-04",
+      "title": "04. 메인탑",
+      "characterName": "비바토피아",
+      "category": "droneshow",
+      "subcategory": "드론쇼 시퀄",
+      "tags": [
+        "드론쇼 시퀄",
+        "확정"
+      ],
+      "src": "assets/places/drone-04.jpg",
+      "thumbnail": "assets/places/drone-04.preview.webp",
+      "type": "image",
+      "width": 4096,
+      "height": 2304,
+      "format": {
+        "width": 4096,
+        "height": 2304,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "드론쇼 시퀀스 04번 장면 — 메인탑. 햇살 언니 제작.",
+      "promptKey": "drone-04",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "04_메인탑.png",
+        "internalId": "PLACE-DRONE-04",
+        "promptRef": "",
+        "fileHash": "48fbdacf"
+      },
+      "downloads": [
+        {
+          "label": "JPG (4096px)",
+          "href": "assets/places/drone-04.jpg",
+          "filename": "vivatopia_drone-04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "drone-05",
+      "title": "05. 샘퀴즈OX",
+      "characterName": "비바토피아",
+      "category": "droneshow",
+      "subcategory": "드론쇼 시퀄",
+      "tags": [
+        "드론쇼 시퀄",
+        "확정"
+      ],
+      "src": "assets/places/drone-05.jpg",
+      "thumbnail": "assets/places/drone-05.preview.webp",
+      "type": "image",
+      "width": 4096,
+      "height": 2304,
+      "format": {
+        "width": 4096,
+        "height": 2304,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "드론쇼 시퀀스 05번 장면 — 샘퀴즈OX. 햇살 언니 제작.",
+      "promptKey": "drone-05",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "05_샘퀴즈OX.png",
+        "internalId": "PLACE-DRONE-05",
+        "promptRef": "",
+        "fileHash": "66973f74"
+      },
+      "downloads": [
+        {
+          "label": "JPG (4096px)",
+          "href": "assets/places/drone-05.jpg",
+          "filename": "vivatopia_drone-05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "drone-06",
+      "title": "06. 샘보드광장",
+      "characterName": "비바토피아",
+      "category": "droneshow",
+      "subcategory": "드론쇼 시퀄",
+      "tags": [
+        "드론쇼 시퀄",
+        "확정"
+      ],
+      "src": "assets/places/drone-06.jpg",
+      "thumbnail": "assets/places/drone-06.preview.webp",
+      "type": "image",
+      "width": 4096,
+      "height": 2304,
+      "format": {
+        "width": 4096,
+        "height": 2304,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "드론쇼 시퀀스 06번 장면 — 샘보드광장. 햇살 언니 제작.",
+      "promptKey": "drone-06",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "06_샘보드광장.png",
+        "internalId": "PLACE-DRONE-06",
+        "promptRef": "",
+        "fileHash": "b75c14c9"
+      },
+      "downloads": [
+        {
+          "label": "JPG (4096px)",
+          "href": "assets/places/drone-06.jpg",
+          "filename": "vivatopia_drone-06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "drone-07",
+      "title": "07. 차시창",
+      "characterName": "비바토피아",
+      "category": "droneshow",
+      "subcategory": "드론쇼 시퀄",
+      "tags": [
+        "드론쇼 시퀄",
+        "확정"
+      ],
+      "src": "assets/places/drone-07.jpg",
+      "thumbnail": "assets/places/drone-07.preview.webp",
+      "type": "image",
+      "width": 4096,
+      "height": 2304,
+      "format": {
+        "width": 4096,
+        "height": 2304,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "드론쇼 시퀀스 07번 장면 — 차시창. 햇살 언니 제작.",
+      "promptKey": "drone-07",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "07_차시창.png",
+        "internalId": "PLACE-DRONE-07",
+        "promptRef": "",
+        "fileHash": "2328ac12"
+      },
+      "downloads": [
+        {
+          "label": "JPG (4096px)",
+          "href": "assets/places/drone-07.jpg",
+          "filename": "vivatopia_drone-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "drone-08",
+      "title": "08. 사이언스돔",
+      "characterName": "비바토피아",
+      "category": "droneshow",
+      "subcategory": "드론쇼 시퀄",
+      "tags": [
+        "드론쇼 시퀄",
+        "확정"
+      ],
+      "src": "assets/places/drone-08.jpg",
+      "thumbnail": "assets/places/drone-08.preview.webp",
+      "type": "image",
+      "width": 4096,
+      "height": 2304,
+      "format": {
+        "width": 4096,
+        "height": 2304,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "드론쇼 시퀀스 08번 장면 — 사이언스돔. 햇살 언니 제작.",
+      "promptKey": "drone-08",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "08_사이언스돔.png",
+        "internalId": "PLACE-DRONE-08",
+        "promptRef": "",
+        "fileHash": "295db59e"
+      },
+      "downloads": [
+        {
+          "label": "JPG (4096px)",
+          "href": "assets/places/drone-08.jpg",
+          "filename": "vivatopia_drone-08.jpg"
+        }
+      ]
+    },
+    {
+      "id": "drone-09",
+      "title": "09. 문제은행금고",
+      "characterName": "비바토피아",
+      "category": "droneshow",
+      "subcategory": "드론쇼 시퀄",
+      "tags": [
+        "드론쇼 시퀄",
+        "확정"
+      ],
+      "src": "assets/places/drone-09.jpg",
+      "thumbnail": "assets/places/drone-09.preview.webp",
+      "type": "image",
+      "width": 4096,
+      "height": 2304,
+      "format": {
+        "width": 4096,
+        "height": 2304,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "드론쇼 시퀀스 09번 장면 — 문제은행금고. 햇살 언니 제작.",
+      "promptKey": "drone-09",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "09_문제은행금고.png",
+        "internalId": "PLACE-DRONE-09",
+        "promptRef": "",
+        "fileHash": "686fbab6"
+      },
+      "downloads": [
+        {
+          "label": "JPG (4096px)",
+          "href": "assets/places/drone-09.jpg",
+          "filename": "vivatopia_drone-09.jpg"
+        }
+      ]
+    },
+    {
+      "id": "drone-10",
+      "title": "10. 타임트래블게이트",
+      "characterName": "비바토피아",
+      "category": "droneshow",
+      "subcategory": "드론쇼 시퀄",
+      "tags": [
+        "드론쇼 시퀄",
+        "확정"
+      ],
+      "src": "assets/places/drone-10.jpg",
+      "thumbnail": "assets/places/drone-10.preview.webp",
+      "type": "image",
+      "width": 4096,
+      "height": 2304,
+      "format": {
+        "width": 4096,
+        "height": 2304,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "드론쇼 시퀀스 10번 장면 — 타임트래블게이트. 햇살 언니 제작.",
+      "promptKey": "drone-10",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "10_타임트래블게이트.png",
+        "internalId": "PLACE-DRONE-10",
+        "promptRef": "",
+        "fileHash": "ae8f5a21"
+      },
+      "downloads": [
+        {
+          "label": "JPG (4096px)",
+          "href": "assets/places/drone-10.jpg",
+          "filename": "vivatopia_drone-10.jpg"
+        }
+      ]
+    },
+    {
+      "id": "drone-11",
+      "title": "11. 크루즈항구",
+      "characterName": "비바토피아",
+      "category": "droneshow",
+      "subcategory": "드론쇼 시퀄",
+      "tags": [
+        "드론쇼 시퀄",
+        "확정"
+      ],
+      "src": "assets/places/drone-11.jpg",
+      "thumbnail": "assets/places/drone-11.preview.webp",
+      "type": "image",
+      "width": 4096,
+      "height": 2304,
+      "format": {
+        "width": 4096,
+        "height": 2304,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "드론쇼 시퀀스 11번 장면 — 크루즈항구. 햇살 언니 제작.",
+      "promptKey": "drone-11",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "11_크루즈항구.png",
+        "internalId": "PLACE-DRONE-11",
+        "promptRef": "",
+        "fileHash": "eab9b2a2"
+      },
+      "downloads": [
+        {
+          "label": "JPG (4096px)",
+          "href": "assets/places/drone-11.jpg",
+          "filename": "vivatopia_drone-11.jpg"
+        }
+      ]
+    },
+    {
+      "id": "drone-12",
+      "title": "12. 샘포트라군",
+      "characterName": "비바토피아",
+      "category": "droneshow",
+      "subcategory": "드론쇼 시퀄",
+      "tags": [
+        "드론쇼 시퀄",
+        "확정"
+      ],
+      "src": "assets/places/drone-12.jpg",
+      "thumbnail": "assets/places/drone-12.preview.webp",
+      "type": "image",
+      "width": 4096,
+      "height": 2304,
+      "format": {
+        "width": 4096,
+        "height": 2304,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "드론쇼 시퀀스 12번 장면 — 샘포트라군. 햇살 언니 제작.",
+      "promptKey": "drone-12",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "12_샘포트라군.png",
+        "internalId": "PLACE-DRONE-12",
+        "promptRef": "",
+        "fileHash": "a3284605"
+      },
+      "downloads": [
+        {
+          "label": "JPG (4096px)",
+          "href": "assets/places/drone-12.jpg",
+          "filename": "vivatopia_drone-12.jpg"
+        }
+      ]
+    },
+    {
+      "id": "drone-13",
+      "title": "13. 하늘등대",
+      "characterName": "비바토피아",
+      "category": "droneshow",
+      "subcategory": "드론쇼 시퀄",
+      "tags": [
+        "드론쇼 시퀄",
+        "확정"
+      ],
+      "src": "assets/places/drone-13.jpg",
+      "thumbnail": "assets/places/drone-13.preview.webp",
+      "type": "image",
+      "width": 4096,
+      "height": 2304,
+      "format": {
+        "width": 4096,
+        "height": 2304,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "드론쇼 시퀀스 13번 장면 — 하늘등대. 햇살 언니 제작.",
+      "promptKey": "drone-13",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "13_하늘등대.png",
+        "internalId": "PLACE-DRONE-13",
+        "promptRef": "",
+        "fileHash": "5c1c7a5a"
+      },
+      "downloads": [
+        {
+          "label": "JPG (4096px)",
+          "href": "assets/places/drone-13.jpg",
+          "filename": "vivatopia_drone-13.jpg"
+        }
+      ]
+    },
+    {
+      "id": "drone-14",
+      "title": "14. 피날레",
+      "characterName": "비바토피아",
+      "category": "droneshow",
+      "subcategory": "드론쇼 시퀄",
+      "tags": [
+        "드론쇼 시퀄",
+        "확정"
+      ],
+      "src": "assets/places/drone-14.jpg",
+      "thumbnail": "assets/places/drone-14.preview.webp",
+      "type": "image",
+      "width": 4096,
+      "height": 2304,
+      "format": {
+        "width": 4096,
+        "height": 2304,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "드론쇼 시퀀스 14번 장면 — 피날레. 햇살 언니 제작.",
+      "promptKey": "drone-14",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "14_피날레.png",
+        "internalId": "PLACE-DRONE-14",
+        "promptRef": "",
+        "fileHash": "88150ac8"
+      },
+      "downloads": [
+        {
+          "label": "JPG (4096px)",
+          "href": "assets/places/drone-14.jpg",
+          "filename": "vivatopia_drone-14.jpg"
+        }
+      ]
     }
   ],
   "tools": [
