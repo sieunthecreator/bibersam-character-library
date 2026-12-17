@@ -2225,6 +2225,51 @@ window.TIO_CATALOG = {
       ]
     },
     {
+      "id": "place-b-lessonwindow",
+      "title": "5편 차시 수업창 (놀이동산)",
+      "characterName": "비바토피아",
+      "category": "placefinal",
+      "subcategory": "B 구역 (5편 차시 수업창)",
+      "tags": [
+        "B 구역 (5편 차시 수업창)",
+        "확정"
+      ],
+      "src": "assets/places/place-b-lessonwindow.jpg",
+      "thumbnail": "assets/places/place-b-lessonwindow.preview.webp",
+      "type": "image",
+      "width": 4096,
+      "height": 2304,
+      "format": {
+        "width": 4096,
+        "height": 2304,
+        "ratio": "16:9",
+        "platform": "장소 시안"
+      },
+      "description": "놀이기구 테마의 수업 섬 — 관람차·회전목마·궤도 지구본, 가운데 유리 V. 햇살 언니 확정본.",
+      "promptKey": "place-b-lessonwindow",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-17",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "20261217_B_차시수업창(놀이동산)_확정본.png",
+        "internalId": "PLACE-PLACE-B-LESSONWINDOW",
+        "promptRef": "",
+        "fileHash": "67622483"
+      },
+      "downloads": [
+        {
+          "label": "JPG (4096px)",
+          "href": "assets/places/place-b-lessonwindow.jpg",
+          "filename": "vivatopia_place-b-lessonwindow.jpg"
+        }
+      ]
+    },
+    {
       "id": "place-a-vmaintower",
       "title": "1편 비바샘 종합 소개 (V메인탑)",
       "characterName": "비바토피아",
@@ -2662,10 +2707,10 @@ window.TIO_CATALOG = {
         "createdAt": "2026-12-17",
         "status": "approved",
         "referenceId": "비바토피아 전체 조감도",
-        "jobId": "20261216_밤_비바토피아_구역배치도_v10_샘포트세트_문제은행확정.png",
+        "jobId": "20261216_밤_비바토피아_구역배치도_v11_차시창확정.png",
         "internalId": "PLACE-PLACE-MAP-LATEST",
         "promptRef": "",
-        "fileHash": "96551651"
+        "fileHash": "cbee83f7"
       },
       "downloads": [
         {
