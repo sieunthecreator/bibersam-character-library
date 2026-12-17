@@ -3489,7 +3489,7 @@ window.TIO_CATALOG = {
     },
     {
       "id": "place-a-vmaintower",
-      "title": "1편 비바샘 종합 소개 (V메인탑)",
+      "title": "1편 비바샘 종합 소개 (V메인탑) · 수정 중",
       "characterName": "비바토피아",
       "category": "placefinal",
       "subcategory": "A 구역 (1편 비바샘 종합 소개)",
@@ -3508,7 +3508,7 @@ window.TIO_CATALOG = {
         "ratio": "2400x3520",
         "platform": "장소 시안"
       },
-      "description": "중앙 V메인탑과 떠 있는 V 엠블럼. 탑·엠블럼의 디테일과 비율은 절대 고정.",
+      "description": "(12/17 수정 중 — 아직 확정 아님. 관제탑 느낌으로 다시 다듬는 중) 중앙 V메인탑과 떠 있는 V 엠블럼. 탑·엠블럼의 디테일과 비율은 절대 고정.",
       "promptKey": "place-a-vmaintower",
       "transparent": false,
       "metadata": {
@@ -3925,10 +3925,10 @@ window.TIO_CATALOG = {
         "createdAt": "2026-12-17",
         "status": "approved",
         "referenceId": "비바토피아 전체 조감도",
-        "jobId": "20261216_밤_비바토피아_구역배치도_v14_트램확정.png",
+        "jobId": "20261216_밤_비바토피아_구역배치도_v15_메인탑수정중.png",
         "internalId": "PLACE-PLACE-MAP-LATEST",
         "promptRef": "",
-        "fileHash": "3c5aee40"
+        "fileHash": "e8ec810a"
       },
       "downloads": [
         {
