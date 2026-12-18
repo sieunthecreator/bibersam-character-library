@@ -7723,6 +7723,51 @@ window.TIO_CATALOG = {
       ]
     },
     {
+      "id": "place-panorama-final-4k",
+      "title": "비바토피아 전체 조감도 (확정본 4K)",
+      "characterName": "비바토피아",
+      "category": "placefinal",
+      "subcategory": "전체 조감도",
+      "tags": [
+        "전체 조감도",
+        "확정"
+      ],
+      "src": "assets/places/place-panorama-final-4k.jpg",
+      "thumbnail": "assets/places/place-panorama-final-4k.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 2332,
+      "format": {
+        "width": 5440,
+        "height": 2332,
+        "ratio": "5440x2332",
+        "platform": "장소 시안"
+      },
+      "description": "비바토피아 전경 확정본 4K(6122×2624). 햇살 언니가 드라이브 '비바토피아 전경 확정(4K)' 폴더에 올린 원본. 2K 확정본과 같은 그림의 고해상도판.",
+      "promptKey": "place-panorama-final-4k",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "비바토피아전경_확정_4K_6122x2624.jpg",
+        "internalId": "PLACE-PLACE-PANORAMA-FINAL-4K",
+        "promptRef": "",
+        "fileHash": "18a7501f"
+      },
+      "downloads": [
+        {
+          "label": "JPG (5440px)",
+          "href": "assets/places/place-panorama-final-4k.jpg",
+          "filename": "vivatopia_place-panorama-final-4k.jpg"
+        }
+      ]
+    },
+    {
       "id": "place-panorama-final",
       "title": "비바토피아 전체 조감도 (확정본 2K)",
       "characterName": "비바토피아",
