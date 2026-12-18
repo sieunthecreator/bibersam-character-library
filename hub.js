@@ -200,8 +200,19 @@
   /* ── 로고·심벌 ── */
   function renderLogo() {
     $('#stage').classList.add('no-detail');
-    $('#side').innerHTML = `<p class="side-label">BRAND</p><button type="button" class="side-item" aria-current="true">${icon('grid')}<span>로고·심벌</span></button><div class="side-foot"><strong>비바샘 브랜드 라이브러리</strong>초등 비바샘 브랜드 라이브러리의 로고·심벌 화면을 그대로 불러와요. 색 바꾸기·V 심벌·PNG/SVG 저장을 여기서 바로 할 수 있어요.<br><a href="https://vivasheet.dumokquoka.com/#logo" target="_blank" rel="noopener" style="color:var(--accent);font-weight:700">새 창으로 열기 ↗</a></div>`;
-    $('#center').innerHTML = `<div class="center-head"><div><h1>로고·심벌</h1><p>로고 색 바꾸기 · V 심벌 단독 · 원본 세트 · 브랜드 색상</p></div></div><div class="embed"><iframe src="${esc(CFG.logoEmbedUrl)}" title="비바샘 로고·심벌" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`;
+    const B = './assets/brand/';
+    const dl = (f, l) => `<a class="btn btn-line" href="${B}${f}" download>${icon('download')}${l}</a>`;
+    $('#side').innerHTML = `<p class="side-label">BRAND</p><button type="button" class="side-item" aria-current="true">${icon('grid')}<span>로고·심벌</span></button><div class="side-foot"><strong>비바샘 신규 BI (12/18)</strong>비상교육 강가연 CP님이 보내 주신 신규 로고예요. 이전 로고는 쓰지 않아요. 로고는 모양·색·비율을 바꾸지 말고 원본 그대로 써 주세요.</div>`;
+    $('#center').innerHTML = `<div class="center-head"><div><h1>로고·심벌</h1><p>비바샘 신규 BI · 원본 파일 그대로 사용</p></div></div>
+      <div style="display:grid;grid-template-columns:minmax(0,1fr);gap:24px;max-width:1100px;min-width:0">
+        <div style="background:#fff;border:1px solid var(--line,#E5E7EB);border-radius:12px;padding:48px"><img src="${B}vivasam_BI_RGB.png" alt="비바샘 신규 BI" style="width:100%;height:auto;display:block"></div>
+        <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center">
+          <span style="display:inline-flex;align-items:center;gap:8px"><i style="width:28px;height:28px;border-radius:6px;background:#0017BC;display:inline-block"></i>남색 #0017BC</span>
+          <span style="display:inline-flex;align-items:center;gap:8px"><i style="width:28px;height:28px;border-radius:6px;background:#0088FF;display:inline-block"></i>하늘색 #0088FF</span>
+          <span style="color:var(--muted,#6B7280)">(PNG에서 뽑은 색이에요. 정확한 값은 PDF·AI 원본 기준)</span>
+        </div>
+        <div class="row" style="display:flex;gap:8px;flex-wrap:wrap">${dl('vivasam_BI_RGB.png','PNG (RGB)')}${dl('vivasam_BI_RGB.pdf','PDF (RGB)')}${dl('vivasam_BI_CMYK.pdf','PDF (CMYK·인쇄)')}${dl('vivasam_wordmark_RGB.ai','AI (RGB)')}${dl('vivasam_wordmark_CMYK.ai','AI (CMYK)')}</div>
+      </div>`;
   }
 
   /* ── 업로드 시트 ── */
