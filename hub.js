@@ -34,12 +34,11 @@
     { id: 'placefinal', label: '장소 확정 시안', icon: 'grid' },
     { id: 'placeelement', label: '소품 (Props)', icon: 'grid' },
     { id: 'droneshow', label: '드론쇼', icon: 'grid' },
-    { id: 'worldview', label: '세계관 카드뉴스', icon: 'grid' },
   ];
   const PAGES = [
     { id: 'library', label: '캐릭터 라이브러리' },
-    { id: 'world', label: '세계관', groups: ['전체 조감도', '구역 배치', '색·무드', '참고 자료'], kind: 'image', desc: '비바토피아 전체 모습과 구역 배치, 색과 분위기 기준' },
-    { id: 'places', label: '세부 장소', groups: ['A 중앙탑', 'D 문제은행', 'E 샘보드', 'G 샘퀴즈', 'H 샘포트', 'I 과학관', 'J 역사', 'K 비바클래스', 'L 차시 수업창', '볼거리·배경'], kind: 'image', desc: '구역마다 건물·실내·소품 시안' },
+    { id: 'world', label: '세계관', groups: ['전체 조감도', '구역 배치', '세계관 카드뉴스', '색·무드', '참고 자료'], kind: 'image', desc: '비바토피아 전체 모습과 구역 배치, 색과 분위기 기준' },
+    { id: 'places', label: '세부 장소', groups: ['A V메인탑', 'B 차시 수업창', 'C 비바클래스', 'D 문제은행', 'E 샘보드', 'G 샘퀴즈', 'H 샘포트 출발 항구', 'I 과학관', 'J 역사', 'K 샘포트 휴양지', 'L 트램', '볼거리·배경'], kind: 'image', desc: '구역마다 건물·실내·소품 시안' },
     { id: 'placechars', label: '장소별 캐릭터', groups: ['1편 종합', '2편 샘퀴즈', '3편 샘보드', '4편 샘포트', '5편 차시 수업창', '6편 문제은행', '7편 과학관', '8편 역사', '9편 비바클래스'], kind: 'image', desc: '장소에 맞춰 옷을 입힌 비버샘·학생 컷' },
     { id: 'storyboard', label: '스토리보드', groups: ['시퀀스 1', '시퀀스 2', '시퀀스 3', '시퀀스 4', '통합'], kind: 'board', desc: '4개 시퀀스와 통합본을 한 화면에서' },
     { id: 'service', label: '서비스 녹화', groups: ['1 종합 소개', '2 샘퀴즈', '3 샘보드', '4 샘포트', '5 차시 수업창', '6 문제은행', '7 실감형 과학관', '8 VR 역사 답사', '9 비바클래스'], kind: 'video', desc: '실제 비바샘 화면 녹화본' },
