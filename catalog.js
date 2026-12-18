@@ -7723,6 +7723,51 @@ window.TIO_CATALOG = {
       ]
     },
     {
+      "id": "place-panorama-final",
+      "title": "비바토피아 전체 조감도 (확정본 2K)",
+      "characterName": "비바토피아",
+      "category": "placefinal",
+      "subcategory": "전체 조감도",
+      "tags": [
+        "전체 조감도",
+        "확정"
+      ],
+      "src": "assets/places/place-panorama-final.jpg",
+      "thumbnail": "assets/places/place-panorama-final.preview.webp",
+      "type": "image",
+      "width": 3061,
+      "height": 1312,
+      "format": {
+        "width": 3061,
+        "height": 1312,
+        "ratio": "3061x1312",
+        "platform": "장소 시안"
+      },
+      "description": "확정된 11개 구역 시안을 모두 반영한 비바토피아 전경. 가운데 V메인탑, 호수를 도는 트램, 하늘 위 차시창·하늘 등대. 2K 확정본(3061×1312).",
+      "promptKey": "place-panorama-final",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "20261218_비바토피아_전체조감도_확정본_2K.png",
+        "internalId": "PLACE-PLACE-PANORAMA-FINAL",
+        "promptRef": "",
+        "fileHash": "b38a2944"
+      },
+      "downloads": [
+        {
+          "label": "JPG (3061px)",
+          "href": "assets/places/place-panorama-final.jpg",
+          "filename": "vivatopia_place-panorama-final.jpg"
+        }
+      ]
+    },
+    {
       "id": "place-e-samboard",
       "title": "3편 샘보드 (광장)",
       "characterName": "비바토피아",
@@ -8329,7 +8374,7 @@ window.TIO_CATALOG = {
         "ratio": "1600x1365",
         "platform": "장소 시안"
       },
-      "description": "구역별 서비스 위치와 확정 상태. 샘포트 = 항구(H) → 배 → 휴양지(K) 한 세트.",
+      "description": "전체 조감도 확정본 위에 구역별 서비스 위치를 표시했어요. 11개 구역 모두 확정. 샘포트 = 항구(H) → 배 → 휴양지(K) 한 세트.",
       "promptKey": "place-map-latest",
       "transparent": false,
       "metadata": {
@@ -8337,13 +8382,13 @@ window.TIO_CATALOG = {
         "workingSeed": null,
         "provider": "확정 시안",
         "model": "-",
-        "createdAt": "2026-12-17",
+        "createdAt": "2026-12-18",
         "status": "approved",
         "referenceId": "비바토피아 전체 조감도",
-        "jobId": "20261216_밤_비바토피아_구역배치도_v17_전구역확정.png",
+        "jobId": "20261218_비바토피아_구역배치도_v18_전체조감도확정.png",
         "internalId": "PLACE-PLACE-MAP-LATEST",
         "promptRef": "",
-        "fileHash": "c7c570b3"
+        "fileHash": "7fd9f8c8"
       },
       "downloads": [
         {
