@@ -34,6 +34,7 @@
     { id: 'placefinal', label: '장소 확정 시안', icon: 'grid' },
     { id: 'placeelement', label: '소품 (Props)', icon: 'grid' },
     { id: 'droneshow', label: '드론쇼', icon: 'grid' },
+    { id: 'worldview', label: '세계관 카드뉴스', icon: 'grid' },
   ];
   const PAGES = [
     { id: 'library', label: '캐릭터 라이브러리' },

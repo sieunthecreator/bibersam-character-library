@@ -39,6 +39,7 @@
     { id: 'placefinal', label: '장소 확정 시안', icon: 'folder' },
     { id: 'placeelement', label: '소품 (Props)', icon: 'folder' },
     { id: 'droneshow', label: '드론쇼', icon: 'folder' },
+    { id: 'worldview', label: '세계관 카드뉴스', icon: 'folder' },
     { id: 'archive', label: '이전 버전', icon: 'folder' },
     { id: 'prompts', label: '프롬프트', icon: 'prompt', utility: true },
     { id: 'tools', label: 'AI 도구', icon: 'spark', utility: true },
