@@ -8059,7 +8059,7 @@ window.TIO_CATALOG = {
         "ratio": "3355x2903",
         "platform": "장소 시안"
       },
-      "description": "V메인탑 위 V 엠블럼만 잘라 배경을 빼고 빛 번짐까지 남긴 투명 PNG.",
+      "description": "V메인탑 위 V 엠블럼만 잘라 배경을 뺀 투명 PNG. 12/18 가장자리 정리본: 바깥 윤곽·안쪽 꺾임을 매끈하게, 둘레 빛번짐 포함(안쪽 그림은 원본 그대로).",
       "promptKey": "place-a-vemblem",
       "transparent": true,
       "metadata": {
@@ -8067,13 +8067,13 @@ window.TIO_CATALOG = {
         "workingSeed": null,
         "provider": "확정 시안",
         "model": "-",
-        "createdAt": "2026-12-17",
+        "createdAt": "2026-12-18",
         "status": "approved",
         "referenceId": "비바토피아 전체 조감도",
-        "jobId": "20261217_A_V메인탑_V엠블럼_배경제거_빛포함_x4.png",
+        "jobId": "20261218_A_V메인탑_V엠블럼_배경제거_빛포함_x4_가장자리정리.png",
         "internalId": "PLACE-PLACE-A-VEMBLEM",
         "promptRef": "",
-        "fileHash": "86ce1be6"
+        "fileHash": "9e6161dd"
       },
       "downloads": [
         {
