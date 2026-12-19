@@ -8038,6 +8038,96 @@ window.TIO_CATALOG = {
       ]
     },
     {
+      "id": "place-a-vmaintower-p06",
+      "title": "1편 비바샘 종합 소개 (V메인탑) · 후보 6번 (같은 모양 같은 높이)",
+      "characterName": "비바토피아",
+      "category": "placefinal",
+      "subcategory": "A 구역 (1편 비바샘 종합 소개)",
+      "tags": [
+        "A 구역 (1편 비바샘 종합 소개)",
+        "후보"
+      ],
+      "src": "assets/places/place-a-vmaintower-p06.jpg",
+      "thumbnail": "assets/places/place-a-vmaintower-p06.preview.webp",
+      "type": "image",
+      "width": 3328,
+      "height": 4992,
+      "format": {
+        "width": 3328,
+        "height": 4992,
+        "ratio": "3328x4992",
+        "platform": "장소 시안"
+      },
+      "description": "V메인탑 후보 6번. 확정본(5번)과 같은 모양·같은 높이를 지키며 다듬은 안 (4K, 세로). 탑 모양 최종 결정 전 비교용 후보예요.",
+      "promptKey": "place-a-vmaintower-p06",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-18",
+        "status": "candidate",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "20261218_1551_A_V메인탑(후보)_P06_같은모양같은높이_4K.png",
+        "internalId": "PLACE-PLACE-A-VMAINTOWER-P06",
+        "promptRef": "",
+        "fileHash": "fdcb4fdb"
+      },
+      "downloads": [
+        {
+          "label": "JPG (3328px)",
+          "href": "assets/places/place-a-vmaintower-p06.jpg",
+          "filename": "vivatopia_place-a-vmaintower-p06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "place-a-vmaintower-p07",
+      "title": "1편 비바샘 종합 소개 (V메인탑) · 후보 7번 (테라스 정원 정리)",
+      "characterName": "비바토피아",
+      "category": "placefinal",
+      "subcategory": "A 구역 (1편 비바샘 종합 소개)",
+      "tags": [
+        "A 구역 (1편 비바샘 종합 소개)",
+        "후보"
+      ],
+      "src": "assets/places/place-a-vmaintower-p07.jpg",
+      "thumbnail": "assets/places/place-a-vmaintower-p07.preview.webp",
+      "type": "image",
+      "width": 3328,
+      "height": 4992,
+      "format": {
+        "width": 3328,
+        "height": 4992,
+        "ratio": "3328x4992",
+        "platform": "장소 시안"
+      },
+      "description": "V메인탑 후보 7번. 층마다 테라스 정원을 깔끔하게 정리한 안 (4K, 세로). 탑 모양 최종 결정 전 비교용 후보예요.",
+      "promptKey": "place-a-vmaintower-p07",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": null,
+        "provider": "확정 시안",
+        "model": "-",
+        "createdAt": "2026-12-18",
+        "status": "candidate",
+        "referenceId": "비바토피아 전체 조감도",
+        "jobId": "20261218_1552_A_V메인탑(후보)_P07_테라스정원정리_4K.png",
+        "internalId": "PLACE-PLACE-A-VMAINTOWER-P07",
+        "promptRef": "",
+        "fileHash": "46b5cf50"
+      },
+      "downloads": [
+        {
+          "label": "JPG (3328px)",
+          "href": "assets/places/place-a-vmaintower-p07.jpg",
+          "filename": "vivatopia_place-a-vmaintower-p07.jpg"
+        }
+      ]
+    },
+    {
       "id": "place-a-vemblem",
       "title": "V 엠블럼 (배경 제거, 빛 포함 · 업스케일)",
       "characterName": "비바토피아",
