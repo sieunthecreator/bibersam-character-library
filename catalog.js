@@ -7743,7 +7743,7 @@ window.TIO_CATALOG = {
         "ratio": "5440x2332",
         "platform": "장소 시안"
       },
-      "description": "비바토피아 전경 확정본 4K(6122×2624). 햇살 언니가 드라이브 '비바토피아 전경 확정(4K)' 폴더에 올린 원본. 2K 확정본과 같은 그림의 고해상도판.",
+      "description": "비바토피아 전경 확정본 4K(6122×2624). 12/19 확정: 가운데 탑을 V메인탑 확정본(6번)으로 바꾸고 V 엠블럼에 은은한 빛을 넣었어요.",
       "promptKey": "place-panorama-final-4k",
       "transparent": false,
       "metadata": {
@@ -7751,13 +7751,13 @@ window.TIO_CATALOG = {
         "workingSeed": null,
         "provider": "확정 시안",
         "model": "-",
-        "createdAt": "2026-12-18",
+        "createdAt": "2026-12-19",
         "status": "approved",
         "referenceId": "비바토피아 전체 조감도",
-        "jobId": "비바토피아전경_확정_4K_6122x2624.jpg",
+        "jobId": "20261219_비바토피아_전체조감도_확정본_4K.png",
         "internalId": "PLACE-PLACE-PANORAMA-FINAL-4K",
         "promptRef": "",
-        "fileHash": "18a7501f"
+        "fileHash": "52185555"
       },
       "downloads": [
         {
@@ -7788,7 +7788,7 @@ window.TIO_CATALOG = {
         "ratio": "3061x1312",
         "platform": "장소 시안"
       },
-      "description": "확정된 11개 구역 시안을 모두 반영한 비바토피아 전경. 가운데 V메인탑, 호수를 도는 트램, 하늘 위 차시창·하늘 등대. 2K 확정본(3061×1312).",
+      "description": "확정된 11개 구역 시안을 모두 반영한 비바토피아 전경. 가운데 V메인탑(6번), 호수를 도는 트램, 하늘 위 차시창·하늘 등대. 12/19 확정본 2K(3061×1312).",
       "promptKey": "place-panorama-final",
       "transparent": false,
       "metadata": {
@@ -7796,13 +7796,13 @@ window.TIO_CATALOG = {
         "workingSeed": null,
         "provider": "확정 시안",
         "model": "-",
-        "createdAt": "2026-12-18",
+        "createdAt": "2026-12-19",
         "status": "approved",
         "referenceId": "비바토피아 전체 조감도",
-        "jobId": "20261218_비바토피아_전체조감도_확정본_2K.png",
+        "jobId": "20261219_비바토피아_전체조감도_확정본_2K.png",
         "internalId": "PLACE-PLACE-PANORAMA-FINAL",
         "promptRef": "",
-        "fileHash": "b38a2944"
+        "fileHash": "e63e16d4"
       },
       "downloads": [
         {
@@ -8427,13 +8427,13 @@ window.TIO_CATALOG = {
         "workingSeed": null,
         "provider": "확정 시안",
         "model": "-",
-        "createdAt": "2026-12-18",
+        "createdAt": "2026-12-19",
         "status": "approved",
         "referenceId": "비바토피아 전체 조감도",
-        "jobId": "20261218_비바토피아_구역배치도_v18_전체조감도확정.png",
+        "jobId": "20261219_비바토피아_구역배치도_v19_6번탑조감도.png",
         "internalId": "PLACE-PLACE-MAP-LATEST",
         "promptRef": "",
-        "fileHash": "7fd9f8c8"
+        "fileHash": "a7526d36"
       },
       "downloads": [
         {
