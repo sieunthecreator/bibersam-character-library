@@ -1,6 +1,6 @@
 window.TIO_CATALOG = {
   "version": "2.0",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "status": "approved",
   "characterName": "비버샘",
   "workingSeed": 1983576601,
@@ -6591,6 +6591,3870 @@ window.TIO_CATALOG = {
           "label": "업스케일 JPG (5440px)",
           "href": "assets/v3/npc-shared-parts.x4.jpg",
           "filename": "bibersam_npc-shared-parts.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office01-sheet",
+      "title": "직장인 비버 01 · 팀장 · 캐릭터 시트",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 01 팀장",
+      "tags": [
+        "직장인 · 01 팀장",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office01-sheet.x4.jpg",
+      "thumbnail": "assets/v3/npc-office01-sheet.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "V메인탑에서 일하는 직장인 비버 NPC. 선생 비버 비율, 얼굴 그대로. 옷: 네이비 조끼·코랄 넥타이. 4방향 + 오른쪽에 소품.",
+      "promptKey": "npc-office01-sheet",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 847391873,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인_W01_팀장_1.png",
+        "internalId": "BIBER-NPC-OFFICE01-SHEET-20261218",
+        "promptRef": "OFFICE_W01_GEN",
+        "fileHash": "32822c81"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office01-sheet.x4.jpg",
+          "filename": "bibersam_npc-office01-sheet.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office01-a",
+      "title": "직장인 비버 01 · 팀장 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 01 팀장",
+      "tags": [
+        "직장인 · 01 팀장",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office01-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-office01-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손은 비운 버전.",
+      "promptKey": "npc-office01-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1735494045,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W01_팀장_A_정면옆뒤_1.png",
+        "internalId": "BIBER-NPC-OFFICE01-A-20261218",
+        "promptRef": "OFFICE_W01_A",
+        "fileHash": "e771899c"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office01-a.x4.jpg",
+          "filename": "bibersam_npc-office01-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office01-b",
+      "title": "직장인 비버 01 · 팀장 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 01 팀장",
+      "tags": [
+        "직장인 · 01 팀장",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office01-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-office01-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손은 비운 버전.",
+      "promptKey": "npc-office01-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 2051736673,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W01_팀장_B_반측면앞뒤_1.png",
+        "internalId": "BIBER-NPC-OFFICE01-B-20261218",
+        "promptRef": "OFFICE_W01_B",
+        "fileHash": "fa4b0460"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office01-b.x4.jpg",
+          "filename": "bibersam_npc-office01-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office01-c",
+      "title": "직장인 비버 01 · 팀장 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 01 팀장",
+      "tags": [
+        "직장인 · 01 팀장",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office01-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-office01-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 바로 위에서 내려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-office01-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 142166832,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W01_팀장_C_위_2.png",
+        "internalId": "BIBER-NPC-OFFICE01-C-20261218",
+        "promptRef": "OFFICE_W01_C",
+        "fileHash": "08794b30"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office01-c.x4.jpg",
+          "filename": "bibersam_npc-office01-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office01-d",
+      "title": "직장인 비버 01 · 팀장 NPC · D 아래에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 01 팀장",
+      "tags": [
+        "직장인 · 01 팀장",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office01-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-office01-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 바로 아래에서 올려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-office01-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1459164954,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W01_팀장_D_아래_1.png",
+        "internalId": "BIBER-NPC-OFFICE01-D-20261218",
+        "promptRef": "OFFICE_W01_D",
+        "fileHash": "d6f91719"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office01-d.x4.jpg",
+          "filename": "bibersam_npc-office01-d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office01-e",
+      "title": "직장인 비버 01 · 팀장 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 01 팀장",
+      "tags": [
+        "직장인 · 01 팀장",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office01-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-office01-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향, 키·발 높이 맞춤, 그림자 없는 고른 조명. 손은 비운 버전.",
+      "promptKey": "npc-office01-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1396815937,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W01_팀장_E_A포즈정렬_1.png",
+        "internalId": "BIBER-NPC-OFFICE01-E-20261218",
+        "promptRef": "OFFICE_W01_E",
+        "fileHash": "d341b840"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office01-e.x4.jpg",
+          "filename": "bibersam_npc-office01-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office01-f",
+      "title": "직장인 비버 01 · 팀장 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 01 팀장",
+      "tags": [
+        "직장인 · 01 팀장",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office01-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-office01-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·사원증·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-office01-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1620766137,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W01_팀장_F_부품분리_3.png",
+        "internalId": "BIBER-NPC-OFFICE01-F-20261218",
+        "promptRef": "OFFICE_W01_F",
+        "fileHash": "e09aedb8"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office01-f.x4.jpg",
+          "filename": "bibersam_npc-office01-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office02-sheet",
+      "title": "직장인 비버 02 · 기획자 · 캐릭터 시트",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 02 기획자",
+      "tags": [
+        "직장인 · 02 기획자",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office02-sheet.x4.jpg",
+      "thumbnail": "assets/v3/npc-office02-sheet.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "V메인탑에서 일하는 직장인 비버 NPC. 선생 비버 비율, 얼굴 그대로. 옷: 머스타드 니트 조끼·하늘 셔츠. 4방향 + 오른쪽에 소품.",
+      "promptKey": "npc-office02-sheet",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 87441080,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인_W02_기획자_1.png",
+        "internalId": "BIBER-NPC-OFFICE02-SHEET-20261218",
+        "promptRef": "OFFICE_W02_GEN",
+        "fileHash": "05363eb8"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office02-sheet.x4.jpg",
+          "filename": "bibersam_npc-office02-sheet.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office02-a",
+      "title": "직장인 비버 02 · 기획자 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 02 기획자",
+      "tags": [
+        "직장인 · 02 기획자",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office02-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-office02-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손은 비운 버전.",
+      "promptKey": "npc-office02-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1045727842,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W02_기획자_A_정면옆뒤_1.png",
+        "internalId": "BIBER-NPC-OFFICE02-A-20261218",
+        "promptRef": "OFFICE_W02_A",
+        "fileHash": "3e548a62"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office02-a.x4.jpg",
+          "filename": "bibersam_npc-office02-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office02-b",
+      "title": "직장인 비버 02 · 기획자 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 02 기획자",
+      "tags": [
+        "직장인 · 02 기획자",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office02-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-office02-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손은 비운 버전.",
+      "promptKey": "npc-office02-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 542806884,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W02_기획자_B_반측면앞뒤_1.png",
+        "internalId": "BIBER-NPC-OFFICE02-B-20261218",
+        "promptRef": "OFFICE_W02_B",
+        "fileHash": "a05a9363"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office02-b.x4.jpg",
+          "filename": "bibersam_npc-office02-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office02-c",
+      "title": "직장인 비버 02 · 기획자 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 02 기획자",
+      "tags": [
+        "직장인 · 02 기획자",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office02-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-office02-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 바로 위에서 내려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-office02-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 2073018659,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W02_기획자_C_위_2.png",
+        "internalId": "BIBER-NPC-OFFICE02-C-20261218",
+        "promptRef": "OFFICE_W02_C",
+        "fileHash": "fb8fc122"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office02-c.x4.jpg",
+          "filename": "bibersam_npc-office02-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office02-d",
+      "title": "직장인 비버 02 · 기획자 NPC · D 아래에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 02 기획자",
+      "tags": [
+        "직장인 · 02 기획자",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office02-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-office02-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 바로 아래에서 올려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-office02-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 2105789168,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W02_기획자_D_아래_1.png",
+        "internalId": "BIBER-NPC-OFFICE02-D-20261218",
+        "promptRef": "OFFICE_W02_D",
+        "fileHash": "7d83caf0"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office02-d.x4.jpg",
+          "filename": "bibersam_npc-office02-d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office02-e",
+      "title": "직장인 비버 02 · 기획자 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 02 기획자",
+      "tags": [
+        "직장인 · 02 기획자",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office02-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-office02-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향, 키·발 높이 맞춤, 그림자 없는 고른 조명. 손은 비운 버전.",
+      "promptKey": "npc-office02-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 103075272,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W02_기획자_E_A포즈정렬_2.png",
+        "internalId": "BIBER-NPC-OFFICE02-E-20261218",
+        "promptRef": "OFFICE_W02_E",
+        "fileHash": "8624cdc7"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office02-e.x4.jpg",
+          "filename": "bibersam_npc-office02-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office02-f",
+      "title": "직장인 비버 02 · 기획자 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 02 기획자",
+      "tags": [
+        "직장인 · 02 기획자",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office02-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-office02-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·사원증·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-office02-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 758281753,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W02_기획자_F_부품분리_3.png",
+        "internalId": "BIBER-NPC-OFFICE02-F-20261218",
+        "promptRef": "OFFICE_W02_F",
+        "fileHash": "ad327618"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office02-f.x4.jpg",
+          "filename": "bibersam_npc-office02-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office03-sheet",
+      "title": "직장인 비버 03 · 개발자 · 캐릭터 시트",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 03 개발자",
+      "tags": [
+        "직장인 · 03 개발자",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office03-sheet.x4.jpg",
+      "thumbnail": "assets/v3/npc-office03-sheet.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "V메인탑에서 일하는 직장인 비버 NPC. 선생 비버 비율, 얼굴 그대로. 옷: 청록 반집업. 4방향 + 오른쪽에 소품.",
+      "promptKey": "npc-office03-sheet",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1908317530,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인_W03_개발자_2.png",
+        "internalId": "BIBER-NPC-OFFICE03-SHEET-20261218",
+        "promptRef": "OFFICE_W03_GEN",
+        "fileHash": "f1be9d59"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office03-sheet.x4.jpg",
+          "filename": "bibersam_npc-office03-sheet.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office03-a",
+      "title": "직장인 비버 03 · 개발자 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 03 개발자",
+      "tags": [
+        "직장인 · 03 개발자",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office03-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-office03-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손은 비운 버전.",
+      "promptKey": "npc-office03-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 361523494,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W03_개발자_A_정면옆뒤_1.png",
+        "internalId": "BIBER-NPC-OFFICE03-A-20261218",
+        "promptRef": "OFFICE_W03_A",
+        "fileHash": "958c6925"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office03-a.x4.jpg",
+          "filename": "bibersam_npc-office03-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office03-b",
+      "title": "직장인 비버 03 · 개발자 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 03 개발자",
+      "tags": [
+        "직장인 · 03 개발자",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office03-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-office03-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손은 비운 버전.",
+      "promptKey": "npc-office03-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 473150802,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W03_개발자_B_반측면앞뒤_1.png",
+        "internalId": "BIBER-NPC-OFFICE03-B-20261218",
+        "promptRef": "OFFICE_W03_B",
+        "fileHash": "1c33b552"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office03-b.x4.jpg",
+          "filename": "bibersam_npc-office03-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office03-c",
+      "title": "직장인 비버 03 · 개발자 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 03 개발자",
+      "tags": [
+        "직장인 · 03 개발자",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office03-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-office03-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 바로 위에서 내려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-office03-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1041450630,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W03_개발자_C_위_1.png",
+        "internalId": "BIBER-NPC-OFFICE03-C-20261218",
+        "promptRef": "OFFICE_W03_C",
+        "fileHash": "3e134686"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office03-c.x4.jpg",
+          "filename": "bibersam_npc-office03-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office03-d",
+      "title": "직장인 비버 03 · 개발자 NPC · D 아래에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 03 개발자",
+      "tags": [
+        "직장인 · 03 개발자",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office03-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-office03-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 바로 아래에서 올려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-office03-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1341276973,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W03_개발자_D_아래_1.png",
+        "internalId": "BIBER-NPC-OFFICE03-D-20261218",
+        "promptRef": "OFFICE_W03_D",
+        "fileHash": "cff2432c"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office03-d.x4.jpg",
+          "filename": "bibersam_npc-office03-d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office03-e",
+      "title": "직장인 비버 03 · 개발자 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 03 개발자",
+      "tags": [
+        "직장인 · 03 개발자",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office03-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-office03-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향, 키·발 높이 맞춤, 그림자 없는 고른 조명. 손은 비운 버전.",
+      "promptKey": "npc-office03-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 96003920,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W03_개발자_E_A포즈정렬_2.png",
+        "internalId": "BIBER-NPC-OFFICE03-E-20261218",
+        "promptRef": "OFFICE_W03_E",
+        "fileHash": "85b8e74f"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office03-e.x4.jpg",
+          "filename": "bibersam_npc-office03-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office03-f",
+      "title": "직장인 비버 03 · 개발자 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 03 개발자",
+      "tags": [
+        "직장인 · 03 개발자",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office03-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-office03-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·사원증·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-office03-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 52447205,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W03_개발자_F_부품분리_4.png",
+        "internalId": "BIBER-NPC-OFFICE03-F-20261218",
+        "promptRef": "OFFICE_W03_F",
+        "fileHash": "832047e4"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office03-f.x4.jpg",
+          "filename": "bibersam_npc-office03-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office04-sheet",
+      "title": "직장인 비버 04 · 디자이너 · 캐릭터 시트",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 04 디자이너",
+      "tags": [
+        "직장인 · 04 디자이너",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office04-sheet.x4.jpg",
+      "thumbnail": "assets/v3/npc-office04-sheet.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "V메인탑에서 일하는 직장인 비버 NPC. 선생 비버 비율, 얼굴 그대로. 옷: 라벤더 니트. 4방향 + 오른쪽에 소품.",
+      "promptKey": "npc-office04-sheet",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1951918324,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인_W04_디자이너_1.png",
+        "internalId": "BIBER-NPC-OFFICE04-SHEET-20261218",
+        "promptRef": "OFFICE_W04_GEN",
+        "fileHash": "7457e8f4"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office04-sheet.x4.jpg",
+          "filename": "bibersam_npc-office04-sheet.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office04-a",
+      "title": "직장인 비버 04 · 디자이너 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 04 디자이너",
+      "tags": [
+        "직장인 · 04 디자이너",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office04-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-office04-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손은 비운 버전.",
+      "promptKey": "npc-office04-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1423801504,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W04_디자이너_A_정면옆뒤_1.png",
+        "internalId": "BIBER-NPC-OFFICE04-A-20261218",
+        "promptRef": "OFFICE_W04_A",
+        "fileHash": "d4dd7c9f"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office04-a.x4.jpg",
+          "filename": "bibersam_npc-office04-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office04-b",
+      "title": "직장인 비버 04 · 디자이너 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 04 디자이너",
+      "tags": [
+        "직장인 · 04 디자이너",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office04-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-office04-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손은 비운 버전.",
+      "promptKey": "npc-office04-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 14047241,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W04_디자이너_B_반측면앞뒤_1.png",
+        "internalId": "BIBER-NPC-OFFICE04-B-20261218",
+        "promptRef": "OFFICE_W04_B",
+        "fileHash": "80d65808"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office04-b.x4.jpg",
+          "filename": "bibersam_npc-office04-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office04-c",
+      "title": "직장인 비버 04 · 디자이너 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 04 디자이너",
+      "tags": [
+        "직장인 · 04 디자이너",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office04-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-office04-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 바로 위에서 내려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-office04-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1409586277,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W04_디자이너_C_위_2.png",
+        "internalId": "BIBER-NPC-OFFICE04-C-20261218",
+        "promptRef": "OFFICE_W04_C",
+        "fileHash": "54049465"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office04-c.x4.jpg",
+          "filename": "bibersam_npc-office04-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office04-d",
+      "title": "직장인 비버 04 · 디자이너 NPC · D 아래에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 04 디자이너",
+      "tags": [
+        "직장인 · 04 디자이너",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office04-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-office04-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 바로 아래에서 올려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-office04-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1680924375,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W04_디자이너_D_아래_1.png",
+        "internalId": "BIBER-NPC-OFFICE04-D-20261218",
+        "promptRef": "OFFICE_W04_D",
+        "fileHash": "6430ded7"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office04-d.x4.jpg",
+          "filename": "bibersam_npc-office04-d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office04-e",
+      "title": "직장인 비버 04 · 디자이너 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 04 디자이너",
+      "tags": [
+        "직장인 · 04 디자이너",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office04-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-office04-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향, 키·발 높이 맞춤, 그림자 없는 고른 조명. 손은 비운 버전.",
+      "promptKey": "npc-office04-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 948512157,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W04_디자이너_E_A포즈정렬_1.png",
+        "internalId": "BIBER-NPC-OFFICE04-E-20261218",
+        "promptRef": "OFFICE_W04_E",
+        "fileHash": "b889259c"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office04-e.x4.jpg",
+          "filename": "bibersam_npc-office04-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office04-f",
+      "title": "직장인 비버 04 · 디자이너 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 04 디자이너",
+      "tags": [
+        "직장인 · 04 디자이너",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office04-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-office04-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·사원증·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-office04-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 808893762,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W04_디자이너_F_부품분리_3.png",
+        "internalId": "BIBER-NPC-OFFICE04-F-20261218",
+        "promptRef": "OFFICE_W04_F",
+        "fileHash": "b036bd41"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office04-f.x4.jpg",
+          "filename": "bibersam_npc-office04-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office05-sheet",
+      "title": "직장인 비버 05 · 마케터 · 캐릭터 시트",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 05 마케터",
+      "tags": [
+        "직장인 · 05 마케터",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office05-sheet.x4.jpg",
+      "thumbnail": "assets/v3/npc-office05-sheet.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "V메인탑에서 일하는 직장인 비버 NPC. 선생 비버 비율, 얼굴 그대로. 옷: 코랄 블레이저·줄무늬 티. 4방향 + 오른쪽에 소품.",
+      "promptKey": "npc-office05-sheet",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 727121638,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인_W05_마케터_1.png",
+        "internalId": "BIBER-NPC-OFFICE05-SHEET-20261218",
+        "promptRef": "OFFICE_W05_GEN",
+        "fileHash": "ab56fee5"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office05-sheet.x4.jpg",
+          "filename": "bibersam_npc-office05-sheet.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office05-a",
+      "title": "직장인 비버 05 · 마케터 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 05 마케터",
+      "tags": [
+        "직장인 · 05 마케터",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office05-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-office05-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손은 비운 버전.",
+      "promptKey": "npc-office05-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1123049161,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W05_마케터_A_정면옆뒤_1.png",
+        "internalId": "BIBER-NPC-OFFICE05-A-20261218",
+        "promptRef": "OFFICE_W05_A",
+        "fileHash": "42f05ec9"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office05-a.x4.jpg",
+          "filename": "bibersam_npc-office05-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office05-b",
+      "title": "직장인 비버 05 · 마케터 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 05 마케터",
+      "tags": [
+        "직장인 · 05 마케터",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office05-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-office05-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손은 비운 버전.",
+      "promptKey": "npc-office05-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1970843174,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W05_마케터_B_반측면앞뒤_1.png",
+        "internalId": "BIBER-NPC-OFFICE05-B-20261218",
+        "promptRef": "OFFICE_W05_B",
+        "fileHash": "7578ae26"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office05-b.x4.jpg",
+          "filename": "bibersam_npc-office05-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office05-c",
+      "title": "직장인 비버 05 · 마케터 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 05 마케터",
+      "tags": [
+        "직장인 · 05 마케터",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office05-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-office05-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 바로 위에서 내려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-office05-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1500841133,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W05_마케터_C_위_1.png",
+        "internalId": "BIBER-NPC-OFFICE05-C-20261218",
+        "promptRef": "OFFICE_W05_C",
+        "fileHash": "d97504ac"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office05-c.x4.jpg",
+          "filename": "bibersam_npc-office05-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office05-d",
+      "title": "직장인 비버 05 · 마케터 NPC · D 아래에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 05 마케터",
+      "tags": [
+        "직장인 · 05 마케터",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office05-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-office05-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 바로 아래에서 올려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-office05-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1576632269,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W05_마케터_D_아래_1.png",
+        "internalId": "BIBER-NPC-OFFICE05-D-20261218",
+        "promptRef": "OFFICE_W05_D",
+        "fileHash": "ddf97fcc"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office05-d.x4.jpg",
+          "filename": "bibersam_npc-office05-d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office05-e",
+      "title": "직장인 비버 05 · 마케터 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 05 마케터",
+      "tags": [
+        "직장인 · 05 마케터",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office05-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-office05-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향, 키·발 높이 맞춤, 그림자 없는 고른 조명. 손은 비운 버전.",
+      "promptKey": "npc-office05-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1153906433,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W05_마케터_E_A포즈정렬_2.png",
+        "internalId": "BIBER-NPC-OFFICE05-E-20261218",
+        "promptRef": "OFFICE_W05_E",
+        "fileHash": "44c73701"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office05-e.x4.jpg",
+          "filename": "bibersam_npc-office05-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office05-f",
+      "title": "직장인 비버 05 · 마케터 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 05 마케터",
+      "tags": [
+        "직장인 · 05 마케터",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office05-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-office05-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·사원증·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-office05-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1398186073,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W05_마케터_F_부품분리_4.png",
+        "internalId": "BIBER-NPC-OFFICE05-F-20261218",
+        "promptRef": "OFFICE_W05_F",
+        "fileHash": "5356a059"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office05-f.x4.jpg",
+          "filename": "bibersam_npc-office05-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office06-sheet",
+      "title": "직장인 비버 06 · 영업 · 캐릭터 시트",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 06 영업",
+      "tags": [
+        "직장인 · 06 영업",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office06-sheet.x4.jpg",
+      "thumbnail": "assets/v3/npc-office06-sheet.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "V메인탑에서 일하는 직장인 비버 NPC. 선생 비버 비율, 얼굴 그대로. 옷: 웜그레이 더블 재킷. 4방향 + 오른쪽에 소품.",
+      "promptKey": "npc-office06-sheet",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1566857041,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인_W06_영업_1.png",
+        "internalId": "BIBER-NPC-OFFICE06-SHEET-20261218",
+        "promptRef": "OFFICE_W06_GEN",
+        "fileHash": "dd645750"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office06-sheet.x4.jpg",
+          "filename": "bibersam_npc-office06-sheet.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office06-a",
+      "title": "직장인 비버 06 · 영업 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 06 영업",
+      "tags": [
+        "직장인 · 06 영업",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office06-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-office06-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손은 비운 버전.",
+      "promptKey": "npc-office06-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1116408262,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W06_영업_A_정면옆뒤_1.png",
+        "internalId": "BIBER-NPC-OFFICE06-A-20261218",
+        "promptRef": "OFFICE_W06_A",
+        "fileHash": "c28b09c5"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office06-a.x4.jpg",
+          "filename": "bibersam_npc-office06-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office06-b",
+      "title": "직장인 비버 06 · 영업 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 06 영업",
+      "tags": [
+        "직장인 · 06 영업",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office06-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-office06-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손은 비운 버전.",
+      "promptKey": "npc-office06-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1215673406,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W06_영업_B_반측면앞뒤_1.png",
+        "internalId": "BIBER-NPC-OFFICE06-B-20261218",
+        "promptRef": "OFFICE_W06_B",
+        "fileHash": "4875b43e"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office06-b.x4.jpg",
+          "filename": "bibersam_npc-office06-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office06-c",
+      "title": "직장인 비버 06 · 영업 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 06 영업",
+      "tags": [
+        "직장인 · 06 영업",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office06-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-office06-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 바로 위에서 내려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-office06-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1588079894,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W06_영업_C_위_2.png",
+        "internalId": "BIBER-NPC-OFFICE06-C-20261218",
+        "promptRef": "OFFICE_W06_C",
+        "fileHash": "5ea82d16"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office06-c.x4.jpg",
+          "filename": "bibersam_npc-office06-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office06-d",
+      "title": "직장인 비버 06 · 영업 NPC · D 아래에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 06 영업",
+      "tags": [
+        "직장인 · 06 영업",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office06-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-office06-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 바로 아래에서 올려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-office06-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1514905041,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W06_영업_D_아래_1.png",
+        "internalId": "BIBER-NPC-OFFICE06-D-20261218",
+        "promptRef": "OFFICE_W06_D",
+        "fileHash": "da4b9dd0"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office06-d.x4.jpg",
+          "filename": "bibersam_npc-office06-d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office06-e",
+      "title": "직장인 비버 06 · 영업 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 06 영업",
+      "tags": [
+        "직장인 · 06 영업",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office06-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-office06-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향, 키·발 높이 맞춤, 그림자 없는 고른 조명. 손은 비운 버전.",
+      "promptKey": "npc-office06-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 998364415,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W06_영업_E_A포즈정렬_3.png",
+        "internalId": "BIBER-NPC-OFFICE06-E-20261218",
+        "promptRef": "OFFICE_W06_E",
+        "fileHash": "bb81d4fe"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office06-e.x4.jpg",
+          "filename": "bibersam_npc-office06-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office06-f",
+      "title": "직장인 비버 06 · 영업 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 06 영업",
+      "tags": [
+        "직장인 · 06 영업",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office06-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-office06-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·사원증·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-office06-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 865568173,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W06_영업_F_부품분리_3.png",
+        "internalId": "BIBER-NPC-OFFICE06-F-20261218",
+        "promptRef": "OFFICE_W06_F",
+        "fileHash": "339785ad"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office06-f.x4.jpg",
+          "filename": "bibersam_npc-office06-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office07-sheet",
+      "title": "직장인 비버 07 · 인사·총무 · 캐릭터 시트",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 07 인사·총무",
+      "tags": [
+        "직장인 · 07 인사·총무",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office07-sheet.x4.jpg",
+      "thumbnail": "assets/v3/npc-office07-sheet.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "V메인탑에서 일하는 직장인 비버 NPC. 선생 비버 비율, 얼굴 그대로. 옷: 아이보리 트위드 재킷·라벤더 리본. 4방향 + 오른쪽에 소품.",
+      "promptKey": "npc-office07-sheet",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1983364407,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인_W07_인사총무_1.png",
+        "internalId": "BIBER-NPC-OFFICE07-SHEET-20261218",
+        "promptRef": "OFFICE_W07_GEN",
+        "fileHash": "f637bd36"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office07-sheet.x4.jpg",
+          "filename": "bibersam_npc-office07-sheet.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office07-a",
+      "title": "직장인 비버 07 · 인사·총무 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 07 인사·총무",
+      "tags": [
+        "직장인 · 07 인사·총무",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office07-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-office07-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손은 비운 버전.",
+      "promptKey": "npc-office07-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1609068377,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W07_인사총무_A_정면옆뒤_1.png",
+        "internalId": "BIBER-NPC-OFFICE07-A-20261218",
+        "promptRef": "OFFICE_W07_A",
+        "fileHash": "5fe86f59"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office07-a.x4.jpg",
+          "filename": "bibersam_npc-office07-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office07-b",
+      "title": "직장인 비버 07 · 인사·총무 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 07 인사·총무",
+      "tags": [
+        "직장인 · 07 인사·총무",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office07-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-office07-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손은 비운 버전.",
+      "promptKey": "npc-office07-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1090091431,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W07_인사총무_B_반측면앞뒤_1.png",
+        "internalId": "BIBER-NPC-OFFICE07-B-20261218",
+        "promptRef": "OFFICE_W07_B",
+        "fileHash": "40f979a7"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office07-b.x4.jpg",
+          "filename": "bibersam_npc-office07-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office07-c",
+      "title": "직장인 비버 07 · 인사·총무 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 07 인사·총무",
+      "tags": [
+        "직장인 · 07 인사·총무",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office07-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-office07-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 바로 위에서 내려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-office07-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 436357478,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W07_인사총무_C_위_2.png",
+        "internalId": "BIBER-NPC-OFFICE07-C-20261218",
+        "promptRef": "OFFICE_W07_C",
+        "fileHash": "9a024965"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office07-c.x4.jpg",
+          "filename": "bibersam_npc-office07-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office07-d",
+      "title": "직장인 비버 07 · 인사·총무 NPC · D 아래에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 07 인사·총무",
+      "tags": [
+        "직장인 · 07 인사·총무",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office07-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-office07-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 바로 아래에서 올려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-office07-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 38258228,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W07_인사총무_D_아래_1.png",
+        "internalId": "BIBER-NPC-OFFICE07-D-20261218",
+        "promptRef": "OFFICE_W07_D",
+        "fileHash": "8247c633"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office07-d.x4.jpg",
+          "filename": "bibersam_npc-office07-d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office07-e",
+      "title": "직장인 비버 07 · 인사·총무 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 07 인사·총무",
+      "tags": [
+        "직장인 · 07 인사·총무",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office07-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-office07-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향, 키·발 높이 맞춤, 그림자 없는 고른 조명. 손은 비운 버전.",
+      "promptKey": "npc-office07-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 587009898,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W07_인사총무_E_A포즈정렬_1.png",
+        "internalId": "BIBER-NPC-OFFICE07-E-20261218",
+        "promptRef": "OFFICE_W07_E",
+        "fileHash": "22fd0f6a"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office07-e.x4.jpg",
+          "filename": "bibersam_npc-office07-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office07-f",
+      "title": "직장인 비버 07 · 인사·총무 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 07 인사·총무",
+      "tags": [
+        "직장인 · 07 인사·총무",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office07-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-office07-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·사원증·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-office07-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 16413985,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W07_인사총무_F_부품분리_4.png",
+        "internalId": "BIBER-NPC-OFFICE07-F-20261218",
+        "promptRef": "OFFICE_W07_F",
+        "fileHash": "80fa7520"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office07-f.x4.jpg",
+          "filename": "bibersam_npc-office07-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office08-sheet",
+      "title": "직장인 비버 08 · 안내데스크 · 캐릭터 시트",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 08 안내데스크",
+      "tags": [
+        "직장인 · 08 안내데스크",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office08-sheet.x4.jpg",
+      "thumbnail": "assets/v3/npc-office08-sheet.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "V메인탑에서 일하는 직장인 비버 NPC. 선생 비버 비율, 얼굴 그대로. 옷: 하늘색 유니폼·네이비 스카프. 4방향 + 오른쪽에 소품.",
+      "promptKey": "npc-office08-sheet",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 728105679,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인_W08_안내데스크_1.png",
+        "internalId": "BIBER-NPC-OFFICE08-SHEET-20261218",
+        "promptRef": "OFFICE_W08_GEN",
+        "fileHash": "ab6602ce"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office08-sheet.x4.jpg",
+          "filename": "bibersam_npc-office08-sheet.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office08-a",
+      "title": "직장인 비버 08 · 안내데스크 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 08 안내데스크",
+      "tags": [
+        "직장인 · 08 안내데스크",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office08-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-office08-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손은 비운 버전.",
+      "promptKey": "npc-office08-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 753066362,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W08_안내데스크_A_정면옆뒤_1.png",
+        "internalId": "BIBER-NPC-OFFICE08-A-20261218",
+        "promptRef": "OFFICE_W08_A",
+        "fileHash": "2ce2e17a"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office08-a.x4.jpg",
+          "filename": "bibersam_npc-office08-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office08-b",
+      "title": "직장인 비버 08 · 안내데스크 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 08 안내데스크",
+      "tags": [
+        "직장인 · 08 안내데스크",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office08-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-office08-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손은 비운 버전.",
+      "promptKey": "npc-office08-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 278866953,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W08_안내데스크_B_반측면앞뒤_1.png",
+        "internalId": "BIBER-NPC-OFFICE08-B-20261218",
+        "promptRef": "OFFICE_W08_B",
+        "fileHash": "109f2c09"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office08-b.x4.jpg",
+          "filename": "bibersam_npc-office08-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office08-c",
+      "title": "직장인 비버 08 · 안내데스크 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 08 안내데스크",
+      "tags": [
+        "직장인 · 08 안내데스크",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office08-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-office08-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 바로 위에서 내려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-office08-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 57880398,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W08_안내데스크_C_위_2.png",
+        "internalId": "BIBER-NPC-OFFICE08-C-20261218",
+        "promptRef": "OFFICE_W08_C",
+        "fileHash": "03732f4e"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office08-c.x4.jpg",
+          "filename": "bibersam_npc-office08-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office08-d",
+      "title": "직장인 비버 08 · 안내데스크 NPC · D 아래에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 08 안내데스크",
+      "tags": [
+        "직장인 · 08 안내데스크",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office08-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-office08-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 바로 아래에서 올려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-office08-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1400645532,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W08_안내데스크_D_아래_1.png",
+        "internalId": "BIBER-NPC-OFFICE08-D-20261218",
+        "promptRef": "OFFICE_W08_D",
+        "fileHash": "d37c279b"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office08-d.x4.jpg",
+          "filename": "bibersam_npc-office08-d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office08-e",
+      "title": "직장인 비버 08 · 안내데스크 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 08 안내데스크",
+      "tags": [
+        "직장인 · 08 안내데스크",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office08-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-office08-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향, 키·발 높이 맞춤, 그림자 없는 고른 조명. 손은 비운 버전.",
+      "promptKey": "npc-office08-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1582368999,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W08_안내데스크_E_A포즈정렬_1.png",
+        "internalId": "BIBER-NPC-OFFICE08-E-20261218",
+        "promptRef": "OFFICE_W08_E",
+        "fileHash": "5e5108e7"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office08-e.x4.jpg",
+          "filename": "bibersam_npc-office08-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office08-f",
+      "title": "직장인 비버 08 · 안내데스크 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 08 안내데스크",
+      "tags": [
+        "직장인 · 08 안내데스크",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office08-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-office08-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·사원증·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-office08-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1135268130,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W08_안내데스크_F_부품분리_5.png",
+        "internalId": "BIBER-NPC-OFFICE08-F-20261218",
+        "promptRef": "OFFICE_W08_F",
+        "fileHash": "c3aad121"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office08-f.x4.jpg",
+          "filename": "bibersam_npc-office08-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office09-sheet",
+      "title": "직장인 비버 09 · 사내 카페 바리스타 · 캐릭터 시트",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 09 사내 카페 바리스타",
+      "tags": [
+        "직장인 · 09 사내 카페 바리스타",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office09-sheet.x4.jpg",
+      "thumbnail": "assets/v3/npc-office09-sheet.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "V메인탑에서 일하는 직장인 비버 NPC. 선생 비버 비율, 얼굴 그대로. 옷: 카멜 앞치마. 4방향 + 오른쪽에 소품.",
+      "promptKey": "npc-office09-sheet",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1322603298,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인_W09_사내카페바리스타_1.png",
+        "internalId": "BIBER-NPC-OFFICE09-SHEET-20261218",
+        "promptRef": "OFFICE_W09_GEN",
+        "fileHash": "ced55321"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office09-sheet.x4.jpg",
+          "filename": "bibersam_npc-office09-sheet.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office09-a",
+      "title": "직장인 비버 09 · 사내 카페 바리스타 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 09 사내 카페 바리스타",
+      "tags": [
+        "직장인 · 09 사내 카페 바리스타",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office09-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-office09-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손은 비운 버전.",
+      "promptKey": "npc-office09-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 2031144675,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W09_사내카페바리스타_A_정면옆뒤_1.png",
+        "internalId": "BIBER-NPC-OFFICE09-A-20261218",
+        "promptRef": "OFFICE_W09_A",
+        "fileHash": "7910cee3"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office09-a.x4.jpg",
+          "filename": "bibersam_npc-office09-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office09-b",
+      "title": "직장인 비버 09 · 사내 카페 바리스타 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 09 사내 카페 바리스타",
+      "tags": [
+        "직장인 · 09 사내 카페 바리스타",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office09-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-office09-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손은 비운 버전.",
+      "promptKey": "npc-office09-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1446396560,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W09_사내카페바리스타_B_반측면앞뒤_1.png",
+        "internalId": "BIBER-NPC-OFFICE09-B-20261218",
+        "promptRef": "OFFICE_W09_B",
+        "fileHash": "d636428f"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office09-b.x4.jpg",
+          "filename": "bibersam_npc-office09-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office09-c",
+      "title": "직장인 비버 09 · 사내 카페 바리스타 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 09 사내 카페 바리스타",
+      "tags": [
+        "직장인 · 09 사내 카페 바리스타",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office09-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-office09-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 바로 위에서 내려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-office09-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1370122185,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W09_사내카페바리스타_C_위_2.png",
+        "internalId": "BIBER-NPC-OFFICE09-C-20261218",
+        "promptRef": "OFFICE_W09_C",
+        "fileHash": "d1aa67c8"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office09-c.x4.jpg",
+          "filename": "bibersam_npc-office09-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office09-d",
+      "title": "직장인 비버 09 · 사내 카페 바리스타 NPC · D 아래에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 09 사내 카페 바리스타",
+      "tags": [
+        "직장인 · 09 사내 카페 바리스타",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office09-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-office09-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 바로 아래에서 올려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-office09-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 277981123,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W09_사내카페바리스타_D_아래_2.png",
+        "internalId": "BIBER-NPC-OFFICE09-D-20261218",
+        "promptRef": "OFFICE_W09_D",
+        "fileHash": "1091a7c3"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office09-d.x4.jpg",
+          "filename": "bibersam_npc-office09-d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office09-e",
+      "title": "직장인 비버 09 · 사내 카페 바리스타 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 09 사내 카페 바리스타",
+      "tags": [
+        "직장인 · 09 사내 카페 바리스타",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office09-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-office09-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향, 키·발 높이 맞춤, 그림자 없는 고른 조명. 손은 비운 버전.",
+      "promptKey": "npc-office09-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1940616074,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W09_사내카페바리스타_E_A포즈정렬_1.png",
+        "internalId": "BIBER-NPC-OFFICE09-E-20261218",
+        "promptRef": "OFFICE_W09_E",
+        "fileHash": "f3ab7389"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office09-e.x4.jpg",
+          "filename": "bibersam_npc-office09-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office09-f",
+      "title": "직장인 비버 09 · 사내 카페 바리스타 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 09 사내 카페 바리스타",
+      "tags": [
+        "직장인 · 09 사내 카페 바리스타",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office09-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-office09-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·사원증·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-office09-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1379431336,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W09_사내카페바리스타_F_부품분리_1.png",
+        "internalId": "BIBER-NPC-OFFICE09-F-20261218",
+        "promptRef": "OFFICE_W09_F",
+        "fileHash": "d23873a7"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office09-f.x4.jpg",
+          "filename": "bibersam_npc-office09-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office10-sheet",
+      "title": "직장인 비버 10 · 시설·IT 지원 · 캐릭터 시트",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 10 시설·IT 지원",
+      "tags": [
+        "직장인 · 10 시설·IT 지원",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office10-sheet.x4.jpg",
+      "thumbnail": "assets/v3/npc-office10-sheet.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "V메인탑에서 일하는 직장인 비버 NPC. 선생 비버 비율, 얼굴 그대로. 옷: 네이비·하늘 작업 점퍼. 4방향 + 오른쪽에 소품.",
+      "promptKey": "npc-office10-sheet",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 519265821,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인_W10_시설IT지원_1.png",
+        "internalId": "BIBER-NPC-OFFICE10-SHEET-20261218",
+        "promptRef": "OFFICE_W10_GEN",
+        "fileHash": "1ef35e1d"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office10-sheet.x4.jpg",
+          "filename": "bibersam_npc-office10-sheet.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office10-a",
+      "title": "직장인 비버 10 · 시설·IT 지원 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 10 시설·IT 지원",
+      "tags": [
+        "직장인 · 10 시설·IT 지원",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office10-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-office10-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손은 비운 버전.",
+      "promptKey": "npc-office10-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 2025662438,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W10_시설IT지원_A_정면옆뒤_1.png",
+        "internalId": "BIBER-NPC-OFFICE10-A-20261218",
+        "promptRef": "OFFICE_W10_A",
+        "fileHash": "f8bd27e5"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office10-a.x4.jpg",
+          "filename": "bibersam_npc-office10-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office10-b",
+      "title": "직장인 비버 10 · 시설·IT 지원 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 10 시설·IT 지원",
+      "tags": [
+        "직장인 · 10 시설·IT 지원",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office10-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-office10-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손은 비운 버전.",
+      "promptKey": "npc-office10-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1810398522,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W10_시설IT지원_B_반측면앞뒤_1.png",
+        "internalId": "BIBER-NPC-OFFICE10-B-20261218",
+        "promptRef": "OFFICE_W10_B",
+        "fileHash": "ebe87d39"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office10-b.x4.jpg",
+          "filename": "bibersam_npc-office10-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office10-c",
+      "title": "직장인 비버 10 · 시설·IT 지원 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 10 시설·IT 지원",
+      "tags": [
+        "직장인 · 10 시설·IT 지원",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office10-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-office10-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 바로 위에서 내려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-office10-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1170039581,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W10_시설IT지원_C_위_3.png",
+        "internalId": "BIBER-NPC-OFFICE10-C-20261218",
+        "promptRef": "OFFICE_W10_C",
+        "fileHash": "c5bd631c"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office10-c.x4.jpg",
+          "filename": "bibersam_npc-office10-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office10-d",
+      "title": "직장인 비버 10 · 시설·IT 지원 NPC · D 아래에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 10 시설·IT 지원",
+      "tags": [
+        "직장인 · 10 시설·IT 지원",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office10-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-office10-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 바로 아래에서 올려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-office10-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1947734267,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W10_시설IT지원_D_아래_2.png",
+        "internalId": "BIBER-NPC-OFFICE10-D-20261218",
+        "promptRef": "OFFICE_W10_D",
+        "fileHash": "f41810fa"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office10-d.x4.jpg",
+          "filename": "bibersam_npc-office10-d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office10-e",
+      "title": "직장인 비버 10 · 시설·IT 지원 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 10 시설·IT 지원",
+      "tags": [
+        "직장인 · 10 시설·IT 지원",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office10-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-office10-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향, 키·발 높이 맞춤, 그림자 없는 고른 조명. 손은 비운 버전.",
+      "promptKey": "npc-office10-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 744243514,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W10_시설IT지원_E_A포즈정렬_1.png",
+        "internalId": "BIBER-NPC-OFFICE10-E-20261218",
+        "promptRef": "OFFICE_W10_E",
+        "fileHash": "2c5c413a"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office10-e.x4.jpg",
+          "filename": "bibersam_npc-office10-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office10-f",
+      "title": "직장인 비버 10 · 시설·IT 지원 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 10 시설·IT 지원",
+      "tags": [
+        "직장인 · 10 시설·IT 지원",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office10-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-office10-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·사원증·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-office10-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1375501410,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W10_시설IT지원_F_부품분리_3.png",
+        "internalId": "BIBER-NPC-OFFICE10-F-20261218",
+        "promptRef": "OFFICE_W10_F",
+        "fileHash": "d1fc7c61"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office10-f.x4.jpg",
+          "filename": "bibersam_npc-office10-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office11-sheet",
+      "title": "직장인 비버 11 · 신입 인턴 · 캐릭터 시트",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 11 신입 인턴",
+      "tags": [
+        "직장인 · 11 신입 인턴",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office11-sheet.x4.jpg",
+      "thumbnail": "assets/v3/npc-office11-sheet.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "V메인탑에서 일하는 직장인 비버 NPC. 선생 비버 비율, 얼굴 그대로. 옷: 줄무늬 셔츠·코랄 크로스백. 4방향 + 오른쪽에 소품.",
+      "promptKey": "npc-office11-sheet",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 174606794,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인_W11_신입인턴_1.png",
+        "internalId": "BIBER-NPC-OFFICE11-SHEET-20261218",
+        "promptRef": "OFFICE_W11_GEN",
+        "fileHash": "8a6849c9"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office11-sheet.x4.jpg",
+          "filename": "bibersam_npc-office11-sheet.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office11-a",
+      "title": "직장인 비버 11 · 신입 인턴 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 11 신입 인턴",
+      "tags": [
+        "직장인 · 11 신입 인턴",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office11-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-office11-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손은 비운 버전.",
+      "promptKey": "npc-office11-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1171587364,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W11_신입인턴_A_정면옆뒤_1.png",
+        "internalId": "BIBER-NPC-OFFICE11-A-20261218",
+        "promptRef": "OFFICE_W11_A",
+        "fileHash": "c5d50123"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office11-a.x4.jpg",
+          "filename": "bibersam_npc-office11-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office11-b",
+      "title": "직장인 비버 11 · 신입 인턴 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 11 신입 인턴",
+      "tags": [
+        "직장인 · 11 신입 인턴",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office11-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-office11-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손은 비운 버전.",
+      "promptKey": "npc-office11-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1110604668,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W11_신입인턴_B_반측면앞뒤_1.png",
+        "internalId": "BIBER-NPC-OFFICE11-B-20261218",
+        "promptRef": "OFFICE_W11_B",
+        "fileHash": "42327b7c"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office11-b.x4.jpg",
+          "filename": "bibersam_npc-office11-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office11-c",
+      "title": "직장인 비버 11 · 신입 인턴 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 11 신입 인턴",
+      "tags": [
+        "직장인 · 11 신입 인턴",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office11-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-office11-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 바로 위에서 내려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-office11-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 780223541,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W11_신입인턴_C_위_2.png",
+        "internalId": "BIBER-NPC-OFFICE11-C-20261218",
+        "promptRef": "OFFICE_W11_C",
+        "fileHash": "2e814435"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office11-c.x4.jpg",
+          "filename": "bibersam_npc-office11-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office11-d",
+      "title": "직장인 비버 11 · 신입 인턴 NPC · D 아래에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 11 신입 인턴",
+      "tags": [
+        "직장인 · 11 신입 인턴",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office11-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-office11-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 바로 아래에서 올려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-office11-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1504876272,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W11_신입인턴_D_아래_2.png",
+        "internalId": "BIBER-NPC-OFFICE11-D-20261218",
+        "promptRef": "OFFICE_W11_D",
+        "fileHash": "59b296f0"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office11-d.x4.jpg",
+          "filename": "bibersam_npc-office11-d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office11-e",
+      "title": "직장인 비버 11 · 신입 인턴 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 11 신입 인턴",
+      "tags": [
+        "직장인 · 11 신입 인턴",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office11-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-office11-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향, 키·발 높이 맞춤, 그림자 없는 고른 조명. 손은 비운 버전.",
+      "promptKey": "npc-office11-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 290999453,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W11_신입인턴_E_A포즈정렬_1.png",
+        "internalId": "BIBER-NPC-OFFICE11-E-20261218",
+        "promptRef": "OFFICE_W11_E",
+        "fileHash": "91584c9c"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office11-e.x4.jpg",
+          "filename": "bibersam_npc-office11-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office11-f",
+      "title": "직장인 비버 11 · 신입 인턴 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 11 신입 인턴",
+      "tags": [
+        "직장인 · 11 신입 인턴",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office11-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-office11-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·사원증·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-office11-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 265526241,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W11_신입인턴_F_부품분리_4.png",
+        "internalId": "BIBER-NPC-OFFICE11-F-20261218",
+        "promptRef": "OFFICE_W11_F",
+        "fileHash": "8fd39be0"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office11-f.x4.jpg",
+          "filename": "bibersam_npc-office11-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office12-sheet",
+      "title": "직장인 비버 12 · 연구원 · 캐릭터 시트",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 12 연구원",
+      "tags": [
+        "직장인 · 12 연구원",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office12-sheet.x4.jpg",
+      "thumbnail": "assets/v3/npc-office12-sheet.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "V메인탑에서 일하는 직장인 비버 NPC. 선생 비버 비율, 얼굴 그대로. 옷: 세이지 멜빵바지·머스타드 니트. 4방향 + 오른쪽에 소품.",
+      "promptKey": "npc-office12-sheet",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 74777542,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인_W12_연구원_1.png",
+        "internalId": "BIBER-NPC-OFFICE12-SHEET-20261218",
+        "promptRef": "OFFICE_W12_GEN",
+        "fileHash": "847503c5"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office12-sheet.x4.jpg",
+          "filename": "bibersam_npc-office12-sheet.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office12-a",
+      "title": "직장인 비버 12 · 연구원 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 12 연구원",
+      "tags": [
+        "직장인 · 12 연구원",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office12-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-office12-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손은 비운 버전.",
+      "promptKey": "npc-office12-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 933605111,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W12_연구원_A_정면옆뒤_1.png",
+        "internalId": "BIBER-NPC-OFFICE12-A-20261218",
+        "promptRef": "OFFICE_W12_A",
+        "fileHash": "b7a5aef6"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office12-a.x4.jpg",
+          "filename": "bibersam_npc-office12-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office12-b",
+      "title": "직장인 비버 12 · 연구원 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 12 연구원",
+      "tags": [
+        "직장인 · 12 연구원",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office12-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-office12-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손은 비운 버전.",
+      "promptKey": "npc-office12-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 2123759846,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W12_연구원_B_반측면앞뒤_1.png",
+        "internalId": "BIBER-NPC-OFFICE12-B-20261218",
+        "promptRef": "OFFICE_W12_B",
+        "fileHash": "fe9600e5"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office12-b.x4.jpg",
+          "filename": "bibersam_npc-office12-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office12-c",
+      "title": "직장인 비버 12 · 연구원 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 12 연구원",
+      "tags": [
+        "직장인 · 12 연구원",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office12-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-office12-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 바로 위에서 내려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-office12-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1382911151,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W12_연구원_C_위_2.png",
+        "internalId": "BIBER-NPC-OFFICE12-C-20261218",
+        "promptRef": "OFFICE_W12_C",
+        "fileHash": "526d8caf"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office12-c.x4.jpg",
+          "filename": "bibersam_npc-office12-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office12-d",
+      "title": "직장인 비버 12 · 연구원 NPC · D 아래에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 12 연구원",
+      "tags": [
+        "직장인 · 12 연구원",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office12-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-office12-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 바로 아래에서 올려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-office12-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1504247766,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W12_연구원_D_아래_2.png",
+        "internalId": "BIBER-NPC-OFFICE12-D-20261218",
+        "promptRef": "OFFICE_W12_D",
+        "fileHash": "d9a8ffd5"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office12-d.x4.jpg",
+          "filename": "bibersam_npc-office12-d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office12-e",
+      "title": "직장인 비버 12 · 연구원 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 12 연구원",
+      "tags": [
+        "직장인 · 12 연구원",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office12-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-office12-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향, 키·발 높이 맞춤, 그림자 없는 고른 조명. 손은 비운 버전.",
+      "promptKey": "npc-office12-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 565857684,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W12_연구원_E_A포즈정렬_4.png",
+        "internalId": "BIBER-NPC-OFFICE12-E-20261218",
+        "promptRef": "OFFICE_W12_E",
+        "fileHash": "21ba4d94"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office12-e.x4.jpg",
+          "filename": "bibersam_npc-office12-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-office12-f",
+      "title": "직장인 비버 12 · 연구원 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "직장인 · 12 연구원",
+      "tags": [
+        "직장인 · 12 연구원",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-office12-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-office12-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·사원증·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-office12-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1598280498,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-18",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "직장인NPC_W12_연구원_F_부품분리_3.png",
+        "internalId": "BIBER-NPC-OFFICE12-F-20261218",
+        "promptRef": "OFFICE_W12_F",
+        "fileHash": "df43d331"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-office12-f.x4.jpg",
+          "filename": "bibersam_npc-office12-f.jpg"
         }
       ]
     },
