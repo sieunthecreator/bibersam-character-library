@@ -2785,16 +2785,16 @@ window.TIO_CATALOG = {
       "tags": [
         "구역 체험복 · B 놀이동산",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-z1-c.x4.jpg",
       "thumbnail": "assets/v3/npc-z1-c.preview.webp",
       "type": "image",
-      "width": 4096,
-      "height": 2304,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 4096,
-        "height": 2304,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -2803,20 +2803,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 111984519,
+        "workingSeed": 498212465,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-17",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "NPC구역_Z1_코랄_놀이동산나들이룩_C_위_2.png",
-        "internalId": "BIBER-NPC-Z1-C-20261217",
+        "jobId": "NPC구역_Z1_코랄_놀이동산나들이룩_C_위_4K_1.png",
+        "internalId": "BIBER-NPC-Z1-C-20261220",
         "promptRef": "NPCZ_Z1_C",
-        "fileHash": "86acbf86"
+        "fileHash": "9db21e70"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (4096px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-z1-c.x4.jpg",
           "filename": "bibersam_npc-z1-c.jpg"
         }
@@ -2923,16 +2923,16 @@ window.TIO_CATALOG = {
       "tags": [
         "구역 체험복 · G 스타디움",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-z2-b.x4.jpg",
       "thumbnail": "assets/v3/npc-z2-b.preview.webp",
       "type": "image",
-      "width": 4096,
-      "height": 2304,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 4096,
-        "height": 2304,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -2941,20 +2941,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 203362382,
+        "workingSeed": 1317046193,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-17",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "NPC구역_Z2_코랄_스타디움응원룩_B_반측면앞뒤_1.png",
-        "internalId": "BIBER-NPC-Z2-B-20261217",
+        "jobId": "NPC구역_Z2_코랄_스타디움응원룩_B_반측면앞뒤_4K_2.png",
+        "internalId": "BIBER-NPC-Z2-B-20261220",
         "promptRef": "NPCZ_Z2_B",
-        "fileHash": "0c1f104e"
+        "fileHash": "ce8087b0"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (4096px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-z2-b.x4.jpg",
           "filename": "bibersam_npc-z2-b.jpg"
         }
@@ -2969,16 +2969,16 @@ window.TIO_CATALOG = {
       "tags": [
         "구역 체험복 · G 스타디움",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-z2-c.x4.jpg",
       "thumbnail": "assets/v3/npc-z2-c.preview.webp",
       "type": "image",
-      "width": 4096,
-      "height": 2304,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 4096,
-        "height": 2304,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -2987,20 +2987,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 240133473,
+        "workingSeed": 1432351734,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-17",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "NPC구역_Z2_코랄_스타디움응원룩_C_위_1.png",
-        "internalId": "BIBER-NPC-Z2-C-20261217",
+        "jobId": "NPC구역_Z2_코랄_스타디움응원룩_C_위_4K_1.png",
+        "internalId": "BIBER-NPC-Z2-C-20261220",
         "promptRef": "NPCZ_Z2_C",
-        "fileHash": "0e502561"
+        "fileHash": "555ff3f6"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (4096px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-z2-c.x4.jpg",
           "filename": "bibersam_npc-z2-c.jpg"
         }
@@ -3337,16 +3337,16 @@ window.TIO_CATALOG = {
       "tags": [
         "구역 체험복 · K 해변 갤러리",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-z4-c.x4.jpg",
       "thumbnail": "assets/v3/npc-z4-c.preview.webp",
       "type": "image",
-      "width": 4096,
-      "height": 2304,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 4096,
-        "height": 2304,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -3355,20 +3355,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 1476003730,
+        "workingSeed": 486169570,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-17",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "NPC구역_Z4_청록_해변여름휴가룩_C_위_2.png",
-        "internalId": "BIBER-NPC-Z4-C-20261217",
+        "jobId": "NPC구역_Z4_청록_해변여름휴가룩_C_위_4K_1.png",
+        "internalId": "BIBER-NPC-Z4-C-20261220",
         "promptRef": "NPCZ_Z4_C",
-        "fileHash": "57fa0792"
+        "fileHash": "1cfa5be2"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (4096px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-z4-c.x4.jpg",
           "filename": "bibersam_npc-z4-c.jpg"
         }
@@ -3521,16 +3521,16 @@ window.TIO_CATALOG = {
       "tags": [
         "구역 체험복 · I 사이언스 돔",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-z5-c.x4.jpg",
       "thumbnail": "assets/v3/npc-z5-c.preview.webp",
       "type": "image",
-      "width": 4096,
-      "height": 2304,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 4096,
-        "height": 2304,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -3539,20 +3539,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 977288111,
+        "workingSeed": 616426075,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-17",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "NPC구역_Z5_머스타드_과학관꼬마연구원룩_C_위_1.png",
-        "internalId": "BIBER-NPC-Z5-C-20261217",
+        "jobId": "NPC구역_Z5_머스타드_과학관꼬마연구원룩_C_위_4K_1.png",
+        "internalId": "BIBER-NPC-Z5-C-20261220",
         "promptRef": "NPCZ_Z5_C",
-        "fileHash": "ba403bae"
+        "fileHash": "a4bdea5a"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (4096px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-z5-c.x4.jpg",
           "filename": "bibersam_npc-z5-c.jpg"
         }
@@ -3567,16 +3567,16 @@ window.TIO_CATALOG = {
       "tags": [
         "구역 체험복 · I 사이언스 돔",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-z5-d.x4.jpg",
       "thumbnail": "assets/v3/npc-z5-d.preview.webp",
       "type": "image",
-      "width": 4096,
-      "height": 2304,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 4096,
-        "height": 2304,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -3585,20 +3585,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 1957844946,
+        "workingSeed": 964121199,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-17",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "NPC구역_Z5_머스타드_과학관꼬마연구원룩_D_아래_1.png",
-        "internalId": "BIBER-NPC-Z5-D-20261217",
+        "jobId": "NPC구역_Z5_머스타드_과학관꼬마연구원룩_D_아래_4K_1.png",
+        "internalId": "BIBER-NPC-Z5-D-20261220",
         "promptRef": "NPCZ_Z5_D",
-        "fileHash": "f4b257d1"
+        "fileHash": "b977526e"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (4096px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-z5-d.x4.jpg",
           "filename": "bibersam_npc-z5-d.jpg"
         }
@@ -3659,16 +3659,16 @@ window.TIO_CATALOG = {
       "tags": [
         "구역 체험복 · E 샘보드 광장",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-z6-b.x4.jpg",
       "thumbnail": "assets/v3/npc-z6-b.preview.webp",
       "type": "image",
-      "width": 4096,
-      "height": 2304,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 4096,
-        "height": 2304,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -3677,20 +3677,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 1565180229,
+        "workingSeed": 1260132706,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-17",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "NPC구역_Z6_머스타드_광장플래시몹댄스룩_B_반측면앞뒤_1.png",
-        "internalId": "BIBER-NPC-Z6-B-20261217",
+        "jobId": "NPC구역_Z6_머스타드_광장플래시몹댄스룩_B_반측면앞뒤_4K_1.png",
+        "internalId": "BIBER-NPC-Z6-B-20261220",
         "promptRef": "NPCZ_Z6_B",
-        "fileHash": "5d4ac145"
+        "fileHash": "cb1c1961"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (4096px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-z6-b.x4.jpg",
           "filename": "bibersam_npc-z6-b.jpg"
         }
@@ -3705,16 +3705,16 @@ window.TIO_CATALOG = {
       "tags": [
         "구역 체험복 · E 샘보드 광장",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-z6-c.x4.jpg",
       "thumbnail": "assets/v3/npc-z6-c.preview.webp",
       "type": "image",
-      "width": 4096,
-      "height": 2304,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 4096,
-        "height": 2304,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -3723,20 +3723,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 698434765,
+        "workingSeed": 69287172,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-17",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "NPC구역_Z6_머스타드_광장플래시몹댄스룩_C_위_1.png",
-        "internalId": "BIBER-NPC-Z6-C-20261217",
+        "jobId": "NPC구역_Z6_머스타드_광장플래시몹댄스룩_C_위_4K_1.png",
+        "internalId": "BIBER-NPC-Z6-C-20261220",
         "promptRef": "NPCZ_Z6_C",
-        "fileHash": "29a144cd"
+        "fileHash": "84213d03"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (4096px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-z6-c.x4.jpg",
           "filename": "bibersam_npc-z6-c.jpg"
         }
@@ -3889,16 +3889,16 @@ window.TIO_CATALOG = {
       "tags": [
         "구역 체험복 · C 하늘 등대",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-z7-c.x4.jpg",
       "thumbnail": "assets/v3/npc-z7-c.preview.webp",
       "type": "image",
-      "width": 4096,
-      "height": 2304,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 4096,
-        "height": 2304,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -3907,20 +3907,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 761872756,
+        "workingSeed": 413290402,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-17",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "NPC구역_Z7_하늘헤드폰_등대수업탐험룩_C_위_1.png",
-        "internalId": "BIBER-NPC-Z7-C-20261217",
+        "jobId": "NPC구역_Z7_하늘헤드폰_등대수업탐험룩_C_위_4K_1.png",
+        "internalId": "BIBER-NPC-Z7-C-20261220",
         "promptRef": "NPCZ_Z7_C",
-        "fileHash": "2d694174"
+        "fileHash": "98a24fa1"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (4096px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-z7-c.x4.jpg",
           "filename": "bibersam_npc-z7-c.jpg"
         }
@@ -3935,16 +3935,16 @@ window.TIO_CATALOG = {
       "tags": [
         "구역 체험복 · C 하늘 등대",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-z7-d.x4.jpg",
       "thumbnail": "assets/v3/npc-z7-d.preview.webp",
       "type": "image",
-      "width": 4096,
-      "height": 2304,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 4096,
-        "height": 2304,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -3953,20 +3953,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 467213877,
+        "workingSeed": 1516982605,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-17",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "NPC구역_Z7_하늘헤드폰_등대수업탐험룩_D_아래_1.png",
-        "internalId": "BIBER-NPC-Z7-D-20261217",
+        "jobId": "NPC구역_Z7_하늘헤드폰_등대수업탐험룩_D_아래_4K_1.png",
+        "internalId": "BIBER-NPC-Z7-D-20261220",
         "promptRef": "NPCZ_Z7_D",
-        "fileHash": "1bd91e35"
+        "fileHash": "da6b514c"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (4096px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-z7-d.x4.jpg",
           "filename": "bibersam_npc-z7-d.jpg"
         }
@@ -4073,16 +4073,16 @@ window.TIO_CATALOG = {
       "tags": [
         "구역 체험복 · J 타임트래블 게이트",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-z8-c.x4.jpg",
       "thumbnail": "assets/v3/npc-z8-c.preview.webp",
       "type": "image",
-      "width": 4096,
-      "height": 2304,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 4096,
-        "height": 2304,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -4091,20 +4091,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 927452997,
+        "workingSeed": 1157439543,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-17",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "NPC구역_Z8_하늘헤드폰_역사답사탐방룩_C_위_2.png",
-        "internalId": "BIBER-NPC-Z8-C-20261217",
+        "jobId": "NPC구역_Z8_하늘헤드폰_역사답사탐방룩_C_위_4K_1.png",
+        "internalId": "BIBER-NPC-Z8-C-20261220",
         "promptRef": "NPCZ_Z8_C",
-        "fileHash": "b747cf44"
+        "fileHash": "44fd2037"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (4096px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-z8-c.x4.jpg",
           "filename": "bibersam_npc-z8-c.jpg"
         }
@@ -4119,16 +4119,16 @@ window.TIO_CATALOG = {
       "tags": [
         "구역 체험복 · J 타임트래블 게이트",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-z8-d.x4.jpg",
       "thumbnail": "assets/v3/npc-z8-d.preview.webp",
       "type": "image",
-      "width": 4096,
-      "height": 2304,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 4096,
-        "height": 2304,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -4137,20 +4137,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 1465636941,
+        "workingSeed": 1785160449,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-17",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "NPC구역_Z8_하늘헤드폰_역사답사탐방룩_D_아래_1.png",
-        "internalId": "BIBER-NPC-Z8-D-20261217",
+        "jobId": "NPC구역_Z8_하늘헤드폰_역사답사탐방룩_D_아래_4K_1.png",
+        "internalId": "BIBER-NPC-Z8-D-20261220",
         "promptRef": "NPCZ_Z8_D",
-        "fileHash": "d75bd84c"
+        "fileHash": "ea676300"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (4096px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-z8-d.x4.jpg",
           "filename": "bibersam_npc-z8-d.jpg"
         }
@@ -4257,16 +4257,16 @@ window.TIO_CATALOG = {
       "tags": [
         "구역 체험복 · A V메인탑",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-z9-c.x4.jpg",
       "thumbnail": "assets/v3/npc-z9-c.preview.webp",
       "type": "image",
-      "width": 4096,
-      "height": 2304,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 4096,
-        "height": 2304,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -4275,20 +4275,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 1142440686,
+        "workingSeed": 1932192729,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-17",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "NPC구역_Z9_라벤더_박람회관람나들이룩_C_위_2.png",
-        "internalId": "BIBER-NPC-Z9-C-20261217",
+        "jobId": "NPC구역_Z9_라벤더_박람회관람나들이룩_C_위_4K_1.png",
+        "internalId": "BIBER-NPC-Z9-C-20261220",
         "promptRef": "NPCZ_Z9_C",
-        "fileHash": "c41842ed"
+        "fileHash": "f32aebd8"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (4096px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-z9-c.x4.jpg",
           "filename": "bibersam_npc-z9-c.jpg"
         }
@@ -4441,16 +4441,16 @@ window.TIO_CATALOG = {
       "tags": [
         "구역 체험복 · L 트램",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-z10-c.x4.jpg",
       "thumbnail": "assets/v3/npc-z10-c.preview.webp",
       "type": "image",
-      "width": 4096,
-      "height": 2304,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 4096,
-        "height": 2304,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -4459,20 +4459,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 1670617448,
+        "workingSeed": 1991669975,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-17",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "NPC구역_Z10_라벤더_트램여행산책룩_C_위_2.png",
-        "internalId": "BIBER-NPC-Z10-C-20261217",
+        "jobId": "NPC구역_Z10_라벤더_트램여행산책룩_C_위_4K_1.png",
+        "internalId": "BIBER-NPC-Z10-C-20261220",
         "promptRef": "NPCZ_Z10_C",
-        "fileHash": "63939968"
+        "fileHash": "76b678d7"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (4096px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-z10-c.x4.jpg",
           "filename": "bibersam_npc-z10-c.jpg"
         }
@@ -4625,16 +4625,16 @@ window.TIO_CATALOG = {
       "tags": [
         "기본옷 · 라벤더 학생",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-lavender-c.x4.jpg",
       "thumbnail": "assets/v3/npc-lavender-c.preview.webp",
       "type": "image",
-      "width": 4096,
-      "height": 2304,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 4096,
-        "height": 2304,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -4643,20 +4643,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 1259320305,
+        "workingSeed": 831962883,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-17",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "NPC_라벤더_C_위_3.png",
-        "internalId": "BIBER-NPC-LAVENDER-C-20261217",
+        "jobId": "NPC_라벤더_C_위_4K_1.png",
+        "internalId": "BIBER-NPC-LAVENDER-C-20261220",
         "promptRef": "NPC_라벤더_C",
-        "fileHash": "4b0fb3f1"
+        "fileHash": "3196bf03"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (4096px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-lavender-c.x4.jpg",
           "filename": "bibersam_npc-lavender-c.jpg"
         }
@@ -4671,16 +4671,16 @@ window.TIO_CATALOG = {
       "tags": [
         "기본옷 · 라벤더 학생",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-lavender-d.x4.jpg",
       "thumbnail": "assets/v3/npc-lavender-d.preview.webp",
       "type": "image",
-      "width": 4096,
-      "height": 2304,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 4096,
-        "height": 2304,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -4689,20 +4689,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 998556815,
+        "workingSeed": 222266795,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-17",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "NPC_라벤더_D_아래_1.png",
-        "internalId": "BIBER-NPC-LAVENDER-D-20261217",
+        "jobId": "NPC_라벤더_D_아래_4K_1.png",
+        "internalId": "BIBER-NPC-LAVENDER-D-20261220",
         "promptRef": "NPC_라벤더_D",
-        "fileHash": "bb84c48e"
+        "fileHash": "0d3f85ab"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (4096px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-lavender-d.x4.jpg",
           "filename": "bibersam_npc-lavender-d.jpg"
         }
@@ -4947,16 +4947,16 @@ window.TIO_CATALOG = {
       "tags": [
         "기본옷 · 선생",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-teacher-b.x4.jpg",
       "thumbnail": "assets/v3/npc-teacher-b.preview.webp",
       "type": "image",
-      "width": 4096,
-      "height": 2304,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 4096,
-        "height": 2304,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -4965,20 +4965,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 553615610,
+        "workingSeed": 1550237992,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-17",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "NPC_선생_B_반측면앞뒤_1.png",
-        "internalId": "BIBER-NPC-TEACHER-B-20261217",
+        "jobId": "NPC_선생_B_반측면앞뒤_4K_2.png",
+        "internalId": "BIBER-NPC-TEACHER-B-20261220",
         "promptRef": "NPC_선생_B",
-        "fileHash": "20ff80fa"
+        "fileHash": "5c66c128"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (4096px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-teacher-b.x4.jpg",
           "filename": "bibersam_npc-teacher-b.jpg"
         }
@@ -4993,16 +4993,16 @@ window.TIO_CATALOG = {
       "tags": [
         "기본옷 · 선생",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-teacher-c.x4.jpg",
       "thumbnail": "assets/v3/npc-teacher-c.preview.webp",
       "type": "image",
-      "width": 4096,
-      "height": 2304,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 4096,
-        "height": 2304,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -5011,20 +5011,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 1513068353,
+        "workingSeed": 2077652211,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-17",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "NPC_선생_C_위_3.png",
-        "internalId": "BIBER-NPC-TEACHER-C-20261217",
+        "jobId": "NPC_선생_C_위_4K_2.png",
+        "internalId": "BIBER-NPC-TEACHER-C-20261220",
         "promptRef": "NPC_선생_C",
-        "fileHash": "5a2f9741"
+        "fileHash": "fbd674f2"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (4096px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-teacher-c.x4.jpg",
           "filename": "bibersam_npc-teacher-c.jpg"
         }
@@ -5131,16 +5131,16 @@ window.TIO_CATALOG = {
       "tags": [
         "기본옷 · 청록 학생",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-teal-b.x4.jpg",
       "thumbnail": "assets/v3/npc-teal-b.preview.webp",
       "type": "image",
-      "width": 4096,
-      "height": 2304,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 4096,
-        "height": 2304,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -5149,20 +5149,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 2073256162,
+        "workingSeed": 1949269750,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-17",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "NPC_청록_B_반측면앞뒤_1.png",
-        "internalId": "BIBER-NPC-TEAL-B-20261217",
+        "jobId": "NPC_청록_B_반측면앞뒤_4K_1.png",
+        "internalId": "BIBER-NPC-TEAL-B-20261220",
         "promptRef": "NPC_청록_B",
-        "fileHash": "7b9360e2"
+        "fileHash": "f42f7ef5"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (4096px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-teal-b.x4.jpg",
           "filename": "bibersam_npc-teal-b.jpg"
         }
@@ -5177,16 +5177,16 @@ window.TIO_CATALOG = {
       "tags": [
         "기본옷 · 청록 학생",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-teal-c.x4.jpg",
       "thumbnail": "assets/v3/npc-teal-c.preview.webp",
       "type": "image",
-      "width": 4096,
-      "height": 2304,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 4096,
-        "height": 2304,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -5195,20 +5195,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 1074358503,
+        "workingSeed": 1933408024,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-17",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "NPC_청록_C_위_1.png",
-        "internalId": "BIBER-NPC-TEAL-C-20261217",
+        "jobId": "NPC_청록_C_위_4K_2.png",
+        "internalId": "BIBER-NPC-TEAL-C-20261220",
         "promptRef": "NPC_청록_C",
-        "fileHash": "400968e7"
+        "fileHash": "733d7718"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (4096px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-teal-c.x4.jpg",
           "filename": "bibersam_npc-teal-c.jpg"
         }
@@ -5361,16 +5361,16 @@ window.TIO_CATALOG = {
       "tags": [
         "기본옷 · 코랄 학생",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-coral-c.x4.jpg",
       "thumbnail": "assets/v3/npc-coral-c.preview.webp",
       "type": "image",
-      "width": 4096,
-      "height": 2304,
+      "width": 5440,
+      "height": 3060,
       "format": {
-        "width": 4096,
-        "height": 2304,
+        "width": 5440,
+        "height": 3060,
         "ratio": "16:9",
         "platform": "캐릭터 시트"
       },
@@ -5379,20 +5379,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 1174854751,
+        "workingSeed": 674701958,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-17",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "NPC_코랄_C_위_2.png",
-        "internalId": "BIBER-NPC-CORAL-C-20261217",
+        "jobId": "NPC_코랄_C_위_4K_1.png",
+        "internalId": "BIBER-NPC-CORAL-C-20261220",
         "promptRef": "NPC_코랄_C",
-        "fileHash": "4606dc5f"
+        "fileHash": "28372286"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (4096px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-coral-c.x4.jpg",
           "filename": "bibersam_npc-coral-c.jpg"
         }
@@ -7339,7 +7339,7 @@ window.TIO_CATALOG = {
       "tags": [
         "직장인 · 03 개발자",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-office03-b.x4.jpg",
       "thumbnail": "assets/v3/npc-office03-b.preview.webp",
@@ -7357,20 +7357,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 473150802,
+        "workingSeed": 132005825,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-18",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "직장인NPC_W03_개발자_B_반측면앞뒤_1.png",
-        "internalId": "BIBER-NPC-OFFICE03-B-20261218",
+        "jobId": "직장인NPC_W03_개발자_B_반측면앞뒤_4K_1.png",
+        "internalId": "BIBER-NPC-OFFICE03-B-20261220",
         "promptRef": "OFFICE_W03_B",
-        "fileHash": "1c33b552"
+        "fileHash": "07de3fc1"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (5440px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-office03-b.x4.jpg",
           "filename": "bibersam_npc-office03-b.jpg"
         }
@@ -7661,7 +7661,7 @@ window.TIO_CATALOG = {
       "tags": [
         "직장인 · 04 디자이너",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-office04-b.x4.jpg",
       "thumbnail": "assets/v3/npc-office04-b.preview.webp",
@@ -7679,20 +7679,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 14047241,
+        "workingSeed": 303185672,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-18",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "직장인NPC_W04_디자이너_B_반측면앞뒤_1.png",
-        "internalId": "BIBER-NPC-OFFICE04-B-20261218",
+        "jobId": "직장인NPC_W04_디자이너_B_반측면앞뒤_4K_1.png",
+        "internalId": "BIBER-NPC-OFFICE04-B-20261220",
         "promptRef": "OFFICE_W04_B",
-        "fileHash": "80d65808"
+        "fileHash": "92123f07"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (5440px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-office04-b.x4.jpg",
           "filename": "bibersam_npc-office04-b.jpg"
         }
@@ -9225,7 +9225,7 @@ window.TIO_CATALOG = {
       "tags": [
         "직장인 · 09 사내 카페 바리스타",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-office09-a.x4.jpg",
       "thumbnail": "assets/v3/npc-office09-a.preview.webp",
@@ -9243,20 +9243,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 2031144675,
+        "workingSeed": 1791073952,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-18",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "직장인NPC_W09_사내카페바리스타_A_정면옆뒤_1.png",
-        "internalId": "BIBER-NPC-OFFICE09-A-20261218",
+        "jobId": "직장인NPC_W09_사내카페바리스타_A_정면옆뒤_4K_1.png",
+        "internalId": "BIBER-NPC-OFFICE09-A-20261220",
         "promptRef": "OFFICE_W09_A",
-        "fileHash": "7910cee3"
+        "fileHash": "eac19e9f"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (5440px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-office09-a.x4.jpg",
           "filename": "bibersam_npc-office09-a.jpg"
         }
@@ -9915,7 +9915,7 @@ window.TIO_CATALOG = {
       "tags": [
         "직장인 · 11 신입 인턴",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-office11-b.x4.jpg",
       "thumbnail": "assets/v3/npc-office11-b.preview.webp",
@@ -9933,20 +9933,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 1110604668,
+        "workingSeed": 914676900,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-18",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "직장인NPC_W11_신입인턴_B_반측면앞뒤_1.png",
-        "internalId": "BIBER-NPC-OFFICE11-B-20261218",
+        "jobId": "직장인NPC_W11_신입인턴_B_반측면앞뒤_4K_1.png",
+        "internalId": "BIBER-NPC-OFFICE11-B-20261220",
         "promptRef": "OFFICE_W11_B",
-        "fileHash": "42327b7c"
+        "fileHash": "3684dca4"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (5440px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-office11-b.x4.jpg",
           "filename": "bibersam_npc-office11-b.jpg"
         }
@@ -23381,6 +23381,236 @@ window.TIO_CATALOG = {
           "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-training-props-2.x4.jpg",
           "filename": "bibersam_npc-training-props-2.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s56-f",
+      "title": "코랄 학생 · 학교 조끼 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 학교조끼",
+      "tags": [
+        "스타일 의상 · 학생 학교조끼",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s56-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s56-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s56-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1734423046,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_56_학생_학교조끼_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S56-F-20261220",
+        "promptRef": "NPCS_56_F",
+        "fileHash": "e7613205"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s56-f.x4.jpg",
+          "filename": "bibersam_npc-s56-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-base90-teacher-c",
+      "title": "선생 맨몸 공용 · 위 90도",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "공용 부품",
+      "tags": [
+        "공용 부품",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-base90-teacher-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-base90-teacher-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "모든 선생 비버가 함께 쓰는 블렌더 모델링 참고. 바로 위에서 똑바로 내려다본 모습. 안경은 옆선만 보여서 가는 줄로 보여요.",
+      "promptKey": "npc-base90-teacher-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1138179572,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC_공용맨몸_선생_C_위90도_4K_1.png",
+        "internalId": "BIBER-NPC-BASE90-TEACHER-C-20261220",
+        "promptRef": "NAKED90_T_C",
+        "fileHash": "c3d73df3"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-base90-teacher-c.x4.jpg",
+          "filename": "bibersam_npc-base90-teacher-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-base90-teacher-d",
+      "title": "선생 맨몸 공용 · 아래 90도",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "공용 부품",
+      "tags": [
+        "공용 부품",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-base90-teacher-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-base90-teacher-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "모든 선생 비버가 함께 쓰는 블렌더 모델링 참고. 바로 아래에서 똑바로 올려다본 모습. 안경은 옆선만 보여서 가는 줄로 보여요.",
+      "promptKey": "npc-base90-teacher-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 106366395,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC_공용맨몸_선생_D_아래90도_4K_1.png",
+        "internalId": "BIBER-NPC-BASE90-TEACHER-D-20261220",
+        "promptRef": "NAKED90_T_D",
+        "fileHash": "865705ba"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-base90-teacher-d.x4.jpg",
+          "filename": "bibersam_npc-base90-teacher-d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-base90-student-c",
+      "title": "학생 맨몸 공용 · 위 90도",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "공용 부품",
+      "tags": [
+        "공용 부품",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-base90-student-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-base90-student-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "모든 학생 비버가 함께 쓰는 블렌더 모델링 참고. 바로 위에서 똑바로 내려다본 모습. 안경은 옆선만 보여서 가는 줄로 보여요.",
+      "promptKey": "npc-base90-student-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1636590131,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC_공용맨몸_학생_C_위90도_4K_1.png",
+        "internalId": "BIBER-NPC-BASE90-STUDENT-C-20261220",
+        "promptRef": "NAKED90_S_C",
+        "fileHash": "618c6233"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-base90-student-c.x4.jpg",
+          "filename": "bibersam_npc-base90-student-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-base90-student-d",
+      "title": "학생 맨몸 공용 · 아래 90도",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "공용 부품",
+      "tags": [
+        "공용 부품",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-base90-student-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-base90-student-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "모든 학생 비버가 함께 쓰는 블렌더 모델링 참고. 바로 아래에서 똑바로 올려다본 모습. 안경은 옆선만 보여서 가는 줄로 보여요.",
+      "promptKey": "npc-base90-student-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 820182722,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC_공용맨몸_학생_D_아래90도_4K_1.png",
+        "internalId": "BIBER-NPC-BASE90-STUDENT-D-20261220",
+        "promptRef": "NAKED90_S_D",
+        "fileHash": "b0e2fec1"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-base90-student-d.x4.jpg",
+          "filename": "bibersam_npc-base90-student-d.jpg"
         }
       ]
     },
