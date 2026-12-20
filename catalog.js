@@ -7523,7 +7523,7 @@ window.TIO_CATALOG = {
       "tags": [
         "직장인 · 03 개발자",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-office03-f.x4.jpg",
       "thumbnail": "assets/v3/npc-office03-f.preview.webp",
@@ -7541,20 +7541,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 52447205,
+        "workingSeed": 1954895029,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-18",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "직장인NPC_W03_개발자_F_부품분리_4.png",
-        "internalId": "BIBER-NPC-OFFICE03-F-20261218",
+        "jobId": "직장인NPC_W03_개발자_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-OFFICE03-F-20261220",
         "promptRef": "OFFICE_W03_F",
-        "fileHash": "832047e4"
+        "fileHash": "f48554b4"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (5440px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-office03-f.x4.jpg",
           "filename": "bibersam_npc-office03-f.jpg"
         }
@@ -7845,7 +7845,7 @@ window.TIO_CATALOG = {
       "tags": [
         "직장인 · 04 디자이너",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-office04-f.x4.jpg",
       "thumbnail": "assets/v3/npc-office04-f.preview.webp",
@@ -7863,20 +7863,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 808893762,
+        "workingSeed": 207731027,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-18",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "직장인NPC_W04_디자이너_F_부품분리_3.png",
-        "internalId": "BIBER-NPC-OFFICE04-F-20261218",
+        "jobId": "직장인NPC_W04_디자이너_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-OFFICE04-F-20261220",
         "promptRef": "OFFICE_W04_F",
-        "fileHash": "b036bd41"
+        "fileHash": "0c61b953"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (5440px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-office04-f.x4.jpg",
           "filename": "bibersam_npc-office04-f.jpg"
         }
@@ -8167,7 +8167,7 @@ window.TIO_CATALOG = {
       "tags": [
         "직장인 · 05 마케터",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-office05-f.x4.jpg",
       "thumbnail": "assets/v3/npc-office05-f.preview.webp",
@@ -8185,20 +8185,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 1398186073,
+        "workingSeed": 62519388,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-18",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "직장인NPC_W05_마케터_F_부품분리_4.png",
-        "internalId": "BIBER-NPC-OFFICE05-F-20261218",
+        "jobId": "직장인NPC_W05_마케터_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-OFFICE05-F-20261220",
         "promptRef": "OFFICE_W05_F",
-        "fileHash": "5356a059"
+        "fileHash": "03b9f85c"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (5440px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-office05-f.x4.jpg",
           "filename": "bibersam_npc-office05-f.jpg"
         }
@@ -10099,7 +10099,7 @@ window.TIO_CATALOG = {
       "tags": [
         "직장인 · 11 신입 인턴",
         "확정",
-        "업스케일"
+        "4K"
       ],
       "src": "assets/v3/npc-office11-f.x4.jpg",
       "thumbnail": "assets/v3/npc-office11-f.preview.webp",
@@ -10117,20 +10117,20 @@ window.TIO_CATALOG = {
       "transparent": false,
       "metadata": {
         "seed": null,
-        "workingSeed": 265526241,
+        "workingSeed": 7941825,
         "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
-        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
-        "createdAt": "2026-12-18",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
         "status": "approved",
         "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
-        "jobId": "직장인NPC_W11_신입인턴_F_부품분리_4.png",
-        "internalId": "BIBER-NPC-OFFICE11-F-20261218",
+        "jobId": "직장인NPC_W11_신입인턴_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-OFFICE11-F-20261220",
         "promptRef": "OFFICE_W11_F",
-        "fileHash": "8fd39be0"
+        "fileHash": "00792ec1"
       },
       "downloads": [
         {
-          "label": "업스케일 JPG (5440px)",
+          "label": "4K 원본 JPG (5440px)",
           "href": "assets/v3/npc-office11-f.x4.jpg",
           "filename": "bibersam_npc-office11-f.jpg"
         }
