@@ -13587,6 +13587,4836 @@ window.TIO_CATALOG = {
       ]
     },
     {
+      "id": "npc-t1-f",
+      "title": "선생 비버 · 놀이동산인솔룩 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · B 놀이동산",
+      "tags": [
+        "구역 체험복 · B 놀이동산",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-t1-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-t1-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "B 놀이동산 구역 NPC 블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t1-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1397949951,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T1_B_놀이동산인솔룩_F_부품분리_4K_3.png",
+        "internalId": "BIBER-NPC-T1-F-20261220",
+        "promptRef": "NPCZ_T1_F",
+        "fileHash": "535305ff"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-t1-f.x4.jpg",
+          "filename": "bibersam_npc-t1-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s34-a",
+      "title": "선생 · 올리브 현장 코트 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 올리브현장코트",
+      "tags": [
+        "스타일 의상 · 선생 올리브현장코트",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s34-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-s34-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손은 비운 버전.",
+      "promptKey": "npc-s34-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 207166149,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_34_선생_올리브현장코트_A_정면옆뒤_4K_1.png",
+        "internalId": "BIBER-NPC-S34-A-20261220",
+        "promptRef": "NPCS_34_A",
+        "fileHash": "8c591ac4"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s34-a.x4.jpg",
+          "filename": "bibersam_npc-s34-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s34-b",
+      "title": "선생 · 올리브 현장 코트 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 올리브현장코트",
+      "tags": [
+        "스타일 의상 · 선생 올리브현장코트",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s34-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-s34-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손은 비운 버전.",
+      "promptKey": "npc-s34-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1652101402,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_34_선생_올리브현장코트_B_반측면앞뒤_4K_1.png",
+        "internalId": "BIBER-NPC-S34-B-20261220",
+        "promptRef": "NPCS_34_B",
+        "fileHash": "e2791119"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s34-b.x4.jpg",
+          "filename": "bibersam_npc-s34-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s34-c",
+      "title": "선생 · 올리브 현장 코트 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 올리브현장코트",
+      "tags": [
+        "스타일 의상 · 선생 올리브현장코트",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s34-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-s34-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 비스듬히 위에서 내려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-s34-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1610777902,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_34_선생_올리브현장코트_C_위_4K_1.png",
+        "internalId": "BIBER-NPC-S34-C-20261220",
+        "promptRef": "NPCS_34_C",
+        "fileHash": "e002852d"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s34-c.x4.jpg",
+          "filename": "bibersam_npc-s34-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s34-e",
+      "title": "선생 · 올리브 현장 코트 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 올리브현장코트",
+      "tags": [
+        "스타일 의상 · 선생 올리브현장코트",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s34-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s34-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s34-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 881174167,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_34_선생_올리브현장코트_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S34-E-20261220",
+        "promptRef": "NPCS_34_E",
+        "fileHash": "3485a697"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s34-e.x4.jpg",
+          "filename": "bibersam_npc-s34-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s34-f",
+      "title": "선생 · 올리브 현장 코트 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 올리브현장코트",
+      "tags": [
+        "스타일 의상 · 선생 올리브현장코트",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s34-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s34-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s34-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 191339591,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_34_선생_올리브현장코트_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S34-F-20261220",
+        "promptRef": "NPCS_34_F",
+        "fileHash": "8b679c46"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s34-f.x4.jpg",
+          "filename": "bibersam_npc-s34-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s36-a",
+      "title": "선생 · 코듀로이 재킷 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 코듀로이재킷",
+      "tags": [
+        "스타일 의상 · 선생 코듀로이재킷",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s36-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-s36-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손은 비운 버전.",
+      "promptKey": "npc-s36-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1178375981,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_36_선생_코듀로이재킷_A_정면옆뒤_4K_1.png",
+        "internalId": "BIBER-NPC-S36-A-20261220",
+        "promptRef": "NPCS_36_A",
+        "fileHash": "c63c972c"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s36-a.x4.jpg",
+          "filename": "bibersam_npc-s36-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s36-b",
+      "title": "선생 · 코듀로이 재킷 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 코듀로이재킷",
+      "tags": [
+        "스타일 의상 · 선생 코듀로이재킷",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s36-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-s36-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손은 비운 버전.",
+      "promptKey": "npc-s36-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1748549531,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_36_선생_코듀로이재킷_B_반측면앞뒤_4K_1.png",
+        "internalId": "BIBER-NPC-S36-B-20261220",
+        "promptRef": "NPCS_36_B",
+        "fileHash": "e838bf9a"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s36-b.x4.jpg",
+          "filename": "bibersam_npc-s36-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s36-e",
+      "title": "선생 · 코듀로이 재킷 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 코듀로이재킷",
+      "tags": [
+        "스타일 의상 · 선생 코듀로이재킷",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s36-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s36-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s36-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 924070500,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_36_선생_코듀로이재킷_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S36-E-20261220",
+        "promptRef": "NPCS_36_E",
+        "fileHash": "b7143263"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s36-e.x4.jpg",
+          "filename": "bibersam_npc-s36-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s36-f",
+      "title": "선생 · 코듀로이 재킷 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 코듀로이재킷",
+      "tags": [
+        "스타일 의상 · 선생 코듀로이재킷",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s36-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s36-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s36-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 190200217,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_36_선생_코듀로이재킷_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S36-F-20261220",
+        "promptRef": "NPCS_36_F",
+        "fileHash": "8b563998"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s36-f.x4.jpg",
+          "filename": "bibersam_npc-s36-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s37-a",
+      "title": "선생 · 마법사 모자 + 벨벳 케이프 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 마법사모자",
+      "tags": [
+        "스타일 의상 · 선생 마법사모자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s37-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-s37-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손은 비운 버전.",
+      "promptKey": "npc-s37-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 89892043,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_37_선생_마법사모자_A_정면옆뒤_4K_1.png",
+        "internalId": "BIBER-NPC-S37-A-20261220",
+        "promptRef": "NPCS_37_A",
+        "fileHash": "055ba4cb"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s37-a.x4.jpg",
+          "filename": "bibersam_npc-s37-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s37-b",
+      "title": "선생 · 마법사 모자 + 벨벳 케이프 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 마법사모자",
+      "tags": [
+        "스타일 의상 · 선생 마법사모자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s37-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-s37-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손은 비운 버전.",
+      "promptKey": "npc-s37-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 176971980,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_37_선생_마법사모자_B_반측면앞뒤_4K_1.png",
+        "internalId": "BIBER-NPC-S37-B-20261220",
+        "promptRef": "NPCS_37_B",
+        "fileHash": "8a8c60cb"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s37-b.x4.jpg",
+          "filename": "bibersam_npc-s37-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s37-e",
+      "title": "선생 · 마법사 모자 + 벨벳 케이프 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 마법사모자",
+      "tags": [
+        "스타일 의상 · 선생 마법사모자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s37-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s37-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s37-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 746710844,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_37_선생_마법사모자_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S37-E-20261220",
+        "promptRef": "NPCS_37_E",
+        "fileHash": "2c81e73c"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s37-e.x4.jpg",
+          "filename": "bibersam_npc-s37-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s37-f",
+      "title": "선생 · 마법사 모자 + 벨벳 케이프 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 마법사모자",
+      "tags": [
+        "스타일 의상 · 선생 마법사모자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s37-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s37-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s37-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 911959389,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_37_선생_마법사모자_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S37-F-20261220",
+        "promptRef": "NPCS_37_F",
+        "fileHash": "365b655d"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s37-f.x4.jpg",
+          "filename": "bibersam_npc-s37-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s38-a",
+      "title": "선생 · 방울 비니 + 더플코트 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 방울비니",
+      "tags": [
+        "스타일 의상 · 선생 방울비니",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s38-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-s38-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손은 비운 버전.",
+      "promptKey": "npc-s38-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 222403887,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_38_선생_방울비니_A_정면옆뒤_4K_1.png",
+        "internalId": "BIBER-NPC-S38-A-20261220",
+        "promptRef": "NPCS_38_A",
+        "fileHash": "0d419d2f"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s38-a.x4.jpg",
+          "filename": "bibersam_npc-s38-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s38-b",
+      "title": "선생 · 방울 비니 + 더플코트 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 방울비니",
+      "tags": [
+        "스타일 의상 · 선생 방울비니",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s38-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-s38-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손은 비운 버전.",
+      "promptKey": "npc-s38-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1168174486,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_38_선생_방울비니_B_반측면앞뒤_4K_1.png",
+        "internalId": "BIBER-NPC-S38-B-20261220",
+        "promptRef": "NPCS_38_B",
+        "fileHash": "c5a0ed95"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s38-b.x4.jpg",
+          "filename": "bibersam_npc-s38-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s38-d",
+      "title": "선생 · 방울 비니 + 더플코트 NPC · D 아래에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 방울비니",
+      "tags": [
+        "스타일 의상 · 선생 방울비니",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s38-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-s38-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 비스듬히 아래에서 올려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-s38-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1335613487,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_38_선생_방울비니_D_아래_4K_1.png",
+        "internalId": "BIBER-NPC-S38-D-20261220",
+        "promptRef": "NPCS_38_D",
+        "fileHash": "cf9bd82e"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s38-d.x4.jpg",
+          "filename": "bibersam_npc-s38-d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s38-e",
+      "title": "선생 · 방울 비니 + 더플코트 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 방울비니",
+      "tags": [
+        "스타일 의상 · 선생 방울비니",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s38-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s38-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s38-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 2067210994,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_38_선생_방울비니_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S38-E-20261220",
+        "promptRef": "NPCS_38_E",
+        "fileHash": "fb3722f1"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s38-e.x4.jpg",
+          "filename": "bibersam_npc-s38-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s38-f",
+      "title": "선생 · 방울 비니 + 더플코트 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 방울비니",
+      "tags": [
+        "스타일 의상 · 선생 방울비니",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s38-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s38-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s38-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1958721736,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_38_선생_방울비니_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S38-F-20261220",
+        "promptRef": "NPCS_38_F",
+        "fileHash": "f4bfb8c7"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s38-f.x4.jpg",
+          "filename": "bibersam_npc-s38-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s39-a",
+      "title": "선생 · 학자 모자 + 월넛 가운 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 학자모자",
+      "tags": [
+        "스타일 의상 · 선생 학자모자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s39-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-s39-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손은 비운 버전.",
+      "promptKey": "npc-s39-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 422207411,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_39_선생_학자모자_A_정면옆뒤_4K_1.png",
+        "internalId": "BIBER-NPC-S39-A-20261220",
+        "promptRef": "NPCS_39_A",
+        "fileHash": "992a5fb2"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s39-a.x4.jpg",
+          "filename": "bibersam_npc-s39-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s39-b",
+      "title": "선생 · 학자 모자 + 월넛 가운 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 학자모자",
+      "tags": [
+        "스타일 의상 · 선생 학자모자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s39-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-s39-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손은 비운 버전.",
+      "promptKey": "npc-s39-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 106690381,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_39_선생_학자모자_B_반측면앞뒤_4K_1.png",
+        "internalId": "BIBER-NPC-S39-B-20261220",
+        "promptRef": "NPCS_39_B",
+        "fileHash": "865bf74c"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s39-b.x4.jpg",
+          "filename": "bibersam_npc-s39-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s39-c",
+      "title": "선생 · 학자 모자 + 월넛 가운 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 학자모자",
+      "tags": [
+        "스타일 의상 · 선생 학자모자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s39-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-s39-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 비스듬히 위에서 내려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-s39-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 5348054,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_39_선생_학자모자_C_위_4K_1.png",
+        "internalId": "BIBER-NPC-S39-C-20261220",
+        "promptRef": "NPCS_39_C",
+        "fileHash": "00519ad6"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s39-c.x4.jpg",
+          "filename": "bibersam_npc-s39-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s39-d",
+      "title": "선생 · 학자 모자 + 월넛 가운 NPC · D 아래에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 학자모자",
+      "tags": [
+        "스타일 의상 · 선생 학자모자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s39-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-s39-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 비스듬히 아래에서 올려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-s39-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 844340115,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_39_선생_학자모자_D_아래_4K_1.png",
+        "internalId": "BIBER-NPC-S39-D-20261220",
+        "promptRef": "NPCS_39_D",
+        "fileHash": "32539b93"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s39-d.x4.jpg",
+          "filename": "bibersam_npc-s39-d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s39-e",
+      "title": "선생 · 학자 모자 + 월넛 가운 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 학자모자",
+      "tags": [
+        "스타일 의상 · 선생 학자모자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s39-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s39-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s39-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1637376016,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_39_선생_학자모자_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S39-E-20261220",
+        "promptRef": "NPCS_39_E",
+        "fileHash": "e198600f"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s39-e.x4.jpg",
+          "filename": "bibersam_npc-s39-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s39-f",
+      "title": "선생 · 학자 모자 + 월넛 가운 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 학자모자",
+      "tags": [
+        "스타일 의상 · 선생 학자모자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s39-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s39-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s39-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 913868405,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_39_선생_학자모자_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S39-F-20261220",
+        "promptRef": "NPCS_39_F",
+        "fileHash": "b6788674"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s39-f.x4.jpg",
+          "filename": "bibersam_npc-s39-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s40-a",
+      "title": "선생 · 벨벳 학사모 + 별자리 로브 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 벨벳학사모",
+      "tags": [
+        "스타일 의상 · 선생 벨벳학사모",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s40-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-s40-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손은 비운 버전.",
+      "promptKey": "npc-s40-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 782127151,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_40_선생_벨벳학사모_A_정면옆뒤_4K_1.png",
+        "internalId": "BIBER-NPC-S40-A-20261220",
+        "promptRef": "NPCS_40_A",
+        "fileHash": "2e9e502f"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s40-a.x4.jpg",
+          "filename": "bibersam_npc-s40-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s40-b",
+      "title": "선생 · 벨벳 학사모 + 별자리 로브 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 벨벳학사모",
+      "tags": [
+        "스타일 의상 · 선생 벨벳학사모",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s40-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-s40-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손은 비운 버전.",
+      "promptKey": "npc-s40-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 858784437,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_40_선생_벨벳학사모_B_반측면앞뒤_4K_1.png",
+        "internalId": "BIBER-NPC-S40-B-20261220",
+        "promptRef": "NPCS_40_B",
+        "fileHash": "333002b5"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s40-b.x4.jpg",
+          "filename": "bibersam_npc-s40-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s40-c",
+      "title": "선생 · 벨벳 학사모 + 별자리 로브 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 벨벳학사모",
+      "tags": [
+        "스타일 의상 · 선생 벨벳학사모",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s40-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-s40-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 비스듬히 위에서 내려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-s40-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1587372476,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_40_선생_벨벳학사모_C_위_4K_1.png",
+        "internalId": "BIBER-NPC-S40-C-20261220",
+        "promptRef": "NPCS_40_C",
+        "fileHash": "de9d61bb"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s40-c.x4.jpg",
+          "filename": "bibersam_npc-s40-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s40-d",
+      "title": "선생 · 벨벳 학사모 + 별자리 로브 NPC · D 아래에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 벨벳학사모",
+      "tags": [
+        "스타일 의상 · 선생 벨벳학사모",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s40-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-s40-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 비스듬히 아래에서 올려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-s40-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1984604356,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_40_선생_벨벳학사모_D_아래_4K_1.png",
+        "internalId": "BIBER-NPC-S40-D-20261220",
+        "promptRef": "NPCS_40_D",
+        "fileHash": "764aa8c4"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s40-d.x4.jpg",
+          "filename": "bibersam_npc-s40-d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s40-e",
+      "title": "선생 · 벨벳 학사모 + 별자리 로브 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 벨벳학사모",
+      "tags": [
+        "스타일 의상 · 선생 벨벳학사모",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s40-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s40-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s40-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 989874083,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_40_선생_벨벳학사모_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S40-E-20261220",
+        "promptRef": "NPCS_40_E",
+        "fileHash": "3b0047a3"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s40-e.x4.jpg",
+          "filename": "bibersam_npc-s40-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s40-f",
+      "title": "선생 · 벨벳 학사모 + 별자리 로브 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 벨벳학사모",
+      "tags": [
+        "스타일 의상 · 선생 벨벳학사모",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s40-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s40-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s40-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 340352048,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_40_선생_벨벳학사모_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S40-F-20261220",
+        "promptRef": "NPCS_40_F",
+        "fileHash": "14495c30"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s40-f.x4.jpg",
+          "filename": "bibersam_npc-s40-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s41-a",
+      "title": "선생 · 정원사 모자 + 리넨 앞치마 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 정원사모자",
+      "tags": [
+        "스타일 의상 · 선생 정원사모자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s41-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-s41-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손은 비운 버전.",
+      "promptKey": "npc-s41-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 526982455,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_41_선생_정원사모자_A_정면옆뒤_4K_1.png",
+        "internalId": "BIBER-NPC-S41-A-20261220",
+        "promptRef": "NPCS_41_A",
+        "fileHash": "1f691d37"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s41-a.x4.jpg",
+          "filename": "bibersam_npc-s41-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s41-c",
+      "title": "선생 · 정원사 모자 + 리넨 앞치마 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 정원사모자",
+      "tags": [
+        "스타일 의상 · 선생 정원사모자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s41-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-s41-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 비스듬히 위에서 내려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-s41-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1654107792,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_41_선생_정원사모자_C_위_4K_1.png",
+        "internalId": "BIBER-NPC-S41-C-20261220",
+        "promptRef": "NPCS_41_C",
+        "fileHash": "6297ae90"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s41-c.x4.jpg",
+          "filename": "bibersam_npc-s41-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s41-d",
+      "title": "선생 · 정원사 모자 + 리넨 앞치마 NPC · D 아래에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 정원사모자",
+      "tags": [
+        "스타일 의상 · 선생 정원사모자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s41-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-s41-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 비스듬히 아래에서 올려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-s41-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1321576572,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_41_선생_정원사모자_D_아래_4K_1.png",
+        "internalId": "BIBER-NPC-S41-D-20261220",
+        "promptRef": "NPCS_41_D",
+        "fileHash": "cec5a87b"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s41-d.x4.jpg",
+          "filename": "bibersam_npc-s41-d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s41-e",
+      "title": "선생 · 정원사 모자 + 리넨 앞치마 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 정원사모자",
+      "tags": [
+        "스타일 의상 · 선생 정원사모자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s41-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s41-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s41-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 449382469,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_41_선생_정원사모자_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S41-E-20261220",
+        "promptRef": "NPCS_41_E",
+        "fileHash": "1ac90845"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s41-e.x4.jpg",
+          "filename": "bibersam_npc-s41-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s41-f",
+      "title": "선생 · 정원사 모자 + 리넨 앞치마 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 정원사모자",
+      "tags": [
+        "스타일 의상 · 선생 정원사모자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s41-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s41-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s41-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 294357636,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_41_선생_정원사모자_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S41-F-20261220",
+        "promptRef": "NPCS_41_F",
+        "fileHash": "118b8a84"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s41-f.x4.jpg",
+          "filename": "bibersam_npc-s41-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s42-a",
+      "title": "선생 · 삼각모 + 트위드 여행 코트 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 삼각모",
+      "tags": [
+        "스타일 의상 · 선생 삼각모",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s42-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-s42-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손은 비운 버전.",
+      "promptKey": "npc-s42-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 900710449,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_42_선생_삼각모_A_정면옆뒤_4K_1.png",
+        "internalId": "BIBER-NPC-S42-A-20261220",
+        "promptRef": "NPCS_42_A",
+        "fileHash": "b5afc030"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s42-a.x4.jpg",
+          "filename": "bibersam_npc-s42-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s42-b",
+      "title": "선생 · 삼각모 + 트위드 여행 코트 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 삼각모",
+      "tags": [
+        "스타일 의상 · 선생 삼각모",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s42-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-s42-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손은 비운 버전.",
+      "promptKey": "npc-s42-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 2030928511,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_42_선생_삼각모_B_반측면앞뒤_4K_1.png",
+        "internalId": "BIBER-NPC-S42-B-20261220",
+        "promptRef": "NPCS_42_B",
+        "fileHash": "790d827f"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s42-b.x4.jpg",
+          "filename": "bibersam_npc-s42-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s42-c",
+      "title": "선생 · 삼각모 + 트위드 여행 코트 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 삼각모",
+      "tags": [
+        "스타일 의상 · 선생 삼각모",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s42-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-s42-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 비스듬히 위에서 내려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-s42-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1281294680,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_42_선생_삼각모_C_위_4K_1.png",
+        "internalId": "BIBER-NPC-S42-C-20261220",
+        "promptRef": "NPCS_42_C",
+        "fileHash": "4c5f0158"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s42-c.x4.jpg",
+          "filename": "bibersam_npc-s42-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s42-d",
+      "title": "선생 · 삼각모 + 트위드 여행 코트 NPC · D 아래에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 삼각모",
+      "tags": [
+        "스타일 의상 · 선생 삼각모",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s42-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-s42-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 비스듬히 아래에서 올려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-s42-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 907445138,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_42_선생_삼각모_D_아래_4K_1.png",
+        "internalId": "BIBER-NPC-S42-D-20261220",
+        "promptRef": "NPCS_42_D",
+        "fileHash": "b6168391"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s42-d.x4.jpg",
+          "filename": "bibersam_npc-s42-d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s42-e",
+      "title": "선생 · 삼각모 + 트위드 여행 코트 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 삼각모",
+      "tags": [
+        "스타일 의상 · 선생 삼각모",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s42-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s42-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s42-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 831866407,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_42_선생_삼각모_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S42-E-20261220",
+        "promptRef": "NPCS_42_E",
+        "fileHash": "31954627"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s42-e.x4.jpg",
+          "filename": "bibersam_npc-s42-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s42-f",
+      "title": "선생 · 삼각모 + 트위드 여행 코트 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 삼각모",
+      "tags": [
+        "스타일 의상 · 선생 삼각모",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s42-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s42-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s42-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 543867572,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_42_선생_삼각모_F_부품분리_4K_2.png",
+        "internalId": "BIBER-NPC-S42-F-20261220",
+        "promptRef": "NPCS_42_F",
+        "fileHash": "206ac2b4"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s42-f.x4.jpg",
+          "filename": "bibersam_npc-s42-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s43-a",
+      "title": "선생 · 역장 모자 + 더블 재킷 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 역장모자",
+      "tags": [
+        "스타일 의상 · 선생 역장모자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s43-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-s43-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손은 비운 버전.",
+      "promptKey": "npc-s43-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1057564435,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_43_선생_역장모자_A_정면옆뒤_4K_1.png",
+        "internalId": "BIBER-NPC-S43-A-20261220",
+        "promptRef": "NPCS_43_A",
+        "fileHash": "3f092713"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s43-a.x4.jpg",
+          "filename": "bibersam_npc-s43-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s43-b",
+      "title": "선생 · 역장 모자 + 더블 재킷 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 역장모자",
+      "tags": [
+        "스타일 의상 · 선생 역장모자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s43-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-s43-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손은 비운 버전.",
+      "promptKey": "npc-s43-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1395285811,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_43_선생_역장모자_B_반측면앞뒤_4K_1.png",
+        "internalId": "BIBER-NPC-S43-B-20261220",
+        "promptRef": "NPCS_43_B",
+        "fileHash": "d32a5f32"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s43-b.x4.jpg",
+          "filename": "bibersam_npc-s43-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s43-c",
+      "title": "선생 · 역장 모자 + 더블 재킷 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 역장모자",
+      "tags": [
+        "스타일 의상 · 선생 역장모자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s43-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-s43-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 비스듬히 위에서 내려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-s43-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 372707154,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_43_선생_역장모자_C_위_4K_1.png",
+        "internalId": "BIBER-NPC-S43-C-20261220",
+        "promptRef": "NPCS_43_C",
+        "fileHash": "96370f51"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s43-c.x4.jpg",
+          "filename": "bibersam_npc-s43-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s43-d",
+      "title": "선생 · 역장 모자 + 더블 재킷 NPC · D 아래에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 역장모자",
+      "tags": [
+        "스타일 의상 · 선생 역장모자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s43-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-s43-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 비스듬히 아래에서 올려다본 모습. 손은 비운 버전.",
+      "promptKey": "npc-s43-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 278606468,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_43_선생_역장모자_D_아래_4K_1.png",
+        "internalId": "BIBER-NPC-S43-D-20261220",
+        "promptRef": "NPCS_43_D",
+        "fileHash": "909b3283"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s43-d.x4.jpg",
+          "filename": "bibersam_npc-s43-d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s43-e",
+      "title": "선생 · 역장 모자 + 더블 재킷 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 역장모자",
+      "tags": [
+        "스타일 의상 · 선생 역장모자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s43-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s43-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s43-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1250919575,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_43_선생_역장모자_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S43-E-20261220",
+        "promptRef": "NPCS_43_E",
+        "fileHash": "ca8f8496"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s43-e.x4.jpg",
+          "filename": "bibersam_npc-s43-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s44-a",
+      "title": "선생 · 플럼 실크햇 + 가죽 앞치마 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 실크햇",
+      "tags": [
+        "스타일 의상 · 선생 실크햇",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s44-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-s44-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손은 비운 버전.",
+      "promptKey": "npc-s44-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1583651763,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_44_선생_실크햇_A_정면옆뒤_4K_1.png",
+        "internalId": "BIBER-NPC-S44-A-20261220",
+        "promptRef": "NPCS_44_A",
+        "fileHash": "5e649bb3"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s44-a.x4.jpg",
+          "filename": "bibersam_npc-s44-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s44-b",
+      "title": "선생 · 플럼 실크햇 + 가죽 앞치마 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 실크햇",
+      "tags": [
+        "스타일 의상 · 선생 실크햇",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s44-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-s44-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손은 비운 버전.",
+      "promptKey": "npc-s44-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 520236626,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_44_선생_실크햇_B_반측면앞뒤_4K_3.png",
+        "internalId": "BIBER-NPC-S44-B-20261220",
+        "promptRef": "NPCS_44_B",
+        "fileHash": "9f022e51"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s44-b.x4.jpg",
+          "filename": "bibersam_npc-s44-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s44-e",
+      "title": "선생 · 플럼 실크햇 + 가죽 앞치마 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 실크햇",
+      "tags": [
+        "스타일 의상 · 선생 실크햇",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s44-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s44-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s44-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 125732045,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_44_선생_실크햇_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S44-E-20261220",
+        "promptRef": "NPCS_44_E",
+        "fileHash": "877e84cc"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s44-e.x4.jpg",
+          "filename": "bibersam_npc-s44-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s44-f",
+      "title": "선생 · 플럼 실크햇 + 가죽 앞치마 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 실크햇",
+      "tags": [
+        "스타일 의상 · 선생 실크햇",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s44-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s44-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s44-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1429913913,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_44_선생_실크햇_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S44-F-20261220",
+        "promptRef": "NPCS_44_F",
+        "fileHash": "d53ac138"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s44-f.x4.jpg",
+          "filename": "bibersam_npc-s44-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s45-a",
+      "title": "선생 · 마법 학교 선생 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 마법학교선생",
+      "tags": [
+        "스타일 의상 · 선생 마법학교선생",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s45-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-s45-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손은 비운 버전.",
+      "promptKey": "npc-s45-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 181396829,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_45_선생_마법학교선생_A_정면옆뒤_4K_1.png",
+        "internalId": "BIBER-NPC-S45-A-20261220",
+        "promptRef": "NPCS_45_A",
+        "fileHash": "8acfe55c"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s45-a.x4.jpg",
+          "filename": "bibersam_npc-s45-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s45-e",
+      "title": "선생 · 마법 학교 선생 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 마법학교선생",
+      "tags": [
+        "스타일 의상 · 선생 마법학교선생",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s45-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s45-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s45-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 421967137,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_45_선생_마법학교선생_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S45-E-20261220",
+        "promptRef": "NPCS_45_E",
+        "fileHash": "9926b520"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s45-e.x4.jpg",
+          "filename": "bibersam_npc-s45-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s45-f",
+      "title": "선생 · 마법 학교 선생 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 마법학교선생",
+      "tags": [
+        "스타일 의상 · 선생 마법학교선생",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s45-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s45-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s45-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1365158009,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_45_선생_마법학교선생_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S45-F-20261220",
+        "promptRef": "NPCS_45_F",
+        "fileHash": "515ea879"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s45-f.x4.jpg",
+          "filename": "bibersam_npc-s45-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s47-a",
+      "title": "선생 · 탐험가 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 탐험가",
+      "tags": [
+        "스타일 의상 · 선생 탐험가",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s47-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-s47-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손은 비운 버전.",
+      "promptKey": "npc-s47-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 140084812,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_47_선생_탐험가_A_정면옆뒤_4K_1.png",
+        "internalId": "BIBER-NPC-S47-A-20261220",
+        "promptRef": "NPCS_47_A",
+        "fileHash": "0859864c"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s47-a.x4.jpg",
+          "filename": "bibersam_npc-s47-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s47-b",
+      "title": "선생 · 탐험가 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 탐험가",
+      "tags": [
+        "스타일 의상 · 선생 탐험가",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s47-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-s47-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손은 비운 버전.",
+      "promptKey": "npc-s47-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 227630121,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_47_선생_탐험가_B_반측면앞뒤_4K_1.png",
+        "internalId": "BIBER-NPC-S47-B-20261220",
+        "promptRef": "NPCS_47_B",
+        "fileHash": "0d915c29"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s47-b.x4.jpg",
+          "filename": "bibersam_npc-s47-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s47-e",
+      "title": "선생 · 탐험가 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 탐험가",
+      "tags": [
+        "스타일 의상 · 선생 탐험가",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s47-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s47-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s47-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 132646267,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_47_선생_탐험가_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S47-E-20261220",
+        "promptRef": "NPCS_47_E",
+        "fileHash": "87e8057a"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s47-e.x4.jpg",
+          "filename": "bibersam_npc-s47-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s47-f",
+      "title": "선생 · 탐험가 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 탐험가",
+      "tags": [
+        "스타일 의상 · 선생 탐험가",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s47-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s47-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s47-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 380161094,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_47_선생_탐험가_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S47-F-20261220",
+        "promptRef": "NPCS_47_F",
+        "fileHash": "96a8cc45"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s47-f.x4.jpg",
+          "filename": "bibersam_npc-s47-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s48-f",
+      "title": "선생 · 발명가 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 발명가",
+      "tags": [
+        "스타일 의상 · 선생 발명가",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s48-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s48-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s48-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1521990855,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_48_선생_발명가_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S48-F-20261220",
+        "promptRef": "NPCS_48_F",
+        "fileHash": "5ab7bcc7"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s48-f.x4.jpg",
+          "filename": "bibersam_npc-s48-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s49-a",
+      "title": "선생 · 사서 이야기꾼 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 사서이야기꾼",
+      "tags": [
+        "스타일 의상 · 선생 사서이야기꾼",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s49-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-s49-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손은 비운 버전.",
+      "promptKey": "npc-s49-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1274170909,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_49_선생_사서이야기꾼_A_정면옆뒤_4K_1.png",
+        "internalId": "BIBER-NPC-S49-A-20261220",
+        "promptRef": "NPCS_49_A",
+        "fileHash": "cbf24e1c"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s49-a.x4.jpg",
+          "filename": "bibersam_npc-s49-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s49-b",
+      "title": "선생 · 사서 이야기꾼 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 사서이야기꾼",
+      "tags": [
+        "스타일 의상 · 선생 사서이야기꾼",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s49-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-s49-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손은 비운 버전.",
+      "promptKey": "npc-s49-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 663616479,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_49_선생_사서이야기꾼_B_반측면앞뒤_4K_1.png",
+        "internalId": "BIBER-NPC-S49-B-20261220",
+        "promptRef": "NPCS_49_B",
+        "fileHash": "a78dfbde"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s49-b.x4.jpg",
+          "filename": "bibersam_npc-s49-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s49-e",
+      "title": "선생 · 사서 이야기꾼 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 사서이야기꾼",
+      "tags": [
+        "스타일 의상 · 선생 사서이야기꾼",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s49-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s49-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s49-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1463627149,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_49_선생_사서이야기꾼_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S49-E-20261220",
+        "promptRef": "NPCS_49_E",
+        "fileHash": "d73d2d8c"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s49-e.x4.jpg",
+          "filename": "bibersam_npc-s49-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s49-f",
+      "title": "선생 · 사서 이야기꾼 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 사서이야기꾼",
+      "tags": [
+        "스타일 의상 · 선생 사서이야기꾼",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s49-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s49-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s49-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1308248433,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_49_선생_사서이야기꾼_F_부품분리_4K_2.png",
+        "internalId": "BIBER-NPC-S49-F-20261220",
+        "promptRef": "NPCS_49_F",
+        "fileHash": "cdfa4970"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s49-f.x4.jpg",
+          "filename": "bibersam_npc-s49-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s50-a",
+      "title": "선생 · 별 항해사 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 별항해사",
+      "tags": [
+        "스타일 의상 · 선생 별항해사",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s50-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-s50-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손은 비운 버전.",
+      "promptKey": "npc-s50-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1137828175,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_50_선생_별항해사_A_정면옆뒤_4K_1.png",
+        "internalId": "BIBER-NPC-S50-A-20261220",
+        "promptRef": "NPCS_50_A",
+        "fileHash": "c3d1e14e"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s50-a.x4.jpg",
+          "filename": "bibersam_npc-s50-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s50-b",
+      "title": "선생 · 별 항해사 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 별항해사",
+      "tags": [
+        "스타일 의상 · 선생 별항해사",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s50-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-s50-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손은 비운 버전.",
+      "promptKey": "npc-s50-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1733424543,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_50_선생_별항해사_B_반측면앞뒤_4K_1.png",
+        "internalId": "BIBER-NPC-S50-B-20261220",
+        "promptRef": "NPCS_50_B",
+        "fileHash": "6751f59f"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s50-b.x4.jpg",
+          "filename": "bibersam_npc-s50-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s50-e",
+      "title": "선생 · 별 항해사 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 별항해사",
+      "tags": [
+        "스타일 의상 · 선생 별항해사",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s50-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s50-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s50-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1195536126,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_50_선생_별항해사_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S50-E-20261220",
+        "promptRef": "NPCS_50_E",
+        "fileHash": "c7426efd"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s50-e.x4.jpg",
+          "filename": "bibersam_npc-s50-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s50-f",
+      "title": "선생 · 별 항해사 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 별항해사",
+      "tags": [
+        "스타일 의상 · 선생 별항해사",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s50-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s50-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s50-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 124620531,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_50_선생_별항해사_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S50-F-20261220",
+        "promptRef": "NPCS_50_F",
+        "fileHash": "876d8ef2"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s50-f.x4.jpg",
+          "filename": "bibersam_npc-s50-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s51-e",
+      "title": "선생 · 정원사 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 정원사",
+      "tags": [
+        "스타일 의상 · 선생 정원사",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s51-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s51-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s51-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 2002092084,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_51_선생_정원사_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S51-E-20261220",
+        "promptRef": "NPCS_51_E",
+        "fileHash": "77558034"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s51-e.x4.jpg",
+          "filename": "bibersam_npc-s51-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s51-f",
+      "title": "선생 · 정원사 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 정원사",
+      "tags": [
+        "스타일 의상 · 선생 정원사",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s51-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s51-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s51-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 602586001,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_51_선생_정원사_F_부품분리_4K_2.png",
+        "internalId": "BIBER-NPC-S51-F-20261220",
+        "promptRef": "NPCS_51_F",
+        "fileHash": "23eabb91"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s51-f.x4.jpg",
+          "filename": "bibersam_npc-s51-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s52-e",
+      "title": "선생 · 축제 진행자 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 축제진행자",
+      "tags": [
+        "스타일 의상 · 선생 축제진행자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s52-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s52-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s52-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 438165772,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_52_선생_축제진행자_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S52-E-20261220",
+        "promptRef": "NPCS_52_E",
+        "fileHash": "9a1de10b"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s52-e.x4.jpg",
+          "filename": "bibersam_npc-s52-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s52-f",
+      "title": "선생 · 축제 진행자 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 축제진행자",
+      "tags": [
+        "스타일 의상 · 선생 축제진행자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s52-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s52-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s52-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 900911272,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_52_선생_축제진행자_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S52-F-20261220",
+        "promptRef": "NPCS_52_F",
+        "fileHash": "35b2d0a8"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s52-f.x4.jpg",
+          "filename": "bibersam_npc-s52-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s53-e",
+      "title": "선생 · 겨울 코트 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 겨울코트",
+      "tags": [
+        "스타일 의상 · 선생 겨울코트",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s53-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s53-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s53-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 991377499,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_53_선생_겨울코트_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S53-E-20261220",
+        "promptRef": "NPCS_53_E",
+        "fileHash": "bb17385a"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s53-e.x4.jpg",
+          "filename": "bibersam_npc-s53-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s53-f",
+      "title": "선생 · 겨울 코트 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 겨울코트",
+      "tags": [
+        "스타일 의상 · 선생 겨울코트",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s53-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s53-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s53-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 82215486,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_53_선생_겨울코트_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S53-F-20261220",
+        "promptRef": "NPCS_53_F",
+        "fileHash": "04e6823e"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s53-f.x4.jpg",
+          "filename": "bibersam_npc-s53-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s54-e",
+      "title": "선생 · 하늘 비행선 선장 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 비행선선장",
+      "tags": [
+        "스타일 의상 · 선생 비행선선장",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s54-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s54-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s54-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 378903733,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_54_선생_비행선선장_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S54-E-20261220",
+        "promptRef": "NPCS_54_E",
+        "fileHash": "96959cb4"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s54-e.x4.jpg",
+          "filename": "bibersam_npc-s54-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s54-f",
+      "title": "선생 · 하늘 비행선 선장 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 선생 비행선선장",
+      "tags": [
+        "스타일 의상 · 선생 비행선선장",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s54-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s54-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s54-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1793880355,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_54_선생_비행선선장_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S54-F-20261220",
+        "promptRef": "NPCS_54_F",
+        "fileHash": "6aec7123"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s54-f.x4.jpg",
+          "filename": "bibersam_npc-s54-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s55-e",
+      "title": "코랄 학생 · 탐험 망토 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 탐험망토",
+      "tags": [
+        "스타일 의상 · 학생 탐험망토",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s55-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s55-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s55-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1878138753,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_55_학생_탐험망토_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S55-E-20261220",
+        "promptRef": "NPCS_55_E",
+        "fileHash": "6ff21f81"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s55-e.x4.jpg",
+          "filename": "bibersam_npc-s55-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s55-f",
+      "title": "코랄 학생 · 탐험 망토 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 탐험망토",
+      "tags": [
+        "스타일 의상 · 학생 탐험망토",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s55-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s55-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s55-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 837764590,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_55_학생_탐험망토_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S55-F-20261220",
+        "promptRef": "NPCS_55_F",
+        "fileHash": "31ef45ee"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s55-f.x4.jpg",
+          "filename": "bibersam_npc-s55-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s58-e",
+      "title": "청록 학생 · 별 자수 코트 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 별자수코트",
+      "tags": [
+        "스타일 의상 · 학생 별자수코트",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s58-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s58-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s58-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1263041865,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_58_학생_별자수코트_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S58-E-20261220",
+        "promptRef": "NPCS_58_E",
+        "fileHash": "4b487d49"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s58-e.x4.jpg",
+          "filename": "bibersam_npc-s58-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s58-f",
+      "title": "청록 학생 · 별 자수 코트 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 별자수코트",
+      "tags": [
+        "스타일 의상 · 학생 별자수코트",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s58-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s58-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s58-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 2086058934,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_58_학생_별자수코트_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S58-F-20261220",
+        "promptRef": "NPCS_58_F",
+        "fileHash": "fc56bbb5"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s58-f.x4.jpg",
+          "filename": "bibersam_npc-s58-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s59-e",
+      "title": "머스타드 학생 · 비행 점프슈트 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 비행점프슈트",
+      "tags": [
+        "스타일 의상 · 학생 비행점프슈트",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s59-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s59-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s59-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1862461187,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_59_학생_비행점프슈트_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S59-E-20261220",
+        "promptRef": "NPCS_59_E",
+        "fileHash": "6f02e703"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s59-e.x4.jpg",
+          "filename": "bibersam_npc-s59-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s59-f",
+      "title": "머스타드 학생 · 비행 점프슈트 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 비행점프슈트",
+      "tags": [
+        "스타일 의상 · 학생 비행점프슈트",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s59-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s59-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s59-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 381036182,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_59_학생_비행점프슈트_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S59-F-20261220",
+        "promptRef": "NPCS_59_F",
+        "fileHash": "96b62695"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s59-f.x4.jpg",
+          "filename": "bibersam_npc-s59-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s62-e",
+      "title": "하늘 헤드폰 학생 · 별무늬 니트 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 별무늬니트",
+      "tags": [
+        "스타일 의상 · 학생 별무늬니트",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s62-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s62-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s62-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1587120129,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_62_학생_별무늬니트_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S62-E-20261220",
+        "promptRef": "NPCS_62_E",
+        "fileHash": "5e998801"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s62-e.x4.jpg",
+          "filename": "bibersam_npc-s62-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s62-f",
+      "title": "하늘 헤드폰 학생 · 별무늬 니트 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 별무늬니트",
+      "tags": [
+        "스타일 의상 · 학생 별무늬니트",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s62-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s62-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s62-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1766919365,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_62_학생_별무늬니트_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S62-F-20261220",
+        "promptRef": "NPCS_62_F",
+        "fileHash": "e9510cc4"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s62-f.x4.jpg",
+          "filename": "bibersam_npc-s62-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s64-e",
+      "title": "라벤더 학생 · 망토 후드 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 망토후드",
+      "tags": [
+        "스타일 의상 · 학생 망토후드",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s64-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s64-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s64-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1008648590,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_64_학생_망토후드_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S64-E-20261220",
+        "promptRef": "NPCS_64_E",
+        "fileHash": "bc1ec18d"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s64-e.x4.jpg",
+          "filename": "bibersam_npc-s64-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s64-f",
+      "title": "라벤더 학생 · 망토 후드 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 망토후드",
+      "tags": [
+        "스타일 의상 · 학생 망토후드",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s64-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s64-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s64-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 234182446,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_64_학생_망토후드_F_부품분리_4K_2.png",
+        "internalId": "BIBER-NPC-S64-F-20261220",
+        "promptRef": "NPCS_64_F",
+        "fileHash": "0df5572e"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s64-f.x4.jpg",
+          "filename": "bibersam_npc-s64-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s65-e",
+      "title": "코랄 학생 · 니트 베레 (도서관 견습생) NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 니트베레",
+      "tags": [
+        "스타일 의상 · 학생 니트베레",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s65-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s65-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s65-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 860989953,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_65_학생_니트베레_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S65-E-20261220",
+        "promptRef": "NPCS_65_E",
+        "fileHash": "3351aa01"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s65-e.x4.jpg",
+          "filename": "bibersam_npc-s65-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s65-f",
+      "title": "코랄 학생 · 니트 베레 (도서관 견습생) NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 니트베레",
+      "tags": [
+        "스타일 의상 · 학생 니트베레",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s65-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s65-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s65-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 920117687,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_65_학생_니트베레_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S65-F-20261220",
+        "promptRef": "NPCS_65_F",
+        "fileHash": "36d7e1b7"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s65-f.x4.jpg",
+          "filename": "bibersam_npc-s65-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s66-e",
+      "title": "코랄 학생 · 방울 귀덮개 모자 (겨울 숲) NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 방울귀덮개",
+      "tags": [
+        "스타일 의상 · 학생 방울귀덮개",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s66-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s66-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s66-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 470964237,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_66_학생_방울귀덮개_E_A포즈_4K_2.png",
+        "internalId": "BIBER-NPC-S66-E-20261220",
+        "promptRef": "NPCS_66_E",
+        "fileHash": "1c12580d"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s66-e.x4.jpg",
+          "filename": "bibersam_npc-s66-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s66-f",
+      "title": "코랄 학생 · 방울 귀덮개 모자 (겨울 숲) NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 방울귀덮개",
+      "tags": [
+        "스타일 의상 · 학생 방울귀덮개",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s66-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s66-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s66-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1860218065,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_66_학생_방울귀덮개_F_부품분리_4K_2.png",
+        "internalId": "BIBER-NPC-S66-F-20261220",
+        "promptRef": "NPCS_66_F",
+        "fileHash": "6ee0acd1"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s66-f.x4.jpg",
+          "filename": "bibersam_npc-s66-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s67-e",
+      "title": "청록 학생 · 남색 뾰족모자 (꼬마 마법사) NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 뾰족모자",
+      "tags": [
+        "스타일 의상 · 학생 뾰족모자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s67-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s67-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s67-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1853497739,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_67_학생_뾰족모자_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S67-E-20261220",
+        "promptRef": "NPCS_67_E",
+        "fileHash": "ee7a218a"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s67-e.x4.jpg",
+          "filename": "bibersam_npc-s67-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s67-f",
+      "title": "청록 학생 · 남색 뾰족모자 (꼬마 마법사) NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 뾰족모자",
+      "tags": [
+        "스타일 의상 · 학생 뾰족모자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s67-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s67-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s67-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1105336035,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_67_학생_뾰족모자_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S67-F-20261220",
+        "promptRef": "NPCS_67_F",
+        "fileHash": "c1e216e2"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s67-f.x4.jpg",
+          "filename": "bibersam_npc-s67-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s68-e",
+      "title": "청록 학생 · 뉴스보이캡 (꼬마 탐험가) NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 뉴스보이캡",
+      "tags": [
+        "스타일 의상 · 학생 뉴스보이캡",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s68-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s68-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s68-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 347423428,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_68_학생_뉴스보이캡_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S68-E-20261220",
+        "promptRef": "NPCS_68_E",
+        "fileHash": "14b542c4"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s68-e.x4.jpg",
+          "filename": "bibersam_npc-s68-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s68-f",
+      "title": "청록 학생 · 뉴스보이캡 (꼬마 탐험가) NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 뉴스보이캡",
+      "tags": [
+        "스타일 의상 · 학생 뉴스보이캡",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s68-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s68-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s68-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 902419740,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_68_학생_뉴스보이캡_F_부품분리_4K_2.png",
+        "internalId": "BIBER-NPC-S68-F-20261220",
+        "promptRef": "NPCS_68_F",
+        "fileHash": "35c9d51c"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s68-f.x4.jpg",
+          "filename": "bibersam_npc-s68-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s69-e",
+      "title": "머스타드 학생 · 가죽 비행모자 (꼬마 정비사) NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 비행모자",
+      "tags": [
+        "스타일 의상 · 학생 비행모자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s69-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s69-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s69-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 589277086,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_69_학생_비행모자_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S69-E-20261220",
+        "promptRef": "NPCS_69_E",
+        "fileHash": "231fa79e"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s69-e.x4.jpg",
+          "filename": "bibersam_npc-s69-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s69-f",
+      "title": "머스타드 학생 · 가죽 비행모자 (꼬마 정비사) NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 비행모자",
+      "tags": [
+        "스타일 의상 · 학생 비행모자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s69-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s69-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s69-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1284669063,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_69_학생_비행모자_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S69-F-20261220",
+        "promptRef": "NPCS_69_F",
+        "fileHash": "cc927e86"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s69-f.x4.jpg",
+          "filename": "bibersam_npc-s69-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s70-e",
+      "title": "머스타드 학생 · 철도 모자 (꼬마 차장) NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 철도모자",
+      "tags": [
+        "스타일 의상 · 학생 철도모자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s70-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s70-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s70-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1501395941,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_70_학생_철도모자_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S70-E-20261220",
+        "promptRef": "NPCS_70_E",
+        "fileHash": "597d7be5"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s70-e.x4.jpg",
+          "filename": "bibersam_npc-s70-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s70-f",
+      "title": "머스타드 학생 · 철도 모자 (꼬마 차장) NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 철도모자",
+      "tags": [
+        "스타일 의상 · 학생 철도모자",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s70-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s70-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s70-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 411351181,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_70_학생_철도모자_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S70-F-20261220",
+        "promptRef": "NPCS_70_F",
+        "fileHash": "9884b88c"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s70-f.x4.jpg",
+          "filename": "bibersam_npc-s70-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s71-e",
+      "title": "하늘 헤드폰 학생 · 귀구멍 비니 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 귀구멍비니",
+      "tags": [
+        "스타일 의상 · 학생 귀구멍비니",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s71-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s71-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s71-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 491494318,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_71_학생_귀구멍비니_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S71-E-20261220",
+        "promptRef": "NPCS_71_E",
+        "fileHash": "9d4b9bad"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s71-e.x4.jpg",
+          "filename": "bibersam_npc-s71-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s71-f",
+      "title": "하늘 헤드폰 학생 · 귀구멍 비니 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 귀구멍비니",
+      "tags": [
+        "스타일 의상 · 학생 귀구멍비니",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s71-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s71-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s71-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 975321041,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_71_학생_귀구멍비니_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S71-F-20261220",
+        "promptRef": "NPCS_71_F",
+        "fileHash": "3a2237d1"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s71-f.x4.jpg",
+          "filename": "bibersam_npc-s71-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s72-e",
+      "title": "하늘 헤드폰 학생 · 초록 베레 + 오트밀 망토 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 초록베레",
+      "tags": [
+        "스타일 의상 · 학생 초록베레",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s72-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s72-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s72-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 174283086,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_72_학생_초록베레_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S72-E-20261220",
+        "promptRef": "NPCS_72_E",
+        "fileHash": "8a63594d"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s72-e.x4.jpg",
+          "filename": "bibersam_npc-s72-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s72-f",
+      "title": "하늘 헤드폰 학생 · 초록 베레 + 오트밀 망토 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 초록베레",
+      "tags": [
+        "스타일 의상 · 학생 초록베레",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s72-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s72-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s72-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 792518970,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_72_학생_초록베레_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S72-F-20261220",
+        "promptRef": "NPCS_72_F",
+        "fileHash": "af3ce139"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s72-f.x4.jpg",
+          "filename": "bibersam_npc-s72-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s73-e",
+      "title": "라벤더 학생 · 후드업 + 공예 앞치마 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 공예앞치마",
+      "tags": [
+        "스타일 의상 · 학생 공예앞치마",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s73-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s73-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s73-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 267673212,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_73_학생_공예앞치마_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S73-E-20261220",
+        "promptRef": "NPCS_73_E",
+        "fileHash": "8ff45e7b"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s73-e.x4.jpg",
+          "filename": "bibersam_npc-s73-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s73-f",
+      "title": "라벤더 학생 · 후드업 + 공예 앞치마 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 공예앞치마",
+      "tags": [
+        "스타일 의상 · 학생 공예앞치마",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s73-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s73-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s73-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1454398770,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_73_학생_공예앞치마_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S73-F-20261220",
+        "promptRef": "NPCS_73_F",
+        "fileHash": "d6b05d31"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s73-f.x4.jpg",
+          "filename": "bibersam_npc-s73-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s74-e",
+      "title": "라벤더 학생 · 은빛 티아라 + 벨벳 케이플릿 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 은빛티아라",
+      "tags": [
+        "스타일 의상 · 학생 은빛티아라",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s74-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-s74-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손은 비운 버전.",
+      "promptKey": "npc-s74-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 735929045,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_74_학생_은빛티아라_E_A포즈_4K_1.png",
+        "internalId": "BIBER-NPC-S74-E-20261220",
+        "promptRef": "NPCS_74_E",
+        "fileHash": "abdd62d4"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s74-e.x4.jpg",
+          "filename": "bibersam_npc-s74-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-s74-f",
+      "title": "라벤더 학생 · 은빛 티아라 + 벨벳 케이플릿 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "스타일 의상 · 학생 은빛티아라",
+      "tags": [
+        "스타일 의상 · 학생 은빛티아라",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-s74-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-s74-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손은 비운 버전.",
+      "promptKey": "npc-s74-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 44626786,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC스타일_74_학생_은빛티아라_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-S74-F-20261220",
+        "promptRef": "NPCS_74_F",
+        "fileHash": "02a8f362"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-s74-f.x4.jpg",
+          "filename": "bibersam_npc-s74-f.jpg"
+        }
+      ]
+    },
+    {
       "id": "cut-t-body-01",
       "title": "선생 비버샘 · 맨몸 정면",
       "characterName": "비버샘",
