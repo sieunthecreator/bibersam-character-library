@@ -1,6 +1,6 @@
 window.TIO_CATALOG = {
   "version": "2.0",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-20",
   "status": "approved",
   "characterName": "비버샘",
   "workingSeed": 1983576601,
@@ -10455,6 +10455,3134 @@ window.TIO_CATALOG = {
           "label": "업스케일 JPG (5440px)",
           "href": "assets/v3/npc-office12-f.x4.jpg",
           "filename": "bibersam_npc-office12-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "t-z-t10",
+      "title": "선생 비버 · 교육금고관리룩 (D 문제은행)",
+      "characterName": "비버샘",
+      "category": "teacher",
+      "subcategory": "구역별 체험복",
+      "tags": [
+        "구역별 체험복",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/t-z-t10.x4.jpg",
+      "thumbnail": "assets/v3/t-z-t10.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "D 문제은행 구역 선생 비버 의상 시트. 얼굴·안경은 비버샘 그대로. 4방향.",
+      "promptKey": "t-z-t10",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 661688684,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "선생_Z_T10_D_교육금고관리룩_1.png",
+        "internalId": "BIBER-T-Z-T10-20261220",
+        "promptRef": "NPCZ_T10_G",
+        "fileHash": "a770916b"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/t-z-t10.x4.jpg",
+          "filename": "bibersam_t-z-t10.jpg"
+        }
+      ]
+    },
+    {
+      "id": "t-z-t1",
+      "title": "선생 비버 · 놀이동산인솔룩 (B 놀이동산)",
+      "characterName": "비버샘",
+      "category": "teacher",
+      "subcategory": "구역별 체험복",
+      "tags": [
+        "구역별 체험복",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/t-z-t1.x4.jpg",
+      "thumbnail": "assets/v3/t-z-t1.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "B 놀이동산 구역 선생 비버 의상 시트. 얼굴·안경은 비버샘 그대로. 4방향.",
+      "promptKey": "t-z-t1",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1452212751,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "선생_Z_T1_B_놀이동산인솔룩_1.png",
+        "internalId": "BIBER-T-Z-T1-20261220",
+        "promptRef": "NPCZ_T1_G",
+        "fileHash": "568f020f"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/t-z-t1.x4.jpg",
+          "filename": "bibersam_t-z-t1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "t-z-t2",
+      "title": "선생 비버 · 스타디움코치룩 (G 스타디움)",
+      "characterName": "비버샘",
+      "category": "teacher",
+      "subcategory": "구역별 체험복",
+      "tags": [
+        "구역별 체험복",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/t-z-t2.x4.jpg",
+      "thumbnail": "assets/v3/t-z-t2.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "G 스타디움 구역 선생 비버 의상 시트. 얼굴·안경은 비버샘 그대로. 4방향.",
+      "promptKey": "t-z-t2",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1484148337,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "선생_Z_T2_G_스타디움코치룩_2.png",
+        "internalId": "BIBER-T-Z-T2-20261220",
+        "promptRef": "NPCZ_T2_G",
+        "fileHash": "d8764e70"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/t-z-t2.x4.jpg",
+          "filename": "bibersam_t-z-t2.jpg"
+        }
+      ]
+    },
+    {
+      "id": "t-z-t3",
+      "title": "선생 비버 · 항구출항안전룩 (H 출발 항구)",
+      "characterName": "비버샘",
+      "category": "teacher",
+      "subcategory": "구역별 체험복",
+      "tags": [
+        "구역별 체험복",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/t-z-t3.x4.jpg",
+      "thumbnail": "assets/v3/t-z-t3.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "H 출발 항구 구역 선생 비버 의상 시트. 얼굴·안경은 비버샘 그대로. 4방향.",
+      "promptKey": "t-z-t3",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1738097004,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "선생_Z_T3_H_항구출항안전룩_1.png",
+        "internalId": "BIBER-T-Z-T3-20261220",
+        "promptRef": "NPCZ_T3_G",
+        "fileHash": "6799416c"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/t-z-t3.x4.jpg",
+          "filename": "bibersam_t-z-t3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "t-z-t4",
+      "title": "선생 비버 · 해변갤러리큐레이터룩 (K 해변 갤러리)",
+      "characterName": "비버샘",
+      "category": "teacher",
+      "subcategory": "구역별 체험복",
+      "tags": [
+        "구역별 체험복",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/t-z-t4.x4.jpg",
+      "thumbnail": "assets/v3/t-z-t4.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "K 해변 갤러리 구역 선생 비버 의상 시트. 얼굴·안경은 비버샘 그대로. 4방향.",
+      "promptKey": "t-z-t4",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1524657420,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "선생_Z_T4_K_해변갤러리큐레이터룩_1.png",
+        "internalId": "BIBER-T-Z-T4-20261220",
+        "promptRef": "NPCZ_T4_G",
+        "fileHash": "5ae06d0c"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/t-z-t4.x4.jpg",
+          "filename": "bibersam_t-z-t4.jpg"
+        }
+      ]
+    },
+    {
+      "id": "t-z-t5",
+      "title": "선생 비버 · 과학관연구멘토룩 (I 사이언스 돔)",
+      "characterName": "비버샘",
+      "category": "teacher",
+      "subcategory": "구역별 체험복",
+      "tags": [
+        "구역별 체험복",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/t-z-t5.x4.jpg",
+      "thumbnail": "assets/v3/t-z-t5.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "I 사이언스 돔 구역 선생 비버 의상 시트. 얼굴·안경은 비버샘 그대로. 4방향.",
+      "promptKey": "t-z-t5",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1096275234,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "선생_Z_T5_I_과학관연구멘토룩_1.png",
+        "internalId": "BIBER-T-Z-T5-20261220",
+        "promptRef": "NPCZ_T5_G",
+        "fileHash": "c157d521"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/t-z-t5.x4.jpg",
+          "filename": "bibersam_t-z-t5.jpg"
+        }
+      ]
+    },
+    {
+      "id": "t-z-t6",
+      "title": "선생 비버 · 광장댄스지도룩 (E 샘보드 광장)",
+      "characterName": "비버샘",
+      "category": "teacher",
+      "subcategory": "구역별 체험복",
+      "tags": [
+        "구역별 체험복",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/t-z-t6.x4.jpg",
+      "thumbnail": "assets/v3/t-z-t6.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "E 샘보드 광장 구역 선생 비버 의상 시트. 얼굴·안경은 비버샘 그대로. 4방향.",
+      "promptKey": "t-z-t6",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 198573183,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "선생_Z_T6_E_광장댄스지도룩_1.png",
+        "internalId": "BIBER-T-Z-T6-20261220",
+        "promptRef": "NPCZ_T6_G",
+        "fileHash": "8bd5fc7e"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/t-z-t6.x4.jpg",
+          "filename": "bibersam_t-z-t6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "t-z-t7",
+      "title": "선생 비버 · 등대관측룩 (C 하늘 등대)",
+      "characterName": "비버샘",
+      "category": "teacher",
+      "subcategory": "구역별 체험복",
+      "tags": [
+        "구역별 체험복",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/t-z-t7.x4.jpg",
+      "thumbnail": "assets/v3/t-z-t7.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "C 하늘 등대 구역 선생 비버 의상 시트. 얼굴·안경은 비버샘 그대로. 4방향.",
+      "promptKey": "t-z-t7",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1310393372,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "선생_Z_T7_C_등대관측룩_1.png",
+        "internalId": "BIBER-T-Z-T7-20261220",
+        "promptRef": "NPCZ_T7_G",
+        "fileHash": "ce1b041b"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/t-z-t7.x4.jpg",
+          "filename": "bibersam_t-z-t7.jpg"
+        }
+      ]
+    },
+    {
+      "id": "t-z-t8",
+      "title": "선생 비버 · 시간여행역사해설룩 (J 타임트래블 게이트)",
+      "characterName": "비버샘",
+      "category": "teacher",
+      "subcategory": "구역별 체험복",
+      "tags": [
+        "구역별 체험복",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/t-z-t8.x4.jpg",
+      "thumbnail": "assets/v3/t-z-t8.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "J 타임트래블 게이트 구역 선생 비버 의상 시트. 얼굴·안경은 비버샘 그대로. 4방향.",
+      "promptKey": "t-z-t8",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 989376945,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "선생_Z_T8_J_시간여행역사해설룩_1.png",
+        "internalId": "BIBER-T-Z-T8-20261220",
+        "promptRef": "NPCZ_T8_G",
+        "fileHash": "baf8b1b0"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/t-z-t8.x4.jpg",
+          "filename": "bibersam_t-z-t8.jpg"
+        }
+      ]
+    },
+    {
+      "id": "t-z-t9",
+      "title": "선생 비버 · 트램안내원룩 (L 트램)",
+      "characterName": "비버샘",
+      "category": "teacher",
+      "subcategory": "구역별 체험복",
+      "tags": [
+        "구역별 체험복",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/t-z-t9.x4.jpg",
+      "thumbnail": "assets/v3/t-z-t9.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "L 트램 구역 선생 비버 의상 시트. 얼굴·안경은 비버샘 그대로. 4방향.",
+      "promptKey": "t-z-t9",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 2045246961,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "선생_Z_T9_L_트램안내원룩_1.png",
+        "internalId": "BIBER-T-Z-T9-20261220",
+        "promptRef": "NPCZ_T9_G",
+        "fileHash": "79e7fdf1"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/t-z-t9.x4.jpg",
+          "filename": "bibersam_t-z-t9.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s-z-s11",
+      "title": "코랄 학생 · 문제은행꼬마금고지기룩 (D 문제은행)",
+      "characterName": "비버샘",
+      "category": "student",
+      "subcategory": "구역별 체험복",
+      "tags": [
+        "구역별 체험복",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/s-z-s11.x4.jpg",
+      "thumbnail": "assets/v3/s-z-s11.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "D 문제은행 구역 학생 비버 의상 시트. 얼굴·안경은 비버샘 그대로. 4방향.",
+      "promptKey": "s-z-s11",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 646034575,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "학생_Z_S11_코랄_문제은행꼬마금고지기룩_2.png",
+        "internalId": "BIBER-S-Z-S11-20261220",
+        "promptRef": "NPCZ_Z11_G",
+        "fileHash": "2681b48f"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/s-z-s11.x4.jpg",
+          "filename": "bibersam_s-z-s11.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t10-a",
+      "title": "선생 비버 · 교육금고관리룩 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · D 문제은행",
+      "tags": [
+        "구역 체험복 · D 문제은행",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t10-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-t10-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "D 문제은행 구역 NPC 블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t10-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 52796610,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T10_D_교육금고관리룩_A_정면옆뒤_1.png",
+        "internalId": "BIBER-NPC-T10-A-20261220",
+        "promptRef": "NPCZ_T10_A",
+        "fileHash": "83259cc1"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t10-a.x4.jpg",
+          "filename": "bibersam_npc-t10-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t10-b",
+      "title": "선생 비버 · 교육금고관리룩 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · D 문제은행",
+      "tags": [
+        "구역 체험복 · D 문제은행",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t10-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-t10-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "D 문제은행 구역 NPC 블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t10-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1681006071,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T10_D_교육금고관리룩_B_반측면앞뒤_1.png",
+        "internalId": "BIBER-NPC-T10-B-20261220",
+        "promptRef": "NPCZ_T10_B",
+        "fileHash": "e4321df6"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t10-b.x4.jpg",
+          "filename": "bibersam_npc-t10-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t10-e",
+      "title": "선생 비버 · 교육금고관리룩 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · D 문제은행",
+      "tags": [
+        "구역 체험복 · D 문제은행",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t10-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-t10-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "D 문제은행 구역 NPC 블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t10-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 727860819,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T10_D_교육금고관리룩_E_A포즈정렬_1.png",
+        "internalId": "BIBER-NPC-T10-E-20261220",
+        "promptRef": "NPCZ_T10_E",
+        "fileHash": "ab624652"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t10-e.x4.jpg",
+          "filename": "bibersam_npc-t10-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t10-f",
+      "title": "선생 비버 · 교육금고관리룩 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · D 문제은행",
+      "tags": [
+        "구역 체험복 · D 문제은행",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t10-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-t10-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "D 문제은행 구역 NPC 블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t10-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1570036123,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T10_D_교육금고관리룩_F_부품분리_2.png",
+        "internalId": "BIBER-NPC-T10-F-20261220",
+        "promptRef": "NPCZ_T10_F",
+        "fileHash": "dd94d99a"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t10-f.x4.jpg",
+          "filename": "bibersam_npc-t10-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t1-b",
+      "title": "선생 비버 · 놀이동산인솔룩 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · B 놀이동산",
+      "tags": [
+        "구역 체험복 · B 놀이동산",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t1-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-t1-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "B 놀이동산 구역 NPC 블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t1-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 186397384,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T1_B_놀이동산인솔룩_B_반측면앞뒤_1.png",
+        "internalId": "BIBER-NPC-T1-B-20261220",
+        "promptRef": "NPCZ_T1_B",
+        "fileHash": "0b1c32c8"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t1-b.x4.jpg",
+          "filename": "bibersam_npc-t1-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t1-c",
+      "title": "선생 비버 · 놀이동산인솔룩 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · B 놀이동산",
+      "tags": [
+        "구역 체험복 · B 놀이동산",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t1-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-t1-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "B 놀이동산 구역 NPC 블렌더 모델링 참고. 비스듬히 위에서 내려다본 모습. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t1-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1813123989,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T1_B_놀이동산인솔룩_C_위_1.png",
+        "internalId": "BIBER-NPC-T1-C-20261220",
+        "promptRef": "NPCZ_T1_C",
+        "fileHash": "6c121395"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t1-c.x4.jpg",
+          "filename": "bibersam_npc-t1-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t1-e",
+      "title": "선생 비버 · 놀이동산인솔룩 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · B 놀이동산",
+      "tags": [
+        "구역 체험복 · B 놀이동산",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t1-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-t1-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "B 놀이동산 구역 NPC 블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t1-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 2129593415,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T1_B_놀이동산인솔룩_E_A포즈정렬_1.png",
+        "internalId": "BIBER-NPC-T1-E-20261220",
+        "promptRef": "NPCZ_T1_E",
+        "fileHash": "feef0446"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t1-e.x4.jpg",
+          "filename": "bibersam_npc-t1-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t2-a",
+      "title": "선생 비버 · 스타디움코치룩 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · G 스타디움",
+      "tags": [
+        "구역 체험복 · G 스타디움",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t2-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-t2-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "G 스타디움 구역 NPC 블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t2-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1133125005,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T2_G_스타디움코치룩_A_정면옆뒤_1.png",
+        "internalId": "BIBER-NPC-T2-A-20261220",
+        "promptRef": "NPCZ_T2_A",
+        "fileHash": "438a1d8d"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t2-a.x4.jpg",
+          "filename": "bibersam_npc-t2-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t2-c",
+      "title": "선생 비버 · 스타디움코치룩 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · G 스타디움",
+      "tags": [
+        "구역 체험복 · G 스타디움",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t2-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-t2-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "G 스타디움 구역 NPC 블렌더 모델링 참고. 비스듬히 위에서 내려다본 모습. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t2-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 546347971,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T2_G_스타디움코치룩_C_위_1.png",
+        "internalId": "BIBER-NPC-T2-C-20261220",
+        "promptRef": "NPCZ_T2_C",
+        "fileHash": "20909bc3"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t2-c.x4.jpg",
+          "filename": "bibersam_npc-t2-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t2-d",
+      "title": "선생 비버 · 스타디움코치룩 NPC · D 아래에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · G 스타디움",
+      "tags": [
+        "구역 체험복 · G 스타디움",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t2-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-t2-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "G 스타디움 구역 NPC 블렌더 모델링 참고. 비스듬히 아래에서 올려다본 모습. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t2-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 702672866,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T2_G_스타디움코치룩_D_아래_1.png",
+        "internalId": "BIBER-NPC-T2-D-20261220",
+        "promptRef": "NPCZ_T2_D",
+        "fileHash": "a9e1efe1"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t2-d.x4.jpg",
+          "filename": "bibersam_npc-t2-d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t2-e",
+      "title": "선생 비버 · 스타디움코치룩 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · G 스타디움",
+      "tags": [
+        "구역 체험복 · G 스타디움",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t2-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-t2-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "G 스타디움 구역 NPC 블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t2-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 332541276,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T2_G_스타디움코치룩_E_A포즈정렬_1.png",
+        "internalId": "BIBER-NPC-T2-E-20261220",
+        "promptRef": "NPCZ_T2_E",
+        "fileHash": "93d22d5b"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t2-e.x4.jpg",
+          "filename": "bibersam_npc-t2-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t3-a",
+      "title": "선생 비버 · 항구출항안전룩 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · H 출발 항구",
+      "tags": [
+        "구역 체험복 · H 출발 항구",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t3-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-t3-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "H 출발 항구 구역 NPC 블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t3-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 71862515,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T3_H_항구출항안전룩_A_정면옆뒤_1.png",
+        "internalId": "BIBER-NPC-T3-A-20261220",
+        "promptRef": "NPCZ_T3_A",
+        "fileHash": "044888f3"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t3-a.x4.jpg",
+          "filename": "bibersam_npc-t3-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t3-b",
+      "title": "선생 비버 · 항구출항안전룩 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · H 출발 항구",
+      "tags": [
+        "구역 체험복 · H 출발 항구",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t3-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-t3-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "H 출발 항구 구역 NPC 블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t3-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 2056753794,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T3_H_항구출항안전룩_B_반측면앞뒤_1.png",
+        "internalId": "BIBER-NPC-T3-B-20261220",
+        "promptRef": "NPCZ_T3_B",
+        "fileHash": "7a979282"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t3-b.x4.jpg",
+          "filename": "bibersam_npc-t3-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t3-c",
+      "title": "선생 비버 · 항구출항안전룩 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · H 출발 항구",
+      "tags": [
+        "구역 체험복 · H 출발 항구",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t3-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-t3-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "H 출발 항구 구역 NPC 블렌더 모델링 참고. 비스듬히 위에서 내려다본 모습. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t3-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1061604086,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T3_H_항구출항안전룩_C_위_1.png",
+        "internalId": "BIBER-NPC-T3-C-20261220",
+        "promptRef": "NPCZ_T3_C",
+        "fileHash": "3f46caf6"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t3-c.x4.jpg",
+          "filename": "bibersam_npc-t3-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t3-e",
+      "title": "선생 비버 · 항구출항안전룩 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · H 출발 항구",
+      "tags": [
+        "구역 체험복 · H 출발 항구",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t3-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-t3-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "H 출발 항구 구역 NPC 블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t3-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1241869146,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T3_H_항구출항안전룩_E_A포즈정렬_1.png",
+        "internalId": "BIBER-NPC-T3-E-20261220",
+        "promptRef": "NPCZ_T3_E",
+        "fileHash": "4a056b5a"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t3-e.x4.jpg",
+          "filename": "bibersam_npc-t3-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t3-f",
+      "title": "선생 비버 · 항구출항안전룩 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · H 출발 항구",
+      "tags": [
+        "구역 체험복 · H 출발 항구",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t3-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-t3-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "H 출발 항구 구역 NPC 블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t3-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 444966141,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T3_H_항구출항안전룩_F_부품분리_1.png",
+        "internalId": "BIBER-NPC-T3-F-20261220",
+        "promptRef": "NPCZ_T3_F",
+        "fileHash": "1a85a4fd"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t3-f.x4.jpg",
+          "filename": "bibersam_npc-t3-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t4-a",
+      "title": "선생 비버 · 해변갤러리큐레이터룩 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · K 해변 갤러리",
+      "tags": [
+        "구역 체험복 · K 해변 갤러리",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t4-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-t4-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "K 해변 갤러리 구역 NPC 블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t4-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1956628566,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T4_K_해변갤러리큐레이터룩_A_정면옆뒤_1.png",
+        "internalId": "BIBER-NPC-T4-A-20261220",
+        "promptRef": "NPCZ_T4_A",
+        "fileHash": "749fc856"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t4-a.x4.jpg",
+          "filename": "bibersam_npc-t4-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t4-b",
+      "title": "선생 비버 · 해변갤러리큐레이터룩 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · K 해변 갤러리",
+      "tags": [
+        "구역 체험복 · K 해변 갤러리",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t4-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-t4-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "K 해변 갤러리 구역 NPC 블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t4-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1930940493,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T4_K_해변갤러리큐레이터룩_B_반측면앞뒤_1.png",
+        "internalId": "BIBER-NPC-T4-B-20261220",
+        "promptRef": "NPCZ_T4_B",
+        "fileHash": "f317d04c"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t4-b.x4.jpg",
+          "filename": "bibersam_npc-t4-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t4-c",
+      "title": "선생 비버 · 해변갤러리큐레이터룩 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · K 해변 갤러리",
+      "tags": [
+        "구역 체험복 · K 해변 갤러리",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t4-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-t4-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "K 해변 갤러리 구역 NPC 블렌더 모델링 참고. 비스듬히 위에서 내려다본 모습. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t4-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 657457614,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T4_K_해변갤러리큐레이터룩_C_위_1.png",
+        "internalId": "BIBER-NPC-T4-C-20261220",
+        "promptRef": "NPCZ_T4_C",
+        "fileHash": "273001ce"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t4-c.x4.jpg",
+          "filename": "bibersam_npc-t4-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t4-e",
+      "title": "선생 비버 · 해변갤러리큐레이터룩 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · K 해변 갤러리",
+      "tags": [
+        "구역 체험복 · K 해변 갤러리",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t4-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-t4-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "K 해변 갤러리 구역 NPC 블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t4-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 791685192,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T4_K_해변갤러리큐레이터룩_E_A포즈정렬_1.png",
+        "internalId": "BIBER-NPC-T4-E-20261220",
+        "promptRef": "NPCZ_T4_E",
+        "fileHash": "af302847"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t4-e.x4.jpg",
+          "filename": "bibersam_npc-t4-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t4-f",
+      "title": "선생 비버 · 해변갤러리큐레이터룩 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · K 해변 갤러리",
+      "tags": [
+        "구역 체험복 · K 해변 갤러리",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t4-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-t4-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "K 해변 갤러리 구역 NPC 블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t4-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 124436506,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T4_K_해변갤러리큐레이터룩_F_부품분리_1.png",
+        "internalId": "BIBER-NPC-T4-F-20261220",
+        "promptRef": "NPCZ_T4_F",
+        "fileHash": "076ac01a"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t4-f.x4.jpg",
+          "filename": "bibersam_npc-t4-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t5-a",
+      "title": "선생 비버 · 과학관연구멘토룩 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · I 사이언스 돔",
+      "tags": [
+        "구역 체험복 · I 사이언스 돔",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t5-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-t5-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "I 사이언스 돔 구역 NPC 블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t5-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 391308921,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T5_I_과학관연구멘토룩_A_정면옆뒤_3.png",
+        "internalId": "BIBER-NPC-T5-A-20261220",
+        "promptRef": "NPCZ_T5_A",
+        "fileHash": "9752e678"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t5-a.x4.jpg",
+          "filename": "bibersam_npc-t5-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t5-b",
+      "title": "선생 비버 · 과학관연구멘토룩 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · I 사이언스 돔",
+      "tags": [
+        "구역 체험복 · I 사이언스 돔",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t5-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-t5-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "I 사이언스 돔 구역 NPC 블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t5-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 162226869,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T5_I_과학관연구멘토룩_B_반측면앞뒤_1.png",
+        "internalId": "BIBER-NPC-T5-B-20261220",
+        "promptRef": "NPCZ_T5_B",
+        "fileHash": "09ab62b5"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t5-b.x4.jpg",
+          "filename": "bibersam_npc-t5-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t5-c",
+      "title": "선생 비버 · 과학관연구멘토룩 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · I 사이언스 돔",
+      "tags": [
+        "구역 체험복 · I 사이언스 돔",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t5-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-t5-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "I 사이언스 돔 구역 NPC 블렌더 모델링 참고. 비스듬히 위에서 내려다본 모습. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t5-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 69385054,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T5_I_과학관연구멘토룩_C_위_1.png",
+        "internalId": "BIBER-NPC-T5-C-20261220",
+        "promptRef": "NPCZ_T5_C",
+        "fileHash": "8422bb5d"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t5-c.x4.jpg",
+          "filename": "bibersam_npc-t5-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t5-d",
+      "title": "선생 비버 · 과학관연구멘토룩 NPC · D 아래에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · I 사이언스 돔",
+      "tags": [
+        "구역 체험복 · I 사이언스 돔",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t5-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-t5-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "I 사이언스 돔 구역 NPC 블렌더 모델링 참고. 비스듬히 아래에서 올려다본 모습. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t5-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1817199736,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T5_I_과학관연구멘토룩_D_아래_1.png",
+        "internalId": "BIBER-NPC-T5-D-20261220",
+        "promptRef": "NPCZ_T5_D",
+        "fileHash": "6c504478"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t5-d.x4.jpg",
+          "filename": "bibersam_npc-t5-d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t5-e",
+      "title": "선생 비버 · 과학관연구멘토룩 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · I 사이언스 돔",
+      "tags": [
+        "구역 체험복 · I 사이언스 돔",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t5-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-t5-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "I 사이언스 돔 구역 NPC 블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t5-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1668980399,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T5_I_과학관연구멘토룩_E_A포즈정렬_1.png",
+        "internalId": "BIBER-NPC-T5-E-20261220",
+        "promptRef": "NPCZ_T5_E",
+        "fileHash": "e37a9eae"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t5-e.x4.jpg",
+          "filename": "bibersam_npc-t5-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t5-f",
+      "title": "선생 비버 · 과학관연구멘토룩 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · I 사이언스 돔",
+      "tags": [
+        "구역 체험복 · I 사이언스 돔",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t5-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-t5-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "I 사이언스 돔 구역 NPC 블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t5-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1368835462,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T5_I_과학관연구멘토룩_F_부품분리_1.png",
+        "internalId": "BIBER-NPC-T5-F-20261220",
+        "promptRef": "NPCZ_T5_F",
+        "fileHash": "d196c585"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t5-f.x4.jpg",
+          "filename": "bibersam_npc-t5-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t6-a",
+      "title": "선생 비버 · 광장댄스지도룩 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · E 샘보드 광장",
+      "tags": [
+        "구역 체험복 · E 샘보드 광장",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t6-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-t6-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "E 샘보드 광장 구역 NPC 블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t6-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 44181951,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T6_E_광장댄스지도룩_A_정면옆뒤_1.png",
+        "internalId": "BIBER-NPC-T6-A-20261220",
+        "promptRef": "NPCZ_T6_A",
+        "fileHash": "82a229be"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t6-a.x4.jpg",
+          "filename": "bibersam_npc-t6-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t6-b",
+      "title": "선생 비버 · 광장댄스지도룩 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · E 샘보드 광장",
+      "tags": [
+        "구역 체험복 · E 샘보드 광장",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t6-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-t6-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "E 샘보드 광장 구역 NPC 블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t6-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 754500861,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T6_E_광장댄스지도룩_B_반측면앞뒤_1.png",
+        "internalId": "BIBER-NPC-T6-B-20261220",
+        "promptRef": "NPCZ_T6_B",
+        "fileHash": "acf8c4fc"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t6-b.x4.jpg",
+          "filename": "bibersam_npc-t6-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t6-c",
+      "title": "선생 비버 · 광장댄스지도룩 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · E 샘보드 광장",
+      "tags": [
+        "구역 체험복 · E 샘보드 광장",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t6-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-t6-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "E 샘보드 광장 구역 NPC 블렌더 모델링 참고. 비스듬히 위에서 내려다본 모습. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t6-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1739566192,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T6_E_광장댄스지도룩_C_위_1.png",
+        "internalId": "BIBER-NPC-T6-C-20261220",
+        "promptRef": "NPCZ_T6_C",
+        "fileHash": "67afac70"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t6-c.x4.jpg",
+          "filename": "bibersam_npc-t6-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t6-d",
+      "title": "선생 비버 · 광장댄스지도룩 NPC · D 아래에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · E 샘보드 광장",
+      "tags": [
+        "구역 체험복 · E 샘보드 광장",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t6-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-t6-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "E 샘보드 광장 구역 NPC 블렌더 모델링 참고. 비스듬히 아래에서 올려다본 모습. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t6-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1431394658,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T6_E_광장댄스지도룩_D_아래_1.png",
+        "internalId": "BIBER-NPC-T6-D-20261220",
+        "promptRef": "NPCZ_T6_D",
+        "fileHash": "d5515961"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t6-d.x4.jpg",
+          "filename": "bibersam_npc-t6-d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t6-e",
+      "title": "선생 비버 · 광장댄스지도룩 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · E 샘보드 광장",
+      "tags": [
+        "구역 체험복 · E 샘보드 광장",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t6-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-t6-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "E 샘보드 광장 구역 NPC 블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t6-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1393223281,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T6_E_광장댄스지도룩_E_A포즈정렬_1.png",
+        "internalId": "BIBER-NPC-T6-E-20261220",
+        "promptRef": "NPCZ_T6_E",
+        "fileHash": "530ae671"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t6-e.x4.jpg",
+          "filename": "bibersam_npc-t6-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t7-a",
+      "title": "선생 비버 · 등대관측룩 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · C 하늘 등대",
+      "tags": [
+        "구역 체험복 · C 하늘 등대",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t7-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-t7-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "C 하늘 등대 구역 NPC 블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t7-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1884881047,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T7_C_등대관측룩_A_정면옆뒤_1.png",
+        "internalId": "BIBER-NPC-T7-A-20261220",
+        "promptRef": "NPCZ_T7_A",
+        "fileHash": "f0590096"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t7-a.x4.jpg",
+          "filename": "bibersam_npc-t7-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t7-b",
+      "title": "선생 비버 · 등대관측룩 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · C 하늘 등대",
+      "tags": [
+        "구역 체험복 · C 하늘 등대",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t7-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-t7-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "C 하늘 등대 구역 NPC 블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t7-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1581444907,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T7_C_등대관측룩_B_반측면앞뒤_1.png",
+        "internalId": "BIBER-NPC-T7-B-20261220",
+        "promptRef": "NPCZ_T7_B",
+        "fileHash": "de42ef2a"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t7-b.x4.jpg",
+          "filename": "bibersam_npc-t7-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t7-c",
+      "title": "선생 비버 · 등대관측룩 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · C 하늘 등대",
+      "tags": [
+        "구역 체험복 · C 하늘 등대",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t7-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-t7-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "C 하늘 등대 구역 NPC 블렌더 모델링 참고. 비스듬히 위에서 내려다본 모습. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t7-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 695764946,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T7_C_등대관측룩_C_위_1.png",
+        "internalId": "BIBER-NPC-T7-C-20261220",
+        "promptRef": "NPCZ_T7_C",
+        "fileHash": "a97887d1"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t7-c.x4.jpg",
+          "filename": "bibersam_npc-t7-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t7-d",
+      "title": "선생 비버 · 등대관측룩 NPC · D 아래에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · C 하늘 등대",
+      "tags": [
+        "구역 체험복 · C 하늘 등대",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t7-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-t7-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "C 하늘 등대 구역 NPC 블렌더 모델링 참고. 비스듬히 아래에서 올려다본 모습. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t7-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 849185891,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T7_C_등대관측룩_D_아래_1.png",
+        "internalId": "BIBER-NPC-T7-D-20261220",
+        "promptRef": "NPCZ_T7_D",
+        "fileHash": "b29d8c62"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t7-d.x4.jpg",
+          "filename": "bibersam_npc-t7-d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t7-e",
+      "title": "선생 비버 · 등대관측룩 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · C 하늘 등대",
+      "tags": [
+        "구역 체험복 · C 하늘 등대",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t7-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-t7-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "C 하늘 등대 구역 NPC 블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t7-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 281943696,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T7_C_등대관측룩_E_A포즈정렬_1.png",
+        "internalId": "BIBER-NPC-T7-E-20261220",
+        "promptRef": "NPCZ_T7_E",
+        "fileHash": "10ce1e90"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t7-e.x4.jpg",
+          "filename": "bibersam_npc-t7-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t7-f",
+      "title": "선생 비버 · 등대관측룩 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · C 하늘 등대",
+      "tags": [
+        "구역 체험복 · C 하늘 등대",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t7-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-t7-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "C 하늘 등대 구역 NPC 블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t7-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 632436511,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T7_C_등대관측룩_F_부품분리_1.png",
+        "internalId": "BIBER-NPC-T7-F-20261220",
+        "promptRef": "NPCZ_T7_F",
+        "fileHash": "25b2371f"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t7-f.x4.jpg",
+          "filename": "bibersam_npc-t7-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t8-a",
+      "title": "선생 비버 · 시간여행역사해설룩 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · J 타임트래블 게이트",
+      "tags": [
+        "구역 체험복 · J 타임트래블 게이트",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t8-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-t8-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "J 타임트래블 게이트 구역 NPC 블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t8-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1387640337,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T8_J_시간여행역사해설룩_A_정면옆뒤_1.png",
+        "internalId": "BIBER-NPC-T8-A-20261220",
+        "promptRef": "NPCZ_T8_A",
+        "fileHash": "d2b5b610"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t8-a.x4.jpg",
+          "filename": "bibersam_npc-t8-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t8-b",
+      "title": "선생 비버 · 시간여행역사해설룩 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · J 타임트래블 게이트",
+      "tags": [
+        "구역 체험복 · J 타임트래블 게이트",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t8-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-t8-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "J 타임트래블 게이트 구역 NPC 블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t8-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1986151266,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T8_J_시간여행역사해설룩_B_반측면앞뒤_1.png",
+        "internalId": "BIBER-NPC-T8-B-20261220",
+        "promptRef": "NPCZ_T8_B",
+        "fileHash": "76624362"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t8-b.x4.jpg",
+          "filename": "bibersam_npc-t8-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t8-c",
+      "title": "선생 비버 · 시간여행역사해설룩 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · J 타임트래블 게이트",
+      "tags": [
+        "구역 체험복 · J 타임트래블 게이트",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t8-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-t8-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "J 타임트래블 게이트 구역 NPC 블렌더 모델링 참고. 비스듬히 위에서 내려다본 모습. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t8-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 972371822,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T8_J_시간여행역사해설룩_C_위_1.png",
+        "internalId": "BIBER-NPC-T8-C-20261220",
+        "promptRef": "NPCZ_T8_C",
+        "fileHash": "39f5376e"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t8-c.x4.jpg",
+          "filename": "bibersam_npc-t8-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t8-d",
+      "title": "선생 비버 · 시간여행역사해설룩 NPC · D 아래에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · J 타임트래블 게이트",
+      "tags": [
+        "구역 체험복 · J 타임트래블 게이트",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t8-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-t8-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "J 타임트래블 게이트 구역 NPC 블렌더 모델링 참고. 비스듬히 아래에서 올려다본 모습. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t8-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 86469805,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T8_J_시간여행역사해설룩_D_아래_2.png",
+        "internalId": "BIBER-NPC-T8-D-20261220",
+        "promptRef": "NPCZ_T8_D",
+        "fileHash": "05276cad"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t8-d.x4.jpg",
+          "filename": "bibersam_npc-t8-d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t8-e",
+      "title": "선생 비버 · 시간여행역사해설룩 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · J 타임트래블 게이트",
+      "tags": [
+        "구역 체험복 · J 타임트래블 게이트",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t8-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-t8-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "J 타임트래블 게이트 구역 NPC 블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t8-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 360374707,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T8_J_시간여행역사해설룩_E_A포즈정렬_1.png",
+        "internalId": "BIBER-NPC-T8-E-20261220",
+        "promptRef": "NPCZ_T8_E",
+        "fileHash": "957ae1b2"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t8-e.x4.jpg",
+          "filename": "bibersam_npc-t8-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t8-f",
+      "title": "선생 비버 · 시간여행역사해설룩 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · J 타임트래블 게이트",
+      "tags": [
+        "구역 체험복 · J 타임트래블 게이트",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t8-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-t8-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "J 타임트래블 게이트 구역 NPC 블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t8-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 34526854,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T8_J_시간여행역사해설룩_F_부품분리_1.png",
+        "internalId": "BIBER-NPC-T8-F-20261220",
+        "promptRef": "NPCZ_T8_F",
+        "fileHash": "020ed686"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t8-f.x4.jpg",
+          "filename": "bibersam_npc-t8-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t9-a",
+      "title": "선생 비버 · 트램안내원룩 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · L 트램",
+      "tags": [
+        "구역 체험복 · L 트램",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t9-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-t9-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "L 트램 구역 NPC 블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t9-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 215326340,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T9_L_트램안내원룩_A_정면옆뒤_1.png",
+        "internalId": "BIBER-NPC-T9-A-20261220",
+        "promptRef": "NPCZ_T9_A",
+        "fileHash": "8cd59e83"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t9-a.x4.jpg",
+          "filename": "bibersam_npc-t9-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t9-c",
+      "title": "선생 비버 · 트램안내원룩 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · L 트램",
+      "tags": [
+        "구역 체험복 · L 트램",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t9-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-t9-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "L 트램 구역 NPC 블렌더 모델링 참고. 비스듬히 위에서 내려다본 모습. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t9-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 2087688790,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T9_L_트램안내원룩_C_위_1.png",
+        "internalId": "BIBER-NPC-T9-C-20261220",
+        "promptRef": "NPCZ_T9_C",
+        "fileHash": "fc6f9a55"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t9-c.x4.jpg",
+          "filename": "bibersam_npc-t9-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t9-d",
+      "title": "선생 비버 · 트램안내원룩 NPC · D 아래에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · L 트램",
+      "tags": [
+        "구역 체험복 · L 트램",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t9-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-t9-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "L 트램 구역 NPC 블렌더 모델링 참고. 비스듬히 아래에서 올려다본 모습. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t9-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 391226275,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T9_L_트램안내원룩_D_아래_1.png",
+        "internalId": "BIBER-NPC-T9-D-20261220",
+        "promptRef": "NPCZ_T9_D",
+        "fileHash": "1751a3a3"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t9-d.x4.jpg",
+          "filename": "bibersam_npc-t9-d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t9-e",
+      "title": "선생 비버 · 트램안내원룩 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · L 트램",
+      "tags": [
+        "구역 체험복 · L 트램",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t9-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-t9-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "L 트램 구역 NPC 블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t9-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1638727530,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T9_L_트램안내원룩_E_A포즈정렬_1.png",
+        "internalId": "BIBER-NPC-T9-E-20261220",
+        "promptRef": "NPCZ_T9_E",
+        "fileHash": "e1acff69"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t9-e.x4.jpg",
+          "filename": "bibersam_npc-t9-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t9-f",
+      "title": "선생 비버 · 트램안내원룩 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · L 트램",
+      "tags": [
+        "구역 체험복 · L 트램",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-t9-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-t9-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "L 트램 구역 NPC 블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t9-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 943490781,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T9_L_트램안내원룩_F_부품분리_1.png",
+        "internalId": "BIBER-NPC-T9-F-20261220",
+        "promptRef": "NPCZ_T9_F",
+        "fileHash": "383c86dd"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-t9-f.x4.jpg",
+          "filename": "bibersam_npc-t9-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-z11-a",
+      "title": "코랄 학생 · 문제은행꼬마금고지기룩 NPC · A 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · D 문제은행",
+      "tags": [
+        "구역 체험복 · D 문제은행",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-z11-a.x4.jpg",
+      "thumbnail": "assets/v3/npc-z11-a.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "D 문제은행 구역 NPC 블렌더 모델링 참고. 정면 / 오른쪽 옆 / 뒤 / 왼쪽 옆 4방향. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-z11-a",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 449676880,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_Z11_코랄_문제은행꼬마금고지기룩_A_정면옆뒤_1.png",
+        "internalId": "BIBER-NPC-Z11-A-20261220",
+        "promptRef": "NPCZ_Z11_A",
+        "fileHash": "9acd864f"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-z11-a.x4.jpg",
+          "filename": "bibersam_npc-z11-a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-z11-b",
+      "title": "코랄 학생 · 문제은행꼬마금고지기룩 NPC · B 반측면 앞·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · D 문제은행",
+      "tags": [
+        "구역 체험복 · D 문제은행",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-z11-b.x4.jpg",
+      "thumbnail": "assets/v3/npc-z11-b.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "D 문제은행 구역 NPC 블렌더 모델링 참고. 45도 앞 / 45도 뒤. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-z11-b",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 180798257,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_Z11_코랄_문제은행꼬마금고지기룩_B_반측면앞뒤_1.png",
+        "internalId": "BIBER-NPC-Z11-B-20261220",
+        "promptRef": "NPCZ_Z11_B",
+        "fileHash": "0ac6c331"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-z11-b.x4.jpg",
+          "filename": "bibersam_npc-z11-b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-z11-c",
+      "title": "코랄 학생 · 문제은행꼬마금고지기룩 NPC · C 위에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · D 문제은행",
+      "tags": [
+        "구역 체험복 · D 문제은행",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-z11-c.x4.jpg",
+      "thumbnail": "assets/v3/npc-z11-c.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "D 문제은행 구역 NPC 블렌더 모델링 참고. 비스듬히 위에서 내려다본 모습. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-z11-c",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1838970894,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_Z11_코랄_문제은행꼬마금고지기룩_C_위_1.png",
+        "internalId": "BIBER-NPC-Z11-C-20261220",
+        "promptRef": "NPCZ_Z11_C",
+        "fileHash": "6d9c780e"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-z11-c.x4.jpg",
+          "filename": "bibersam_npc-z11-c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-z11-d",
+      "title": "코랄 학생 · 문제은행꼬마금고지기룩 NPC · D 아래에서",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · D 문제은행",
+      "tags": [
+        "구역 체험복 · D 문제은행",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-z11-d.x4.jpg",
+      "thumbnail": "assets/v3/npc-z11-d.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "D 문제은행 구역 NPC 블렌더 모델링 참고. 비스듬히 아래에서 올려다본 모습. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-z11-d",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1618937473,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_Z11_코랄_문제은행꼬마금고지기룩_D_아래_1.png",
+        "internalId": "BIBER-NPC-Z11-D-20261220",
+        "promptRef": "NPCZ_Z11_D",
+        "fileHash": "607f0681"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-z11-d.x4.jpg",
+          "filename": "bibersam_npc-z11-d.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-z11-e",
+      "title": "코랄 학생 · 문제은행꼬마금고지기룩 NPC · E A포즈 정면·옆·뒤",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · D 문제은행",
+      "tags": [
+        "구역 체험복 · D 문제은행",
+        "확정",
+        "업스케일"
+      ],
+      "src": "assets/v3/npc-z11-e.x4.jpg",
+      "thumbnail": "assets/v3/npc-z11-e.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "D 문제은행 구역 NPC 블렌더 모델링 참고. 팔을 벌린 A자 자세 3방향. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-z11-e",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1163527289,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 2K → Real-ESRGAN x4 + 털 질감 보정",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_Z11_코랄_문제은행꼬마금고지기룩_E_A포즈정렬_1.png",
+        "internalId": "BIBER-NPC-Z11-E-20261220",
+        "promptRef": "NPCZ_Z11_E",
+        "fileHash": "455a0479"
+      },
+      "downloads": [
+        {
+          "label": "업스케일 JPG (5440px)",
+          "href": "assets/v3/npc-z11-e.x4.jpg",
+          "filename": "bibersam_npc-z11-e.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-z11-f",
+      "title": "코랄 학생 · 문제은행꼬마금고지기룩 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · D 문제은행",
+      "tags": [
+        "구역 체험복 · D 문제은행",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-z11-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-z11-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "D 문제은행 구역 NPC 블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-z11-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 165234516,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_Z11_코랄_문제은행꼬마금고지기룩_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-Z11-F-20261220",
+        "promptRef": "NPCZ_Z11_F",
+        "fileHash": "89d94753"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-z11-f.x4.jpg",
+          "filename": "bibersam_npc-z11-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t2-f",
+      "title": "선생 비버 · 스타디움코치룩 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · G 스타디움",
+      "tags": [
+        "구역 체험복 · G 스타디움",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-t2-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-t2-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "G 스타디움 구역 NPC 블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t2-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1294073105,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T2_G_스타디움코치룩_F_부품분리_4K_1.png",
+        "internalId": "BIBER-NPC-T2-F-20261220",
+        "promptRef": "NPCZ_T2_F",
+        "fileHash": "cd21fd10"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-t2-f.x4.jpg",
+          "filename": "bibersam_npc-t2-f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "npc-t6-f",
+      "title": "선생 비버 · 광장댄스지도룩 NPC · F 부품 분리",
+      "characterName": "비버샘",
+      "category": "npc",
+      "subcategory": "구역 체험복 · E 샘보드 광장",
+      "tags": [
+        "구역 체험복 · E 샘보드 광장",
+        "확정",
+        "4K"
+      ],
+      "src": "assets/v3/npc-t6-f.x4.jpg",
+      "thumbnail": "assets/v3/npc-t6-f.preview.webp",
+      "type": "image",
+      "width": 5440,
+      "height": 3060,
+      "format": {
+        "width": 5440,
+        "height": 3060,
+        "ratio": "16:9",
+        "platform": "캐릭터 시트"
+      },
+      "description": "E 샘보드 광장 구역 NPC 블렌더 모델링 참고. 옷·신발·소품을 하나씩 떼어 펼친 부품 그림. 손에 든 소품은 뺀 버전.",
+      "promptKey": "npc-t6-f",
+      "transparent": false,
+      "metadata": {
+        "seed": null,
+        "workingSeed": 1619253592,
+        "provider": "Higgsfield · Nano Banana 3 (무제한, 웹)",
+        "model": "Nano Banana 3 4K + 빈 배경 순백 정리",
+        "createdAt": "2026-12-20",
+        "status": "approved",
+        "referenceId": "맨몸 시트 2차 + 3D보송 확정 원형",
+        "jobId": "NPC구역_선생_T6_E_광장댄스지도룩_F_부품분리_4K_2.png",
+        "internalId": "BIBER-NPC-T6-F-20261220",
+        "promptRef": "NPCZ_T6_F",
+        "fileHash": "6083d958"
+      },
+      "downloads": [
+        {
+          "label": "4K 원본 JPG (5440px)",
+          "href": "assets/v3/npc-t6-f.x4.jpg",
+          "filename": "bibersam_npc-t6-f.jpg"
         }
       ]
     },
