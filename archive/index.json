@@ -1209,6 +1209,23 @@
    "link": ""
   },
   {
+   "id": "p-dining-4an-c4-blender",
+   "page": "places",
+   "group": "레스토랑 비바 코스요리",
+   "title": "C4 연어 된장구이 · 블렌더시트",
+   "note": "C 퓨전(한식 × 일식) · 마음과 속도를 살피는 학급 · 메인. 유자 된장에 재운 연어를 구워 청경채와 래디시를 곁들였어요. 촉촉하고 향긋해요. 연결 연수: 느린 학습자를 위한 기초학력 지도 — 맛이 들 때까지 천천히 기다리듯, 아이의 속도에 맞춰 살피고 도와주고 다시 확인해요. (블렌더 모델링용 다각도 시트)",
+   "prompt": "",
+   "seed": "",
+   "tool": "Nano Banana 3 (힉스필드 웹 무제한)",
+   "user": "sieun",
+   "userName": "최시은",
+   "date": "2026-12-21",
+   "type": "image",
+   "file": "assets/dining/dining-4an-c4-blender.jpg",
+   "thumb": "assets/dining/dining-4an-c4-blender.preview.webp",
+   "link": ""
+  },
+  {
    "id": "p-dining-4an-c5-dish",
    "page": "places",
    "group": "레스토랑 비바 코스요리",
