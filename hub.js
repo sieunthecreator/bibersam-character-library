@@ -31,7 +31,6 @@
     { id: 'student', label: '학생 의상', icon: 'face' },
     { id: 'npc', label: 'NPC 블렌더용', icon: 'person' },
     { id: 'expression', label: '표정', icon: 'smile' },
-    { id: 'placefinal', label: '장소 확정 시안', icon: 'grid' },
     { id: 'placeelement', label: '소품 (Props)', icon: 'grid' },
     { id: 'droneshow', label: '드론쇼', icon: 'grid' },
   ];
@@ -42,7 +41,7 @@
     { id: 'service', label: '서비스 녹화', groups: ['1 종합 소개', '2 샘퀴즈', '3 샘보드', '4 샘포트', '5 차시 수업창', '6 문제은행', '7 실감형 과학관', '8 VR 역사 답사', '9 비바클래스'], kind: 'video', desc: '실제 비바샘 화면 녹화본' },
     { id: 'audio', label: '음악·효과음', groups: ['배경음악', '효과음', '내레이션'], kind: 'audio', desc: '영상에 쓸 음악과 효과음' },
     { id: 'logo', label: '로고·심벌', util: true },
-    { id: 'oldworld', label: '이전 버전 (장소 중심)', groups: ['세계관 · 전체 조감도', '세계관 · 구역 배치', '세계관 · 세계관 카드뉴스', '세부 장소 · A V메인탑', '세부 장소 · B 차시 수업창', '세부 장소 · C 비바클래스', '세부 장소 · D 문제은행', '세부 장소 · E 샘보드', '세부 장소 · G 샘퀴즈', '세부 장소 · H 샘포트 출발 항구', '세부 장소 · I 과학관', '세부 장소 · J 역사', '세부 장소 · K 샘포트 휴양지', '세부 장소 · L 트램', '세부 장소 · 볼거리·배경', '장소별 캐릭터 · 1편 종합', '장소별 캐릭터 · 2편 샘퀴즈', '장소별 캐릭터 · 3편 샘보드', '장소별 캐릭터 · 4편 샘포트', '장소별 캐릭터 · 5편 차시 수업창', '장소별 캐릭터 · 6편 문제은행', '장소별 캐릭터 · 7편 과학관', '장소별 캐릭터 · 8편 역사', '장소별 캐릭터 · 9편 비바클래스', '장소별 캐릭터 · 비바연구소', '장소별 캐릭터 · 비바연수원타워', '장소별 캐릭터 · 레스토랑', '세부 장소 · 레스토랑 비바 코스요리'], kind: 'image', desc: '12/22 어드벤처 개정 전 장소 중심 시안 보관 (조감도·구역·장소별 캐릭터)' },
+    { id: 'oldworld', label: '이전 버전 (장소 중심)', groups: ['장소 확정 시안 (라이브러리)', '세계관 · 전체 조감도', '세계관 · 구역 배치', '세계관 · 세계관 카드뉴스', '세부 장소 · A V메인탑', '세부 장소 · B 차시 수업창', '세부 장소 · C 비바클래스', '세부 장소 · D 문제은행', '세부 장소 · E 샘보드', '세부 장소 · G 샘퀴즈', '세부 장소 · H 샘포트 출발 항구', '세부 장소 · I 과학관', '세부 장소 · J 역사', '세부 장소 · K 샘포트 휴양지', '세부 장소 · L 트램', '세부 장소 · 볼거리·배경', '장소별 캐릭터 · 1편 종합', '장소별 캐릭터 · 2편 샘퀴즈', '장소별 캐릭터 · 3편 샘보드', '장소별 캐릭터 · 4편 샘포트', '장소별 캐릭터 · 5편 차시 수업창', '장소별 캐릭터 · 6편 문제은행', '장소별 캐릭터 · 7편 과학관', '장소별 캐릭터 · 8편 역사', '장소별 캐릭터 · 9편 비바클래스', '장소별 캐릭터 · 비바연구소', '장소별 캐릭터 · 비바연수원타워', '장소별 캐릭터 · 레스토랑', '세부 장소 · 레스토랑 비바 코스요리'], kind: 'image', desc: '12/22 어드벤처 개정 전 장소 중심 시안 보관 (조감도·구역·장소별 캐릭터)' },
   ];
 
   /* ── 데이터 ── */
@@ -67,7 +66,7 @@
   /* ── 상단 메뉴 ── */
   function renderTop() {
     $('#topnav').innerHTML = PAGES.map(p => {
-      const n = p.id === 'library' ? libAssets.filter(a => a.category !== 'archive').length : p.util ? '' : itemsOf(p.id).length;
+      const n = p.id === 'library' ? libAssets.filter(a => LIB_CATS.some(c => c.id === a.category)).length : p.util ? '' : itemsOf(p.id).length;
       return `${p.id === 'logo' ? '<span class="divider" aria-hidden="true"></span>' : ''}<button type="button" data-page="${p.id}" ${st.page === p.id ? 'aria-current="page"' : ''}>${esc(p.label)}${n !== '' ? `<span class="n">${n}</span>` : ''}</button>`;
     }).join('');
     $('#topMeta').textContent = `업데이트 ${CAT.updatedAt || ''}`;
