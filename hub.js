@@ -146,7 +146,7 @@
 
   /* ── 에셋 아카이브 페이지 ── */
   function emptyHtml(groupLabel) {
-    return `<div class="empty">${icon('folder')}<div><strong style="color:var(--ink)">${groupLabel ? esc(groupLabel) + ' — ' : ''}아직 올라온 자료가 없어요</strong><br>아래 <b>자료 업로드</b>에서 입장코드를 넣고 올려 주세요.</div><button type="button" data-open-upload="1">자료 업로드 열기</button></div>`;
+    return `<div class="empty">${icon('folder')}<div><strong style="color:var(--ink)">${groupLabel ? esc(groupLabel) + ' — ' : ''}아직 올라온 자료가 없어요</strong>${CFG.uploadEndpoint ? '<br>아래 <b>자료 업로드</b>에서 입장코드를 넣고 올려 주세요.</div><button type="button" data-open-upload="1">자료 업로드 열기</button>' : '</div>'}</div>`;
   }
   function renderAssetSide(p) {
     const its = itemsOf(p.id);
@@ -247,6 +247,8 @@
     drop.ondragleave = () => drop.classList.remove('over');
     drop.ondrop = e => { e.preventDefault(); drop.classList.remove('over'); if (e.dataTransfer.files[0]) { const dt = new DataTransfer(); dt.items.add(e.dataTransfer.files[0]); fi.files = dt.files; showName(); } };
   }
+  // 업로드 서버(hub-config.js의 uploadEndpoint)가 연결되면 업로드 버튼이 다시 보여요
+  if (CFG.uploadEndpoint) $('#uploadTab').style.display = '';
   function openUpload(open) {
     const sh = $('#uploadSheet'); sh.hidden = !open; $('#uploadTab').setAttribute('aria-expanded', String(open));
     if (open) renderUpload();
